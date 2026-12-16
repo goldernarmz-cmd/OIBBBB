@@ -1,0 +1,1021 @@
+
+--- PAGE 1 ---
+ OIB NDR Implementation Project Plan
+
+
+
+ Date: 20/10/2026                                                                             Version: 1.0
+
+
+
+
+
+Submitted by:
+
+
+
+
+
+Classification: CONFIDENTIAL
+DOCUMENT CONTROL
+
+
+  ITEM                               DESCRIPTION
+
+
+  Document Title:                       OIB NDR Implementation Project Plan
+
+   Reference:                                Project Plan
+
+   Publish Date:                         20/10/2026
+
+
+
+
+
+                                              Suite 444, 320 E Clayton Street Athens, Georgia 30601, USA
+                                             info@linkshadow.com | W: linkshadow.com
+
+--- PAGE 2 ---
+© LinkShadow All rights reserved
+This document contains proprietary information about LinkShadow, it is protected by copyright and law and
+non- disclosure agreements.
+
+
+
+Trademark
+LinkShadow is a registered trademark of LinkShadow. All other company or product names mentioned may be
+trademarks, registered trademarks, or service marks of their respective holders.
+
+
+
+
+
+ OIB NDR Implementation Project Plan
+
+
+                                                   Classification: CONFIDENTIAL                         Page 2 of 17
+
+--- PAGE 3 ---
+               Table of Contents
+
+
+1.   Purpose of this document .......................................................................................................................... 5
+
+2.   Project summary ......................................................................................................................................... 5
+
+3.   Scope ........................................................................................................................................................... 5
+
+   3.1 In scope ..................................................................................................................................................... 5
+
+   3.2 Out of scope .............................................................................................................................................. 6
+
+   3.3 Appliances in scope ................................................................................................................................... 6
+
+   3.4 Security device integrations in scope ........................................................................................................ 6
+
+4.   Delivery approach ....................................................................................................................................... 6
+
+  Phase 1: Initiation and technical workshop .................................................................................................... 7
+
+  Phase 2: Prerequisites and access ................................................................................................................... 7
+
+  Phase 3: Appliance deployment ...................................................................................................................... 8
+
+  Phase 4: Traffic ingestion and discovery ......................................................................................................... 8
+
+  Phase 5: Identity and access (Active Directory) .............................................................................................. 8
+
+  Phase 6: Alerting and notification ................................................................................................................... 8
+
+  Phase 7: Dashboard verification ..................................................................................................................... 9
+
+  Phase 8: Security device integrations ............................................................................................................. 9
+
+  Phase 9: Tuning and optimization ................................................................................................................... 9
+
+  Phase 10: Handover and closure ..................................................................................................................... 9
+
+5.   Milestones ................................................................................................................................................ 10
+
+6.    Indicative schedule ................................................................................................................................... 10
+
+   6.1 Phase schedule ........................................................................................................................................ 10
+
+   6.2 Effort per site .......................................................................................................................................... 11
+
+   6.3 Scheduling assumptions .......................................................................................................................... 11
+
+7.   Technical workshop agenda ..................................................................................................................... 11
+
+8.   Roles and responsibilities ......................................................................................................................... 12
+
+   8.1 Project roles ............................................................................................................................................ 12
+
+   8.2 Responsibility matrix ............................................................................................................................... 12
+
+9.   Customer prerequisites ............................................................................................................................ 13
+
+   9.1 Site and hardware ................................................................................................................................... 13
+
+   9.2 Network and traffic ................................................................................................................................. 13
+
+   9.3 Identity and alerting. ............................................................................................................................... 13
+
+   9.4 Firewall and connectivity. ....................................................................................................................... 14
+
+ OIB NDR Implementation Project Plan
+
+
+                                                   Classification: CONFIDENTIAL                         Page 3 of 17
+
+--- PAGE 4 ---
+   9.5 Integration inputs .................................................................................................................................... 14
+
+10.    Governance and communication ......................................................................................................... 14
+
+  10.1 Escalation path ...................................................................................................................................... 15
+
+11.    Change management ........................................................................................................................... 15
+
+12.     Credential handling .............................................................................................................................. 15
+
+13.     Risks and mitigations ............................................................................................................................ 15
+
+14.     Roll Back Plan ....................................................................................................................................... 16
+
+15.    Handover and acceptance .................................................................................................................... 16
+
+  15.1 Deliverables ........................................................................................................................................... 16
+
+  15.2 Handover procedure ............................................................................................................................. 16
+
+  15.3 Service accounts retained after handover ............................................................................................ 16
+
+  15.4 Post-handover support ......................................................................................................................... 16
+
+16.     Project contacts .................................................................................................................................... 16
+
+17.     Plan approval ........................................................................................................................................ 17
+
+
+
+
+
+ OIB NDR Implementation Project Plan
+
+
+                                                   Classification: CONFIDENTIAL                         Page 4 of 17
+
+--- PAGE 5 ---
+1.   Purpose of this document
+This document defines the project plan for the implementation of the LinkShadow Network Detection and
+Response (NDR) platform at Oman Investment Bank. It establishes the delivery phases, milestones, roles and
+responsibilities, Customer prerequisites, governance arrangements, and the conditions for handover and
+acceptance.
+
+This plan is the governing reference for LinkShadow and the Customer from project initiation to formal
+acceptance. Task status is maintained in the LinkShadow NDR Project Tracker, which is structured on the same
+ten phases and six milestones.
+
+
+2.    Project summary
+
+ Item                                         Detail
+
+ Customer                        Oman Investment Bank
+
+ Project reference                       1997 Oman Investment Bank (OIB)_PS
+
+ Deployment type                        Master with sensors
+
+ Number of appliances                   4
+
+  Sites in scope                             OIB-DC, OIB-HQ, OIB-DR, OIB-BCP
+
+ Delivery model                            Hybrid
+
+ Planned start date                        07-10-2026
+
+ Target completion date                    10-12-2026
+
+ LinkShadow Project Manager                 Nikita Punia
+
+ Customer Project Manager                 Jordan Arthur
+
+ Partner Project Manager                       T. Phaneendra Kumar Reddy
+
+
+3.   Scope
+
+3.1 In scope
+The following activities are included in the scope of this project:
+
+ • Deployment, licensing and configuration of the appliances listed in section 3.3.
+ •  Validation of the mirrored traffic provided by the Customer, including verification of throughput against
+    the licensed capacity.
+ • Import of network zones and subnets, and verification of asset discovery with the Customer.
+ •  Integration with Active Directory and enablement of console authentication through Active Directory.
+ •  Configuration of email (SMTP) alerting and syslog forwarding to the Customer SIEM.
+ •  Verification of the Management, Asset and Identity Intelligence dashboards.
+ •  Configuration and testing of the security device integrations listed in section 3.4.
+ •  Creation of analyst and administrator accounts, delivery of one preliminary alert tuning session of two
+     (2) hours, and application of the anomaly whitelisting agreed with the Customer.
+ •  Delivery of the as-built documentation, user and administrator guides, and a knowledge transfer
+     session.
+ • Handover of the platform to the Customer using Customer-owned credentials.
+
+ OIB NDR Implementation Project Plan
+
+
+                                                   Classification: CONFIDENTIAL                         Page 5 of 17
+
+--- PAGE 6 ---
+3.2 Out of scope
+The following items are excluded from the scope of this project:
+
+ •  Configuration of Customer network switches, firewalls, domain controllers, mail servers or SIEM
+    platforms. LinkShadow will specify the required settings, and the relevant Customer teams will apply
+    them.
+ •  Provision of rack space, power, cabling, optical transceivers, or keyboard and monitor access.
+ •  Integrations not listed in section 3.4.
+ • Tuning activities beyond the preliminary tuning session. Additional tuning is subject to a change request.
+ • Continuous monitoring, investigation of and response to anomalies after handover. These services are
+     available separately under the LinkShadow Proactive Threat Monitoring and Advisory Service.
+ • Remediation of security issues identified during deployment. Such issues will be reported to the
+    Customer for action.
+
+3.3 Appliances in scope
+
+ Appliance name             Role            Model              Site / location                 SPAN inputs
+
+ LS-SL-CN3GT1-3Y            Master           LS3000           OIB-DC                        1 to 4
+
+ LS-SL-CN3GT1-3Y             Sensor            LS3000           OIB-HQ                        1 to 4
+
+ LS-SR1G-3Y                  Sensor           LSSR1G           OIB-DR                        1 to 4
+
+ LS-SR500-3Y                 Sensor            LS-SR500          OIB-BCP                       1 to 4
+
+Each appliance supports a maximum of four (4) SPAN inputs. The aggregate mirrored traffic on each appliance shall not exceed its
+licensed throughput.
+
+3.4 Security device integrations in scope
+
+ Integration                   Product                        Purpose                                   In scope
+
+ Firewall                         Fortigate                        Enrichment through syslog; response            Yes
+                                                              through API
+
+ Firewall                       Sangfor                         Enrichment through syslog; response            Yes
+                                                              through API
+
+ Email Security                   Fortimail                             Alert forwarding through syslog;                Yes
+                                                              enrichment through API
+
+ EDR                          Sangfor                         Enrichment through API                       Yes
+
+ TBD                     TBD                        TBD                                         Yes
+
+
+4.    Delivery approach
+The project is delivered in ten (10) phases. Phases 5 to 8 may run concurrently once traffic ingestion is
+complete. Each phase closes when its exit criteria are met. Any task that is blocked by a dependency is
+recorded in the issue log with an assigned owner and a target resolution date.
+
+
+ #      Phase                       Outcome                                               Lead
+
+   1     Initiation and technical workshop   Network topology, SPAN sources, appliances and integrations    LinkShadow PM
+                                        agreed and documented.
+
+   2     Prerequisites and access            Prerequisites completed, firewall rules implemented and        Customer PM
+                                               tested, and site access arranged.
+
+ OIB NDR Implementation Project Plan
+
+
+                                                   Classification: CONFIDENTIAL                         Page 6 of 17
+
+--- PAGE 7 ---
+ #      Phase                       Outcome                                               Lead
+
+   3    Appliance deployment             Appliances installed, configured, licensed, upgraded and        LinkShadow
+                                             reachable.                                                    Consultant
+
+   4     Traffic ingestion and discovery      Mirrored traffic validated, network zones imported, assets       LinkShadow
+                                           discovered and baseline period initiated.                        Consultant
+
+   5     Identity and access                 Active Directory integrated and console authentication          LinkShadow
+                                           enabled.                                                     Consultant
+
+   6     Alerting and notification            Email and syslog alerting configured and confirmed at source    LinkShadow
+                                     and destination.                                              Consultant
+
+   7    Dashboard verification           Management, Asset and Identity Intelligence dashboards        LinkShadow
+                                                 verified with the Customer.                                    Consultant
+
+   8     Security device integrations        Each in-scope integration configured, tested and verified.       LinkShadow
+                                                                                                        Consultant
+
+   9    Tuning and optimization           User accounts created, tuning session delivered, whitelisting     LinkShadow
+                                            applied and post-baseline review completed.                    Consultant
+
+  10   Handover and closure             Documentation and knowledge transfer delivered, platform     Customer PM
+                                     handed over and acceptance obtained.
+
+
+
+Phase 1: Initiation and technical workshop
+
+  Activity                                                                  Owner
+
+ Conduct the project kickoff meeting and confirm objectives, stakeholders and success criteria.    LinkShadow PM
+
+ Confirm the project team, roles, responsibilities and escalation path.                          LinkShadow PM
+
+ Schedule the technical workshop with the Customer network and security teams.               LinkShadow PM
+
+ Conduct the technical workshop in accordance with the agenda in section 7.                   LinkShadow Consultant
+
+ Document the agreed appliances, SPAN sources, integrations and task owners.                 LinkShadow Consultant
+
+ Issue the workshop outcome to both parties as the agreed technical scope.                    LinkShadow Consultant
+
+ Baseline the planned dates in the project tracker.                                          LinkShadow PM
+
+ Share the project tracker with the Customer and confirm update responsibilities.               LinkShadow PM
+
+  Exit criteria: Workshop outcome issued and confirmed in writing by both Project Managers (M1).
+
+Phase 2: Prerequisites and access
+
+  Activity                                                                  Owner
+
+ Issue the Installation Prerequisites document to the Customer.                               LinkShadow Consultant
+
+ Complete and return the Installation Prerequisites document.                               Customer PM
+
+ Raise and approve the firewall change requests listed in section 9.4.                          Customer Network
+
+ Implement the firewall rules and verify end-to-end connectivity.                             Customer Network
+
+ Arrange data center access and, where required, remote access for LinkShadow engineers.       Customer Security
+
+ Provide network zone ranges, the static IP address list and the branch asset file.                Customer Network
+
+ Provide the security device inventory and confirm the integration scope.                      Customer Security
+
+  Exit criteria: Prerequisites completed, firewall rules verified and site confirmed ready for installation (M2).
+
+ OIB NDR Implementation Project Plan
+
+
+                                                   Classification: CONFIDENTIAL                         Page 7 of 17
+
+--- PAGE 8 ---
+Phase 3: Appliance deployment
+The following activities apply to each appliance listed in section 3.3. A Customer network engineer with
+knowledge of the network configuration shall be present in the data center throughout installation. The
+engineer days required at each site are defined in section 6.2.
+
+
+  Activity                                                                  Owner
+
+ Confirm appliance delivery to site, allocated rack space and dual power supply.                 Customer Facilities
+
+  Install, cable and power on the appliance.                                                LinkShadow Consultant
+
+ Complete the initial configuration: management IP, iDRAC, hostname, DNS and NTP.            LinkShadow Consultant
+
+ Verify console and iDRAC access from the management network.                             LinkShadow Consultant
+
+ Apply the license and upgrade the appliance to the agreed software version.                   LinkShadow Consultant
+
+ Configure the master and sensor relationship: register each sensor with the master and verify     LinkShadow Consultant
+ communication (multi-appliance deployments only).
+
+  Exit criteria: All appliances deployed, licensed and reachable (M3).
+
+Phase 4: Traffic ingestion and discovery
+
+  Activity                                                                  Owner
+
+ Configure the SPAN or mirror session on the core switch and on any additional switch or zone     Customer Network
+ agreed at the workshop.
+
+ Validate the mirrored traffic against the licensed throughput.                                LinkShadow Consultant
+
+ Verify that DHCP and DNS traffic are present in the mirrored traffic.                          LinkShadow Consultant
+
+ Import network zones and static subnets.                                                LinkShadow Consultant
+
+ Verify asset count and subnet visibility with the Customer.                                  LinkShadow Consultant
+
+ Restart Linkshadow Training.                                                           LinkShadow Consultant
+
+  Exit criteria: Traffic ingestion complete and asset discovery accepted by the Customer (M4).
+
+
+The behavioral analytics baseline requires several weeks of live traffic before detections stabilize. Phases 5 to 8 proceed in parallel
+with the baseline period.
+
+Phase 5: Identity and access (Active Directory)
+
+  Activity                                                                  Owner
+
+ Create the Active Directory service account with EventLogReaders membership and a non-       Customer Identity
+ expiring password.
+
+ Configure and test the Active Directory integration (LDAP or LDAPS).                          LinkShadow Consultant
+
+ Retrieve and verify users and groups.                                                    LinkShadow Consultant
+
+ Enable WebUI authentication through Active Directory.                                     LinkShadow Consultant
+
+  Exit criteria: Users and groups visible on the platform and Active Directory authentication operational.
+
+Phase 6: Alerting and notification
+
+  Activity                                                                  Owner
+
+ Provide SMTP server details and a sender account.                                        Customer Systems
+
+
+
+ OIB NDR Implementation Project Plan
+
+
+                                                   Classification: CONFIDENTIAL                         Page 8 of 17
+
+--- PAGE 9 ---
+  Activity                                                                  Owner
+
+ Configure SMTP and confirm delivery of a test alert email.                                   LinkShadow Consultant
+
+ Configure syslog forwarding from LinkShadow to the SIEM.                                  LinkShadow Consultant
+
+ Confirm syslog receipt and parsing on the SIEM.                                          Customer SIEM
+
+  Exit criteria: Test alert received through email and on the SIEM.
+
+Phase 7: Dashboard verification
+
+  Activity                                                                  Owner
+
+ Verify the Management dashboard.                                                     LinkShadow Consultant
+
+ Verify the Asset dashboard with the Customer.                                           Customer Security
+
+ Verify the Identity Intelligence dashboard with the Customer.                               Customer Security
+
+  Exit criteria: Dashboards reviewed and confirmed by the Customer security team.
+
+Phase 8: Security device integrations
+
+  Activity                                                                  Owner
+
+ Confirm the integration scope and provide integration credentials through the agreed secure     Customer Security
+ channel.
+
+ Configure, test and verify each integration listed in section 3.4.                              LinkShadow Consultant
+
+ Test response actions which are included in scope.                                         LinkShadow Consultant
+
+  Exit criteria: All agreed integrations operational, with a test result recorded for each (M5).
+
+Phase 9: Tuning and optimization
+
+  Activity                                                                  Owner
+
+ Create analyst and administrator accounts.                                               LinkShadow Consultant
+
+ Deliver the preliminary alert tuning session (two hours).                                    LinkShadow Consultant
+
+ Apply the anomaly whitelisting agreed with the Customer.                                  LinkShadow Consultant
+
+ Review detections on completion of the baseline period.                                    LinkShadow Consultant
+
+  Exit criteria: Tuning session delivered and post-baseline review completed.
+
+Phase 10: Handover and closure
+
+  Activity                                                                  Owner
+
+ Deliver the as-built document.                                                          LinkShadow Consultant
+
+ Deliver the user and administrator guides.                                                LinkShadow Consultant
+
+ Deliver the knowledge transfer session and record attendance.                              LinkShadow Consultant
+
+ Review open items, residual risks and deferred scope.                                      LinkShadow PM
+
+ Agree with the re-access procedure for future support cases and health checks.                 LinkShadow PM
+
+ Change the administrator and console passwords to Customer-owned credentials.              Customer Security
+
+ Remove LinkShadow implementation credentials and confirm Customer access.                LinkShadow Consultant
+
+  Brief the Customer on support contacts and the support case procedure.                      LinkShadow PM
+
+
+ OIB NDR Implementation Project Plan
+
+
+                                                   Classification: CONFIDENTIAL                         Page 9 of 17
+
+--- PAGE 10 ---
+  Activity                                                                  Owner
+
+ Sign acceptance for the delivered scope.                                                Customer PM
+
+  Exit criteria: Platform handed over on Customer-owned credentials and acceptance signed (M6).
+
+
+5.    Milestones
+
+ ID      Milestone                         Phase     Planned date      Completion evidence
+
+  M1    Technical workshop completed           1      07-10-2026       Workshop outcome confirmed in writing by
+                                                                        both Project Managers.
+
+  M2    Prerequisites completed and site          2      27-10-2026         Prerequisites document returned and firewall
+          ready                                                                      rules verified end to end.
+
+  M3    Appliances deployed, licensed and         3      02-11-2026        Console and iDRAC access verified and license
+          reachable                                                             applied on each appliance.
+
+  M4     Traffic ingestion and asset discovery       4      09-11-2026        Asset count and subnet visibility confirmed by
+          accepted                                                          the Customer.
+
+  M5    Agreed integrations operational           8      19-11-2026         Test result recorded for each in-scope
+                                                                                       integration.
+
+  M6    Platform handed over and project         10     10-12-2026       Customer access confirmed on Customer-
+          closed                                                 owned credentials and acceptance signed.
+
+
+6.    Indicative schedule
+Phase durations are confirmed during the technical workshop and baselined in the project tracker. Any delays
+in customer dependencies—such as firewall approvals, SPAN configuration, and the Active Directory service
+account—will extend the schedule by an equivalent period.
+
+6.1 Phase schedule
+
+ Phase                                   Lead                   Duration          Planned start     Planned end
+
+  1. Initiation and technical workshop          LinkShadow PM        2 Hours           07-10-2026       07-10-2026
+
+  2. Prerequisites and access                 Customer PM          1 days            27-10-2026       28-10-2026
+
+  3. Appliance deployment                   LinkShadow           4 days (1 day per   02-11-2026       05-11-2026
+                                              Consultant               appliance)
+
+  4. Traffic ingestion and discovery             LinkShadow           4 days            09-11-2026       12-11-2026
+                                              Consultant
+
+  5. Identity and access                      LinkShadow           3 Hours           16-11-2026       16-11-2026
+                                              Consultant
+
+  6. Alerting and notification                  LinkShadow           3 Hours           17-11-2026       17-11-2026
+                                              Consultant
+
+  7. Dashboard verification                   LinkShadow           2 Hours           18-11-2026       18-11-2026
+                                              Consultant
+
+  8. Security device integrations               LinkShadow           3 Hours           19-11-2026       19-11-2026
+                                              Consultant
+
+  9. Tuning and optimization                  LinkShadow           4 Hours           07-12-2026       08-12-2026
+                                              Consultant
+
+ OIB NDR Implementation Project Plan
+
+
+                                                   Classification: CONFIDENTIAL                        Page 10 of 17
+
+--- PAGE 11 ---
+ Phase                                   Lead                   Duration          Planned start     Planned end
+
+ 10. Handover and closure                  Customer PM          2 days            09-12-2026       10-12-2026
+
+ Behavioral baseline period                  LinkShadow           14 days           19-11-2026       03-12-2026
+ ** Is not included in man days                Consultant
+
+6.2 Effort per site
+The following table defines the LinkShadow engineer days required at each site for appliance installation,
+traffic ingestion and master and sensor configuration. One row is completed for each appliance listed in
+section 3.3.
+
+
+  Site / location                Appliance                 Role        Installation and         Traffic         Master and       Total (days)
+                                                                         configuration       ingestion           sensor
+                                                                              (days)            (days)         configuration
+                                                                                                                    (days)
+
+ OIB-DC                   LS-SL-CN3GT1-3Y       Master          1.0             1.0           N/A             2.0
+
+ OIB-HQ                  LS-SL-CN3GT1-3Y       Sensor          1.0             0.5              0.5             2.0
+
+ OIB-DR                   LS-SR1G-3Y            Sensor          1.0             0.5              0.5             2.0
+
+ OIB-BCP                  LS-SR500-3Y            Sensor          1.0             0.5              0.5             2.0
+
+ Total engineer days                                                 3.0             2.0              1.0             6.0
+
+
+
+
+  Activity                       Scope of work                                                         Delivery
+
+  Installation and configuration     Racking, cabling and power-on; initial configuration of management IP,  On site
+                                 iDRAC, hostname, DNS and NTP; verification of console and iDRAC
+                                     access; license activation; software upgrade to the agreed version.
+
+  Traffic ingestion                    Verification of each SPAN input; validation of mirrored traffic against    On site or remote
+                                 the licensed throughput; confirmation of DHCP and DNS traffic;
+                                       verification of asset discovery for the subnets at the site.
+
+ Master and sensor                Registration of the sensor with the master; verification of             Remote
+ configuration                  communication on TCP 443, TCP 22 and TCP 20514; confirmation that
+                                  sensor traffic and assets are visible in the master console.
+
+6.3 Scheduling assumptions
+ •  Effort is stated in engineer days of eight (8) working hours for one LinkShadow engineer.
+ •  Installation at a site commences only after the Phase 2 prerequisites for that site are complete.
+ • Each sensor site is scheduled after the master is operational, as master and sensor configuration
+    requires a reachable master over L3
+ •  Delays at a site caused by incomplete prerequisites, or by the unavailability of the Customer network
+    engineer, result in rescheduling of that site visit.
+
+
+7.    Technical workshop agenda
+The technical workshop is conducted prior to the installation of any appliance. The documented outcome
+constitutes the agreed technical scope of the project. The workshop addresses the following items:
+
+ • Network topology, covering core, distribution, access, data center and branch sites.
+ •  Traffic flows, covering user to internet, server to DMZ, user to server and east-west traffic.
+
+ OIB NDR Implementation Project Plan
+
+
+                                                   Classification: CONFIDENTIAL                        Page 11 of 17
+
+--- PAGE 12 ---
+ • Expected throughput at each mirror point, assessed against the licensed appliance capacity.
+ • SPAN sources, specifying the switches and zones to be mirrored and the target appliance and SPAN port
+     for each.
+ •  Confirmation of DHCP and DNS traffic visibility in the proposed mirror configuration.
+ • Network zones, covering DMZ, VPN, proxy, NAT, server, VOIP, wired and wireless user subnets, and
+    branch offices.
+ •  Appliance placement, rack locations and cabling media (copper or fiber).
+ • Master and sensor roles for multi-appliance deployments.
+ •  Security device inventory, covering firewall, EDR, SIEM, proxy, vulnerability scanner and identity
+    platforms.
+ •  Integrations in scope.
+ •  Active Directory structure, covering domains, domain controllers and the service account.
+ •  Alerting destinations, covering the SMTP server and SIEM syslog target.
+ • Any requirement that affects appliance sizing or licensing, to be raised as a change request.
+
+
+8.    Roles and responsibilities
+
+8.1 Project roles
+
+ Role                               Responsibilities
+
+ LinkShadow PM                  Responsible for the project plan and schedule, progress meetings, the issue log and escalation
+                            on behalf of LinkShadow.
+
+ LinkShadow Consultant           Responsible for the technical workshop, platform deployment and configuration, integrations,
+                                     tuning, documentation and knowledge transfer.
+
+ LinkShadow Support             Responsible for support cases during the project and after handover. Case references are
+                                    prefixed LSSR.
+
+ Partner (where engaged)         Responsible for the coordination and delivery activities defined in the partner scope.
+
+ Customer PM                      Single point of contact for the Customer. Responsible for internal coordination, change
+                                  approval and acceptance.
+
+ Customer Network               Responsible for IP address allocation, network zone information, SPAN configuration and
+                                        firewall changes.
+
+ Customer Security               Responsible for the security device inventory, integration credentials, dashboard verification
+                              and receipt of the platform at handover.
+
+ Customer Identity                Responsible for the creation and maintenance of the Active Directory service account.
+
+ Customer Systems               Responsible for SMTP server details and the sender account.
+
+ Customer Facilities               Responsible for rack space, power, cabling and data center access.
+
+ Customer SIEM                  Responsible for confirming receipt and parsing of LinkShadow syslog on the SIEM.
+
+8.2 Responsibility matrix
+R: Responsible. A: Accountable. C: Consulted. I: Informed.
+
+
+ Phase                          LS PM      LS Cons.      Partner     CU PM     CU Net.    CU Sec.      CU      CU Fac.    CU SIEM
+                                                                                                                             Id./Sys.
+
+  1. Initiation and            A        R        C        R        C        C        C                  I         C
+ workshop
+
+
+
+ OIB NDR Implementation Project Plan
+
+
+                                                   Classification: CONFIDENTIAL                        Page 12 of 17
+
+--- PAGE 13 ---
+ Phase                          LS PM      LS Cons.      Partner     CU PM     CU Net.    CU Sec.      CU      CU Fac.    CU SIEM
+                                                                                                                             Id./Sys.
+
+  2. Prerequisites and          C        C                   I        A        R        R        R        R                  I
+ access
+
+  3. Appliance deployment      A        R        C                  I         C                   I                   I         R                  I
+
+  4. Traffic ingestion          A        R                  I                   I         R        C                  I                   I                   I
+
+  5. Identity and access        A        R                  I                   I                   I                   I         R                  I                   I
+
+  6. Alerting                A        R                  I                   I         C                   I         R                  I         R
+
+  7. Dashboards             A        R                  I                   I                   I         R                  I                   I                   I
+
+  8. Integrations             A        R        C                  I         C        R                  I                   I         C
+
+  9. Tuning                 A        R                  I                   I                   I         R                  I                   I                   I
+
+ 10. Handover and closure      R        R                  I        A                  I         R                  I                   I                   I
+
+The Partner column applies only where a partner is engaged in the project.
+
+
+9.   Customer prerequisites
+The detailed requirements are specified in the LinkShadow Installation Prerequisites document. The following
+prerequisites shall be completed before the installation date is confirmed.
+
+9.1 Site and hardware
+ • One rack unit (1U) per appliance with two power connections.
+ • One copper cable for management and one copper cable for iDRAC per appliance, together with copper
+    or fiber cabling for each SPAN input.
+ •  Keyboard, monitor and physical access to each appliance during installation.
+ • Attendance of a Customer network engineer during installation.
+
+9.2 Network and traffic
+ • Two IP addresses per appliance (management and iDRAC), each with subnet mask, default gateway and
+   DNS server, and an NTP server for time synchronization.
+ • SPAN or mirror configuration on the core switch and on any additional switch or zone agreed at the
+    workshop.
+ • Mirrored traffic covering user to internet, server to internet or DMZ, and user to server communication.
+ • DHCP and DNS traffic within the mirrored traffic. This requirement is mandatory for hostname and MAC
+    address identification.
+ • Network zone ranges for DMZ, VPN, proxy, NAT, server, VOIP, wired and wireless user subnets, and
+    branch offices.
+ • A CSV file containing hostname, MAC address and IP address for statically addressed assets and for
+    branch offices whose DHCP traffic is not mirrored.
+
+9.3 Identity and alerting.
+ • A standard domain user account with EventLogReaders membership and a non-expiring password.
+ • Read permission on the following attributes: sn, displayName, givenName, sAMAccountName,
+    thumbnailPhoto, manager, mail, department, mobile, title, employeeID, memberOf and
+    distinguishedName.
+ • Domain distinguished name, domain controller hostname and IP address.
+
+ OIB NDR Implementation Project Plan
+
+
+                                                   Classification: CONFIDENTIAL                        Page 13 of 17
+
+--- PAGE 14 ---
+ • SMTP server address, port and sender address.
+ • A list of service accounts for dedicated service account alerting (optional).
+
+9.4 Firewall and connectivity.
+
+ Source                         Destination                       Port                    Purpose
+
+ User or management VLAN      LinkShadow management IP       TCP 443, TCP 22        Web and CLI access
+
+ User or management VLAN      LinkShadow iDRAC IP             TCP 443                iDRAC access
+
+ Security devices and SIEM       LinkShadow management IP       TCP 514, UDP 514          Syslog reception
+
+ LinkShadow master            SIEM or syslog server           UDP 514                   Syslog alert forwarding
+
+ LinkShadow master          SMTP server                   TCP 25 or 587             Email alerting
+
+ LinkShadow master           Domain controllers              TCP 389, TCP 636        LDAP and LDAPS user
+                                                                                             information
+
+ LinkShadow master          DNS server                  UDP 53              Name resolution
+
+ LinkShadow master           NTP server                  UDP 123                Time synchronization
+
+ LinkShadow master              api.linkshadow.com,             TCP 443                  Threat intelligence and
+                                support.linkshadow.com                                    software updates
+
+ LinkShadow master            LinkShadow sensor IP            TCP 443, TCP 22          Master to sensor
+                                                                                    communication
+
+ LinkShadow sensors            LinkShadow master IP            TCP 20514               Sensor to master
+                                                                                    communication
+
+ LinkShadow master            Each in-scope integration         TCP 443                 Enrichment and response
+                                                                                        through API
+
+All firewall rules shall be implemented and verified end to end before the installation date. Change approval alone does not satisfy this
+prerequisite.
+
+9.5 Integration inputs
+For each integration listed in section 3.4, the Customer will provide the management IP address and an API
+account with the permissions specified by LinkShadow. All credentials must be provided in accordance with
+Section 12.
+
+
+10.  Governance and communication
+ • Each party shall nominate a Project Manager as the single point of contact for the duration of the
+     project.
+ •  Progress meetings shall be held at a fixed recurring time, <weekly on day and time>. Each meeting
+    reviews tasks due, blocked tasks, open issues and progress towards the next milestone.
+ • The project tracker is shared with the Customer at project initiation. Each team is responsible for
+    updating the status of its assigned tasks.
+ •  Issues, risks, support cases and change requests are recorded in the issue log. LinkShadow support cases
+    are recorded with their LSSR reference. Customer-side issues are recorded without a case reference.
+
+
+
+
+
+ OIB NDR Implementation Project Plan
+
+
+                                                   Classification: CONFIDENTIAL                        Page 14 of 17
+
+--- PAGE 15 ---
+10.1 Escalation path
+
+ Level           LinkShadow                   Customer                         Escalation trigger
+
+       1           Nikita Punia                     Jordan Arthur                      Issue not resolved at working team
+                                                                                                        level.
+
+       2         Zeeshan Shaheen                                                     Issue not resolved within 3 business
+                                                                                 days at level 1, or a milestone date at
+                                                                                                                risk.
+
+
+11.  Change management
+Any change to scope, deliverables, effort or timeline shall be submitted as a change request. LinkShadow will
+assess the impact on schedule and effort, and the change will proceed only upon written approval by both
+parties. Work continues against the agreed scope until the change request is approved.
+
+Changes typically subject to a change request include additional SPAN sources, additional sites or appliances,
+mirrored traffic exceeding the licensed throughput, and integrations requested after the technical workshop.
+
+
+12.   Credential handling
+Passwords, API keys, client secrets and private keys shall not be recorded in this document, the project tracker,
+the issue log or email correspondence. Credentials shall be exchanged only through the secure channel agreed
+at project initiation. The project records only the credential provider, the date of handover and the channel
+used.
+
+
+13.   Risks and mitigations
+
+ Risk                          Impact                         Mitigation                        Owner
+
+ DHCP and DNS traffic absent     Incomplete hostname and       Confirm at the technical workshop and     Customer
+ from the mirrored traffic.     MAC address identification;       validate in Phase 4 prior to the asset      Network
+                                   asset discovery cannot be        discovery review.
+                                 accepted.
+
+ Aggregate mirrored traffic       Packet loss and missed           Assess throughput per mirror point at      LinkShadow
+ exceeds the licensed             detections; appliance upgrade    the technical workshop and validate in     Consultant
+ throughput.                  and change request required.    Phase 4.
+
+ Firewall changes not approved   On-site configuration cannot     Raise change requests immediately after   Customer
+ before the installation date.     be completed, resulting in a      the technical workshop. Confirm the      Network
+                                rescheduled visit.                  installation date only after M2.
+
+ Customer network engineer      Cabling and SPAN issues        Nominate the engineer in Phase 2 and     Customer PM
+ unavailable during installation.   cannot be resolved during the    confirm availability two business days
+                                      installation visit.                before installation.
+
+ Active Directory service           Identity Intelligence data         Configure a non-expiring password.       Customer
+ account password expires or     ceases to update after go-live.   Ownership of the account transfers to       Identity
+ read permissions are revoked.                                  the Customer at handover.
+
+
+
+
+
+ OIB NDR Implementation Project Plan
+
+
+                                                   Classification: CONFIDENTIAL                        Page 15 of 17
+
+--- PAGE 16 ---
+14.  Roll Back Plan
+In the event of an unsuccessful LinkShadow NDR implementation or any unexpected impact on the customer's
+production environment, the implementation activities will be suspended, and the approved rollback
+procedure will be initiated. All newly configured SPAN sessions, firewall policies, integrations, and related
+infrastructure changes will be reverted to their previous state. The LinkShadow appliances will be safely
+isolated if required, and the customer's network and security teams will validate that all production services
+are operating normally before confirming rollback completion.
+
+
+15.  Handover and acceptance
+Handover is complete once the customer takes control of the platform using customer-owned credentials.
+Acceptance is signed after the credential change has been completed.
+
+15.1 Deliverables
+ •  As-built document describing the platform as configured.
+ • User and administrator guides.
+ • Knowledge transfer session, with attendance recorded.
+
+15.2 Handover procedure
+ • Review and agreement of open items, residual risks and deferred scope.
+ • Change of administrator and console passwords to Customer-owned credentials.
+ • Removal of LinkShadow implementation credentials and confirmation of Customer access.
+ • Agreement of the re-access procedure for future support cases and health checks.
+ •  Briefing on support contacts and the support case procedure.
+ •  Signature of acceptance for the delivered scope.
+
+15.3 Service accounts retained after handover
+The Active Directory service account, the SMTP account and the integration API accounts remain in use after
+handover and are owned by the Customer. Any change to the password or permissions of these accounts must
+be applied in the LinkShadow platform at the same time to keep dependent functions working.
+
+15.4 Post-handover support
+
+ Email                              support@linkshadow.com
+
+ Telephone (EMEA and APAC)         +971 800 78275465
+
+
+16.   Project contacts
+
+ Role                     Name                       Email                            Telephone
+
+ LinkShadow Project Manager        Nikita Punia                n.punia@linkshadow.com          +971 52 513 6630
+
+ LinkShadow Consultant           Zeeshan Shaheen            zeeshan@linkshadow.com          +971 52 261 3060
+
+ LinkShadow Support              Support desk               support@linkshadow.com          +971 800 78275465
+
+ Partner Project Manager             T. Phaneendra Kumar Reddy   p.talamanchi@kr.om
+
+ Customer Project Manager         Jordan Arthur               Jordan.Arthur@oib.om
+
+
+
+ OIB NDR Implementation Project Plan
+
+
+                                                   Classification: CONFIDENTIAL                        Page 16 of 17
+
+--- PAGE 17 ---
+ Role                     Name                       Email                            Telephone
+
+ Customer Technical Lead        Ahmed Al Ghamari          Ahmed.AlGhamari@oib.om
+
+ Customer Network Lead             Adil Al Sinawi                Adil.AlSinawi@oib.om
+
+ Customer Security Lead         Ahmed Al Ghamari          Ahmed.AlGhamari@oib.om
+
+ Customer Identity Lead         Ahmed Al Ghamari          Ahmed.AlGhamari@oib.om
+
+
+
+17.  Plan approval
+The signatories below approve this project plan as the basis for delivery. Any subsequent change is subject to
+the change management process defined in section 11.
+
+
+ LinkShadow                                   Oman Investment Bank
+
+ Name                                        Name              Jordan Arthur
+
+  Title                                                                     Title
+
+
+ Signature                                                     Signature
+
+
+
+
+ Date                                                   Date
+
+
+
+
+
+ OIB NDR Implementation Project Plan
+
+
+                                                   Classification: CONFIDENTIAL                        Page 17 of 17

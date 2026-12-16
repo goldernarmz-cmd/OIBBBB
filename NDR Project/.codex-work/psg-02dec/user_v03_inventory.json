@@ -1,0 +1,2207 @@
+[
+  {
+    "slide": 1,
+    "slide_id": 256,
+    "show": null,
+    "shapes": [
+      {
+        "id": 77,
+        "name": "Title 1",
+        "type": "TEXT_BOX (17)",
+        "x": 130.33425196850393,
+        "y": 616.4211811023622,
+        "w": 1040.0,
+        "h": 210.0,
+        "text": "NDR & Brand\nProtection Project",
+        "runs": [
+          {
+            "text": "NDR & Brand",
+            "font": "Calibri",
+            "size": 80.0,
+            "bold": true
+          },
+          {
+            "text": "Protection Project",
+            "font": "Calibri",
+            "size": 80.0,
+            "bold": true
+          }
+        ]
+      },
+      {
+        "id": 78,
+        "name": "Title 1",
+        "type": "TEXT_BOX (17)",
+        "x": 130.33425196850393,
+        "y": 837.9428346456693,
+        "w": 1050.0,
+        "h": 101.78425196850394,
+        "text": "Jordan Arthur\n2 December 2026",
+        "runs": [
+          {
+            "text": "Jordan Arthur",
+            "font": "Calibri",
+            "size": 36.0,
+            "bold": null
+          },
+          {
+            "text": "2 December 2026",
+            "font": "Calibri",
+            "size": 36.0,
+            "bold": null
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Image",
+        "type": "PICTURE (13)",
+        "x": 130.33425196850393,
+        "y": 191.16503937007874,
+        "w": 700.8425984251968,
+        "h": 177.89984251968505
+      },
+      {
+        "id": 3,
+        "name": "Image",
+        "type": "PICTURE (13)",
+        "x": 1197.6867716535432,
+        "y": 369.0648818897638,
+        "w": 722.3132283464566,
+        "h": 710.9351181102362
+      },
+      {
+        "id": 79,
+        "name": "TextBox 78",
+        "type": "TEXT_BOX (17)",
+        "x": 130.0,
+        "y": 470.0,
+        "w": 1060.0,
+        "h": 105.0,
+        "text": "Project Steering Group Meeting\nStatus at 1 December 2026",
+        "runs": [
+          {
+            "text": "Project Steering Group Meeting",
+            "font": "Calibri",
+            "size": 36.0,
+            "bold": false
+          },
+          {
+            "text": "Status at 1 December 2026",
+            "font": "Calibri",
+            "size": 36.0,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "id": 80,
+        "name": "TextBox 79",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 1015.0,
+        "w": 1070.0,
+        "h": 34.0,
+        "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  1",
+        "runs": [
+          {
+            "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  1",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 2,
+    "slide_id": 257,
+    "show": null,
+    "shapes": [
+      {
+        "id": 82,
+        "name": "Rectangle 12",
+        "type": "TEXT_BOX (17)",
+        "x": 1093.0128346456693,
+        "y": 212.80062992125985,
+        "w": 774.6266929133858,
+        "h": 798.3508661417322,
+        "text": "Agenda\nProject Summary\nVisual Update\nProject Schedule\nShipment Schedule\nMovement Readiness\nIT Migration\nMovement Plan\nKey Action Items\nChange Request Log\nKey Risks\nKey Issues\nProject Budget Summary\nRecommendation\nRecommendations and Approvals",
+        "runs": [
+          {
+            "text": "Agenda",
+            "font": "Calibri",
+            "size": 66.0,
+            "bold": true
+          },
+          {
+            "text": "Project Summary",
+            "font": "Calibri",
+            "size": 28.0,
+            "bold": false
+          },
+          {
+            "text": "Visual Update",
+            "font": "Calibri",
+            "size": 28.0,
+            "bold": false
+          },
+          {
+            "text": "Project Schedule",
+            "font": "Calibri",
+            "size": 28.0,
+            "bold": false
+          },
+          {
+            "text": "Shipment Schedule",
+            "font": "Calibri",
+            "size": 28.0,
+            "bold": false
+          },
+          {
+            "text": "Movement Readiness",
+            "font": "Calibri",
+            "size": 28.0,
+            "bold": false
+          },
+          {
+            "text": "IT Migration",
+            "font": "Calibri",
+            "size": 28.0,
+            "bold": false
+          },
+          {
+            "text": "Movement Plan",
+            "font": "Calibri",
+            "size": 28.0,
+            "bold": false
+          },
+          {
+            "text": "Key Action Items",
+            "font": "Calibri",
+            "size": 28.0,
+            "bold": false
+          },
+          {
+            "text": "Change Request Log",
+            "font": "Calibri",
+            "size": 28.0,
+            "bold": false
+          },
+          {
+            "text": "Key Risks",
+            "font": "Calibri",
+            "size": 28.0,
+            "bold": false
+          },
+          {
+            "text": "Key Issues",
+            "font": "Calibri",
+            "size": 28.0,
+            "bold": false
+          },
+          {
+            "text": "Project Budget Summary",
+            "font": "Calibri",
+            "size": 28.0,
+            "bold": false
+          },
+          {
+            "text": "Recommendation",
+            "font": "Calibri",
+            "size": 28.0,
+            "bold": false
+          },
+          {
+            "text": "Recommendations and Approvals",
+            "font": "Calibri",
+            "size": 28.0,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "id": 85,
+        "name": "Image",
+        "type": "PICTURE (13)",
+        "x": 126.14472440944881,
+        "y": 90.18433070866142,
+        "w": 700.8425984251968,
+        "h": 177.89984251968505
+      },
+      {
+        "id": 2,
+        "name": "Image",
+        "type": "PICTURE (13)",
+        "x": 0.0,
+        "y": 520.3555905511811,
+        "w": 610.5629133858267,
+        "h": 559.6444094488189
+      },
+      {
+        "id": 86,
+        "name": "TextBox 85",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 1015.0,
+        "w": 1070.0,
+        "h": 34.0,
+        "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  2",
+        "runs": [
+          {
+            "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  2",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 3,
+    "slide_id": 264,
+    "show": null,
+    "shapes": [
+      {
+        "id": 8,
+        "name": "Title 1",
+        "type": "TEXT_BOX (17)",
+        "x": 1194.313937007874,
+        "y": 958.5902362204724,
+        "w": 696.7711023622047,
+        "h": 101.78425196850394,
+        "text": "Project Summary",
+        "runs": [
+          {
+            "text": "Project Summary",
+            "font": "Calibri",
+            "size": null,
+            "bold": null
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Image",
+        "type": "PICTURE (13)",
+        "x": 112.81393700787402,
+        "y": 90.18433070866142,
+        "w": 402.6052755905512,
+        "h": 102.19614173228346
+      },
+      {
+        "id": 9,
+        "name": "Table 8",
+        "type": "TABLE (19)",
+        "x": 112.0,
+        "y": 273.0,
+        "w": 1695.0,
+        "h": 485.83338582677163,
+        "table": [
+          [
+            "Project Name",
+            "NDR & Brand Protection",
+            "Project Sponsor",
+            "Mohammad Amir"
+          ],
+          [
+            "Project Manager",
+            "Jordan Arthur",
+            "Third Party Provider(s)",
+            "LinkShadow / KR\nSOCRadar / DreamLab"
+          ],
+          [
+            "Technical Lead",
+            "Ahmed Al Ghamari",
+            "Network Lead",
+            "Adil Al Sinawi"
+          ],
+          [
+            "Kick-Off Date",
+            "7 July 2026",
+            "Approved Closure Date",
+            "12 November 2026"
+          ],
+          [
+            "Project Badging",
+            "Cost RAG",
+            "Schedule RAG",
+            "Scope RAG"
+          ],
+          [
+            "",
+            "GREEN",
+            "RED",
+            "GREEN"
+          ]
+        ]
+      },
+      {
+        "id": 10,
+        "name": "TextBox 9",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 817.0,
+        "w": 1695.0,
+        "h": 70.0,
+        "text": "NDR: 61% (31/51). Brand Protection live. Proposed closure: 14 January 2027, pending approval. Scope/Cost Green: last confirmed; Schedule Red: 22 October. Integration capability risk remains open.",
+        "runs": [
+          {
+            "text": "NDR: 61% (31/51). Brand Protection live. Proposed closure: 14 January 2027, pending approval. Scope/Cost Green: last confirmed; Schedule Red: 22 October. Integration capability risk remains open.",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "name": "TextBox 10",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 1015.0,
+        "w": 1070.0,
+        "h": 34.0,
+        "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  3",
+        "runs": [
+          {
+            "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  3",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 4,
+    "slide_id": 270,
+    "show": null,
+    "shapes": [
+      {
+        "id": 8,
+        "name": "Title 1",
+        "type": "TEXT_BOX (17)",
+        "x": 1194.313937007874,
+        "y": 958.5902362204724,
+        "w": 696.7711023622047,
+        "h": 101.78425196850394,
+        "text": "Visual Update",
+        "runs": [
+          {
+            "text": "Visual Update",
+            "font": "Calibri",
+            "size": null,
+            "bold": null
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Image",
+        "type": "PICTURE (13)",
+        "x": 112.81393700787402,
+        "y": 90.18433070866142,
+        "w": 402.6052755905512,
+        "h": 102.19614173228346
+      },
+      {
+        "id": 9,
+        "name": "TextBox 8",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 215.0,
+        "w": 1695.0,
+        "h": 115.0,
+        "text": "Implementation continues to advance",
+        "runs": [
+          {
+            "text": "Implementation continues to advance",
+            "font": "Calibri",
+            "size": 72.0,
+            "bold": true
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "Rectangle 9",
+        "type": "AUTO_SHAPE (1)",
+        "x": 112.0,
+        "y": 365.0,
+        "w": 366.0,
+        "h": 185.0,
+        "text": "",
+        "runs": []
+      },
+      {
+        "id": 11,
+        "name": "TextBox 10",
+        "type": "TEXT_BOX (17)",
+        "x": 132.0,
+        "y": 380.0,
+        "w": 326.0,
+        "h": 100.0,
+        "text": "61%",
+        "runs": [
+          {
+            "text": "61%",
+            "font": "Calibri",
+            "size": 80.0,
+            "bold": true
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "name": "TextBox 11",
+        "type": "TEXT_BOX (17)",
+        "x": 132.0,
+        "y": 488.0,
+        "w": 326.0,
+        "h": 55.0,
+        "text": "Overall complete",
+        "runs": [
+          {
+            "text": "Overall complete",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "name": "Rectangle 12",
+        "type": "AUTO_SHAPE (1)",
+        "x": 555.0,
+        "y": 365.0,
+        "w": 366.0,
+        "h": 185.0,
+        "text": "",
+        "runs": []
+      },
+      {
+        "id": 14,
+        "name": "TextBox 13",
+        "type": "TEXT_BOX (17)",
+        "x": 575.0,
+        "y": 380.0,
+        "w": 326.0,
+        "h": 100.0,
+        "text": "31 / 51",
+        "runs": [
+          {
+            "text": "31 / 51",
+            "font": "Calibri",
+            "size": 80.0,
+            "bold": true
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "name": "TextBox 14",
+        "type": "TEXT_BOX (17)",
+        "x": 575.0,
+        "y": 488.0,
+        "w": 326.0,
+        "h": 55.0,
+        "text": "Done / tasks in scope",
+        "runs": [
+          {
+            "text": "Done / tasks in scope",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "name": "Rectangle 15",
+        "type": "AUTO_SHAPE (1)",
+        "x": 998.0,
+        "y": 365.0,
+        "w": 366.0,
+        "h": 185.0,
+        "text": "",
+        "runs": []
+      },
+      {
+        "id": 17,
+        "name": "TextBox 16",
+        "type": "TEXT_BOX (17)",
+        "x": 1018.0,
+        "y": 380.0,
+        "w": 326.0,
+        "h": 100.0,
+        "text": "12",
+        "runs": [
+          {
+            "text": "12",
+            "font": "Calibri",
+            "size": 80.0,
+            "bold": true
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "name": "TextBox 17",
+        "type": "TEXT_BOX (17)",
+        "x": 1018.0,
+        "y": 488.0,
+        "w": 326.0,
+        "h": 55.0,
+        "text": "In progress",
+        "runs": [
+          {
+            "text": "In progress",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "name": "Rectangle 18",
+        "type": "AUTO_SHAPE (1)",
+        "x": 1441.0,
+        "y": 365.0,
+        "w": 366.0,
+        "h": 185.0,
+        "text": "",
+        "runs": []
+      },
+      {
+        "id": 20,
+        "name": "TextBox 19",
+        "type": "TEXT_BOX (17)",
+        "x": 1461.0,
+        "y": 380.0,
+        "w": 326.0,
+        "h": 100.0,
+        "text": "11",
+        "runs": [
+          {
+            "text": "11",
+            "font": "Calibri",
+            "size": 80.0,
+            "bold": true
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "name": "TextBox 20",
+        "type": "TEXT_BOX (17)",
+        "x": 1461.0,
+        "y": 488.0,
+        "w": 326.0,
+        "h": 55.0,
+        "text": "Overdue",
+        "runs": [
+          {
+            "text": "Overdue",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "name": "Rectangle 21",
+        "type": "AUTO_SHAPE (1)",
+        "x": 112.0,
+        "y": 592.0,
+        "w": 1695.0,
+        "h": 46.0,
+        "text": "",
+        "runs": []
+      },
+      {
+        "id": 23,
+        "name": "Rectangle 22",
+        "type": "AUTO_SHAPE (1)",
+        "x": 112.0,
+        "y": 592.0,
+        "w": 1030.2940944881889,
+        "h": 46.0,
+        "text": "",
+        "runs": []
+      },
+      {
+        "id": 24,
+        "name": "TextBox 23",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 688.0,
+        "w": 1695.0,
+        "h": 135.0,
+        "text": "Brand Protection live  •  Core NDR platform integrated\nIdentity, alerting, dashboards and Azure foundations reported complete",
+        "runs": [
+          {
+            "text": "Brand Protection live  •  Core NDR platform integrated",
+            "font": "Helvetica Neue",
+            "size": 36.0,
+            "bold": false
+          },
+          {
+            "text": "Identity, alerting, dashboards and Azure foundations reported complete",
+            "font": "Helvetica Neue",
+            "size": 36.0,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "name": "TextBox 24",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 870.0,
+        "w": 1695.0,
+        "h": 70.0,
+        "text": "Latest tracker: 31 Done, 12 In Progress, 8 Not Started, 0 Blocked and 11 Overdue. Completion is an unweighted supplier task count.",
+        "runs": [
+          {
+            "text": "Latest tracker: 31 Done, 12 In Progress, 8 Not Started, 0 Blocked and 11 Overdue. Completion is an unweighted supplier task count.",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "name": "TextBox 25",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 1015.0,
+        "w": 1070.0,
+        "h": 34.0,
+        "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  4",
+        "runs": [
+          {
+            "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  4",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 5,
+    "slide_id": 3478,
+    "show": null,
+    "shapes": [
+      {
+        "id": 3,
+        "name": "Image",
+        "type": "PICTURE (13)",
+        "x": 112.81393700787402,
+        "y": 90.18433070866142,
+        "w": 402.6052755905512,
+        "h": 102.19614173228346
+      },
+      {
+        "id": 9,
+        "name": "TextBox 8",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 200.88047244094489,
+        "w": 1695.0,
+        "h": 115.0,
+        "text": "Three further tasks are now marked Done",
+        "runs": [
+          {
+            "text": "Three further tasks are now marked Done",
+            "font": "Calibri",
+            "size": 72.0,
+            "bold": true
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "Table 9",
+        "type": "TABLE (19)",
+        "x": 352.5,
+        "y": 357.5,
+        "w": 1215.0,
+        "h": 365.0,
+        "table": [
+          [
+            "Task",
+            "Previous status",
+            "Latest status"
+          ],
+          [
+            "Sensor deployment / validation row\n(planned 5 November)",
+            "In Progress",
+            "Done"
+          ],
+          [
+            "Create analyst and administrator accounts",
+            "Not Started",
+            "Done"
+          ],
+          [
+            "Apply agreed anomaly whitelisting",
+            "Not Started",
+            "Done"
+          ]
+        ]
+      },
+      {
+        "id": 12,
+        "name": "TextBox 11",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 1015.0,
+        "w": 1070.0,
+        "h": 34.0,
+        "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  5",
+        "runs": [
+          {
+            "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  5",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 6,
+    "slide_id": 3485,
+    "show": null,
+    "shapes": [
+      {
+        "id": 3,
+        "name": "Image",
+        "type": "PICTURE (13)",
+        "x": 112.81393700787402,
+        "y": 90.18433070866142,
+        "w": 402.6052755905512,
+        "h": 102.19614173228346
+      },
+      {
+        "id": 9,
+        "name": "TextBox 8",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 200.88047244094489,
+        "w": 1695.0,
+        "h": 87.24377952755906,
+        "text": "Product Demonstrations ",
+        "runs": [
+          {
+            "text": "Product Demonstrations ",
+            "font": "Calibri",
+            "size": 72.0,
+            "bold": true
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "name": "TextBox 11",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 1015.0,
+        "w": 1070.0,
+        "h": 34.0,
+        "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  5",
+        "runs": [
+          {
+            "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  5",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 7,
+    "slide_id": 271,
+    "show": null,
+    "shapes": [
+      {
+        "id": 8,
+        "name": "Title 1",
+        "type": "TEXT_BOX (17)",
+        "x": 1012.6010236220473,
+        "y": 90.18433070866142,
+        "w": 794.5850393700788,
+        "h": 101.78425196850394,
+        "text": "Project Schedule",
+        "runs": [
+          {
+            "text": "Project Schedule",
+            "font": "Calibri",
+            "size": null,
+            "bold": null
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Image",
+        "type": "PICTURE (13)",
+        "x": 112.81393700787402,
+        "y": 90.18433070866142,
+        "w": 402.6052755905512,
+        "h": 102.19614173228346
+      },
+      {
+        "id": 9,
+        "name": "Table 8",
+        "type": "TABLE (19)",
+        "x": 112.0,
+        "y": 250.0,
+        "w": 1695.0,
+        "h": 660.2664566929134,
+        "table": [
+          [
+            "Description",
+            "Scope / timing",
+            "Current anticipated dates",
+            "Status",
+            "Remarks"
+          ],
+          [
+            "M1 Workshop",
+            "Technical scope / planning",
+            "7 Oct 2026",
+            "Done",
+            ""
+          ],
+          [
+            "M2 Prerequisites / access",
+            "Firewall / access / inventory",
+            "27–28 Oct 2026",
+            "Done",
+            ""
+          ],
+          [
+            "M3 Appliance deployment",
+            "Master + 3 sensors",
+            "2–5 Nov 2026",
+            "Done",
+            ""
+          ],
+          [
+            "M4 Traffic / discovery",
+            "SPAN, throughput, DHCP / DNS",
+            "9–12 Nov 2026",
+            "Done",
+            ""
+          ],
+          [
+            "Identity / alerting / dashboards",
+            "AD, SMTP and SIEM",
+            "16 /17 /18 Nov plan",
+            "Done",
+            "Actual AD 12 Nov, SMTP 3 Nov, dashboards by 22 Nov"
+          ],
+          [
+            "M5 Integrations / response",
+            "Remaining integrations / tests",
+            "19 Nov–9 Dec 2026",
+            "In Progress",
+            "Azure Done; response tests Not Started"
+          ],
+          [
+            "Tuning / review",
+            "Session, accounts, whitelisting",
+            "6–8 Dec 2026",
+            "Partly complete",
+            "Accounts / whitelisting Done; review Not Started"
+          ],
+          [
+            "M6 Vendor handover",
+            "Docs, KT, credentials, acceptance",
+            "9–10 Dec 2026",
+            "Not Started",
+            "Supplier target; bank closure separately proposed"
+          ]
+        ]
+      },
+      {
+        "id": 10,
+        "name": "TextBox 9",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 950.0,
+        "w": 1695.0,
+        "h": 29.081259842519685,
+        "text": "Vendor target: 10 December 2026.",
+        "runs": [
+          {
+            "text": "Vendor target: 10 December 2026.",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "name": "TextBox 10",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 1015.0,
+        "w": 1070.0,
+        "h": 21.810944881889764,
+        "text": "OIB Internal  |  PSG 2 December 2026  |  6",
+        "runs": [
+          {
+            "text": "OIB Internal  |  PSG 2 December 2026  |  6",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 8,
+    "slide_id": 3483,
+    "show": null,
+    "shapes": [
+      {
+        "id": 8,
+        "name": "Title 1",
+        "type": "TEXT_BOX (17)",
+        "x": 1012.6010236220473,
+        "y": 90.18433070866142,
+        "w": 794.5850393700788,
+        "h": 101.78425196850394,
+        "text": "Project Schedule",
+        "runs": [
+          {
+            "text": "Project Schedule",
+            "font": "Calibri",
+            "size": null,
+            "bold": null
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Image",
+        "type": "PICTURE (13)",
+        "x": 112.81393700787402,
+        "y": 90.18433070866142,
+        "w": 402.6052755905512,
+        "h": 102.19614173228346
+      },
+      {
+        "id": 9,
+        "name": "TextBox 8",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 215.0,
+        "w": 1695.0,
+        "h": 87.24377952755906,
+        "text": "PLAN TO CLOSURE",
+        "runs": [
+          {
+            "text": "PLAN TO ",
+            "font": "Calibri",
+            "size": 72.0,
+            "bold": true
+          },
+          {
+            "text": "C",
+            "font": "Calibri",
+            "size": 72.0,
+            "bold": true
+          },
+          {
+            "text": "LOSURE",
+            "font": "Calibri",
+            "size": 72.0,
+            "bold": true
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "Rectangle 9",
+        "type": "AUTO_SHAPE (1)",
+        "x": 112.0,
+        "y": 400.0,
+        "w": 315.0,
+        "h": 240.0,
+        "text": "",
+        "runs": []
+      },
+      {
+        "id": 11,
+        "name": "TextBox 10",
+        "type": "TEXT_BOX (17)",
+        "x": 127.0,
+        "y": 425.0,
+        "w": 285.0,
+        "h": 65.0,
+        "text": "2 Dec",
+        "runs": [
+          {
+            "text": "2 Dec",
+            "font": "Calibri",
+            "size": 36.0,
+            "bold": true
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "name": "TextBox 11",
+        "type": "TEXT_BOX (17)",
+        "x": 127.0,
+        "y": 510.0,
+        "w": 285.0,
+        "h": 105.0,
+        "text": "Plan / capability\nconfirmation",
+        "runs": [
+          {
+            "text": "Plan / capability",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          },
+          {
+            "text": "confirmation",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "name": "Rectangle 12",
+        "type": "AUTO_SHAPE (1)",
+        "x": 455.0,
+        "y": 400.0,
+        "w": 315.0,
+        "h": 240.0,
+        "text": "",
+        "runs": []
+      },
+      {
+        "id": 14,
+        "name": "TextBox 13",
+        "type": "TEXT_BOX (17)",
+        "x": 470.0,
+        "y": 425.0,
+        "w": 285.0,
+        "h": 65.0,
+        "text": "6–10 Dec",
+        "runs": [
+          {
+            "text": "6–10 Dec",
+            "font": "Calibri",
+            "size": 36.0,
+            "bold": true
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "name": "TextBox 14",
+        "type": "TEXT_BOX (17)",
+        "x": 470.0,
+        "y": 510.0,
+        "w": 285.0,
+        "h": 105.0,
+        "text": "Validate / tune /\nvendor handover",
+        "runs": [
+          {
+            "text": "Validate / tune /",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          },
+          {
+            "text": "vendor handover",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "name": "Rectangle 15",
+        "type": "AUTO_SHAPE (1)",
+        "x": 798.0,
+        "y": 400.0,
+        "w": 315.0,
+        "h": 240.0,
+        "text": "",
+        "runs": []
+      },
+      {
+        "id": 17,
+        "name": "TextBox 16",
+        "type": "TEXT_BOX (17)",
+        "x": 813.0,
+        "y": 425.0,
+        "w": 285.0,
+        "h": 65.0,
+        "text": "13–17 Dec*",
+        "runs": [
+          {
+            "text": "13–17 Dec*",
+            "font": "Calibri",
+            "size": 36.0,
+            "bold": true
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "name": "TextBox 17",
+        "type": "TEXT_BOX (17)",
+        "x": 813.0,
+        "y": 510.0,
+        "w": 285.0,
+        "h": 105.0,
+        "text": "UAT / conditional\noperational acceptance",
+        "runs": [
+          {
+            "text": "UAT / conditional",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          },
+          {
+            "text": "operational acceptance",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "name": "Rectangle 18",
+        "type": "AUTO_SHAPE (1)",
+        "x": 1141.0,
+        "y": 400.0,
+        "w": 315.0,
+        "h": 240.0,
+        "text": "",
+        "runs": []
+      },
+      {
+        "id": 20,
+        "name": "TextBox 19",
+        "type": "TEXT_BOX (17)",
+        "x": 1156.0,
+        "y": 425.0,
+        "w": 285.0,
+        "h": 65.0,
+        "text": "20 Dec–7 Jan*",
+        "runs": [
+          {
+            "text": "20 Dec–7 Jan*",
+            "font": "Calibri",
+            "size": 36.0,
+            "bold": true
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "name": "TextBox 20",
+        "type": "TEXT_BOX (17)",
+        "x": 1156.0,
+        "y": 510.0,
+        "w": 285.0,
+        "h": 105.0,
+        "text": "Defects / stable\noperation",
+        "runs": [
+          {
+            "text": "Defects / stable",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          },
+          {
+            "text": "operation",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "name": "Rectangle 21",
+        "type": "AUTO_SHAPE (1)",
+        "x": 1484.0,
+        "y": 400.0,
+        "w": 315.0,
+        "h": 240.0,
+        "text": "",
+        "runs": []
+      },
+      {
+        "id": 23,
+        "name": "TextBox 22",
+        "type": "TEXT_BOX (17)",
+        "x": 1499.0,
+        "y": 425.0,
+        "w": 285.0,
+        "h": 65.0,
+        "text": "10–14 Jan*",
+        "runs": [
+          {
+            "text": "10–14 Jan*",
+            "font": "Calibri",
+            "size": 36.0,
+            "bold": true
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "name": "TextBox 23",
+        "type": "TEXT_BOX (17)",
+        "x": 1499.0,
+        "y": 510.0,
+        "w": 285.0,
+        "h": 105.0,
+        "text": "Closure pack /\nformal decisions",
+        "runs": [
+          {
+            "text": "Closure pack /",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          },
+          {
+            "text": "formal decisions",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "name": "TextBox 24",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 735.0,
+        "w": 1695.0,
+        "h": 29.081259842519685,
+        "text": "Proposed gates for review. Proposed formal closure: 14 January 2027 (+63 calendar days).",
+        "runs": [
+          {
+            "text": "Proposed",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          },
+          {
+            "text": " ",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          },
+          {
+            "text": "gates ",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          },
+          {
+            "text": "for review. Proposed formal closure: 14 January 2027 (+63 calendar days).",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "name": "TextBox 25",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 1015.0,
+        "w": 1070.0,
+        "h": 21.810944881889764,
+        "text": "OIB Internal  |  PSG 2 December 2026   |  7",
+        "runs": [
+          {
+            "text": "OIB Internal  |  ",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          },
+          {
+            "text": "PSG ",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          },
+          {
+            "text": "2 December 2026   |  7",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 9,
+    "slide_id": 3484,
+    "show": null,
+    "shapes": [
+      {
+        "id": 8,
+        "name": "Title 1",
+        "type": "TEXT_BOX (17)",
+        "x": 1012.6010236220473,
+        "y": 90.18433070866142,
+        "w": 794.5850393700788,
+        "h": 101.78425196850394,
+        "text": "Project Schedule",
+        "runs": [
+          {
+            "text": "Project Schedule",
+            "font": "Calibri",
+            "size": null,
+            "bold": null
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Image",
+        "type": "PICTURE (13)",
+        "x": 112.81393700787402,
+        "y": 90.18433070866142,
+        "w": 402.6052755905512,
+        "h": 102.19614173228346
+      },
+      {
+        "id": 9,
+        "name": "TextBox 8",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 215.0,
+        "w": 1695.0,
+        "h": 115.0,
+        "text": "What remains before operational acceptance",
+        "runs": [
+          {
+            "text": "What remains before operational acceptance",
+            "font": "Calibri",
+            "size": 72.0,
+            "bold": true
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "Table 9",
+        "type": "TABLE (19)",
+        "x": 112.0,
+        "y": 350.0,
+        "w": 1695.0,
+        "h": 465.0,
+        "table": [
+          [
+            "Dependency",
+            "Next evidence / decision",
+            "Date / owner route"
+          ],
+          [
+            "All-site coverage and stability",
+            "Validate feed at master, licensed throughput, DHCP / DNS; confirm effective learning period",
+            "6 Dec proposed\nAdil / LinkShadow; Ahmed acceptance"
+          ],
+          [
+            "Supported integration capabilities",
+            "Written detection / enrichment / response matrix; resolve Sangfor EDR / FortiMail and SIEM scope",
+            "3 Dec checkpoint proposed\nLinkShadow / Ahmed"
+          ],
+          [
+            "Response testing",
+            "Test agreed actions by 9 Dec; complete post-baseline review and preliminary tuning",
+            "6–9 Dec vendor tracker\nLinkShadow / IT Security"
+          ],
+          [
+            "Bank UAT, training and readiness",
+            "Witnessed tests, training confirmation, operational ownership",
+            "13–17 Dec proposed\nIT Security / Ahmed"
+          ]
+        ]
+      },
+      {
+        "id": 12,
+        "name": "TextBox 11",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 1015.0,
+        "w": 1070.0,
+        "h": 21.810944881889764,
+        "text": "OIB Internal  |  PSG 2 December 2026  |  8",
+        "runs": [
+          {
+            "text": "OIB Internal  |  PSG 2 December 2026  |  8",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 10,
+    "slide_id": 290,
+    "show": null,
+    "shapes": [
+      {
+        "id": 3,
+        "name": "Image",
+        "type": "PICTURE (13)",
+        "x": 112.81393700787402,
+        "y": 90.18433070866142,
+        "w": 402.6052755905512,
+        "h": 102.19614173228346
+      },
+      {
+        "id": 9,
+        "name": "TextBox 8",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 215.0,
+        "w": 1695.0,
+        "h": 115.0,
+        "text": "Critical / Action Items",
+        "runs": [
+          {
+            "text": "Critical / Action Items",
+            "font": "Calibri",
+            "size": 72.0,
+            "bold": true
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "Table 9",
+        "type": "TABLE (19)",
+        "x": 112.0,
+        "y": 345.0,
+        "w": 1695.0,
+        "h": 504.60007874015747,
+        "table": [
+          [
+            "Action Item",
+            "Status",
+            "Owner",
+            "Target Date",
+            "Comments"
+          ],
+          [
+            "Site traffic validation",
+            "In Progress",
+            "Network / vendor",
+            "6 Dec*",
+            "Feeds / throughput / DHCP-DNS"
+          ],
+          [
+            "Integration capability",
+            "Open",
+            "Vendor / Ahmed",
+            "2 Dec*",
+            "Supported actions / permissions"
+          ],
+          [
+            "Response testing",
+            "Not Started",
+            "Vendor / IT Security",
+            "9 Dec",
+            "Tracker test end date"
+          ],
+          [
+            "UAT / acceptance",
+            "Proposed",
+            "IT Security / Ahmed",
+            "13–17 Dec*",
+            "Capability and UAT passed"
+          ],
+          [
+            "Handover readiness",
+            "Pending",
+            "IT Security / vendor",
+            "9–10 Dec",
+            "Formal training date TBC"
+          ]
+        ]
+      },
+      {
+        "id": 12,
+        "name": "TextBox 11",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 1015.0,
+        "w": 1070.0,
+        "h": 34.0,
+        "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  10",
+        "runs": [
+          {
+            "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  10",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 11,
+    "slide_id": 283,
+    "show": null,
+    "shapes": [
+      {
+        "id": 3,
+        "name": "Image",
+        "type": "PICTURE (13)",
+        "x": 112.81393700787402,
+        "y": 90.18433070866142,
+        "w": 402.6052755905512,
+        "h": 102.19614173228346
+      },
+      {
+        "id": 9,
+        "name": "TextBox 8",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 195.0,
+        "w": 1695.0,
+        "h": 58.16251968503937,
+        "text": "NDR Operational Transition",
+        "runs": [
+          {
+            "text": "NDR Operational Transition",
+            "font": "Calibri",
+            "size": 48.0,
+            "bold": true
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "Table 9",
+        "type": "TABLE (19)",
+        "x": 112.0,
+        "y": 310.0,
+        "w": 1695.0,
+        "h": 489.28574803149604,
+        "table": [
+          [
+            "Transition activity",
+            "2 Dec",
+            "6–10 Dec",
+            "13–17 Dec*",
+            "20 Dec–7 Jan*",
+            "10–14 Jan*"
+          ],
+          [
+            "Plan / capability confirmation",
+            "●",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Site validation / vendor completion",
+            "",
+            "●",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Response tests / tuning / KT",
+            "",
+            "●",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Bank functional UAT / acceptance",
+            "",
+            "",
+            "●",
+            "",
+            ""
+          ],
+          [
+            "Defect closure / stable operation",
+            "",
+            "",
+            "",
+            "●",
+            ""
+          ],
+          [
+            "Closure pack / formal decisions",
+            "",
+            "",
+            "",
+            "",
+            "●"
+          ]
+        ]
+      },
+      {
+        "id": 11,
+        "name": "TextBox 10",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 850.0,
+        "w": 1695.0,
+        "h": 70.0,
+        "text": "*PM proposals for approval. Current approved closure: 12 November 2026. Proposed closure: 14 January 2027. Vendor target: 10 December 2026.",
+        "runs": [
+          {
+            "text": "*PM proposals for approval. Current approved closure: 12 November 2026. Proposed closure: 14 January 2027. Vendor target: 10 December 2026.",
+            "font": "Helvetica Neue",
+            "size": 24.0,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "name": "TextBox 11",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 1015.0,
+        "w": 1070.0,
+        "h": 21.810944881889764,
+        "text": "OIB Internal  |  PSG 2 December 2026  | 15",
+        "runs": [
+          {
+            "text": "OIB Internal  |  PSG 2 December 2026  | 15",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 12,
+    "slide_id": 274,
+    "show": null,
+    "shapes": [
+      {
+        "id": 8,
+        "name": "Title 1",
+        "type": "TEXT_BOX (17)",
+        "x": 1194.313937007874,
+        "y": 958.5902362204724,
+        "w": 696.7711023622047,
+        "h": 101.78425196850394,
+        "text": "Change Request Log",
+        "runs": [
+          {
+            "text": "Change Request Log",
+            "font": "Calibri",
+            "size": null,
+            "bold": null
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Image",
+        "type": "PICTURE (13)",
+        "x": 112.81393700787402,
+        "y": 90.18433070866142,
+        "w": 402.6052755905512,
+        "h": 102.19614173228346
+      },
+      {
+        "id": 9,
+        "name": "Table 8",
+        "type": "TABLE (19)",
+        "x": 112.0,
+        "y": 285.0,
+        "w": 1695.0,
+        "h": 485.0,
+        "table": [
+          [
+            "Change Request",
+            "Date Raised",
+            "Cost Impact (OMR)",
+            "Schedule Impact",
+            "PSG Approval",
+            "Delivery Date",
+            "CR Status"
+          ],
+          [
+            "Approved CMF rebaseline",
+            "16 Jun 2026 approval",
+            "Approved total 84, 053.550",
+            "16 Jun → 12 Nov closure",
+            "CMF approved",
+            "12 Nov baseline",
+            "Approved history"
+          ],
+          [
+            "Previous schedule request",
+            "22 Oct 2026 PSG",
+            "No later approved cost change",
+            "December proposal",
+            "Rejected in current form",
+            "Not approved",
+            "Updated plan required"
+          ],
+          [
+            "Current schedule request",
+            "Prepared 1 Dec 2026",
+            "No additional budget requested",
+            "+63 days; 14 Jan closure",
+            "Pending",
+            "14 Jan 2027 proposed",
+            "v0.2"
+          ],
+          [
+            "Technical change references",
+            "TBC",
+            "TBC",
+            "TBC",
+            "References TBC",
+            "TBC",
+            "Collect complete register"
+          ]
+        ]
+      },
+      {
+        "id": 11,
+        "name": "TextBox 10",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 1015.0,
+        "w": 1070.0,
+        "h": 21.810944881889764,
+        "text": "OIB Internal  |  PSG 2 December 2026 | 18",
+        "runs": [
+          {
+            "text": "OIB Internal  |  PSG 2 December 2026 | 18",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 13,
+    "slide_id": 272,
+    "show": null,
+    "shapes": [
+      {
+        "id": 8,
+        "name": "Title 1",
+        "type": "TEXT_BOX (17)",
+        "x": 1194.313937007874,
+        "y": 958.5902362204724,
+        "w": 696.7711023622047,
+        "h": 101.78425196850394,
+        "text": "Key Risks",
+        "runs": [
+          {
+            "text": "Key Risks",
+            "font": "Calibri",
+            "size": null,
+            "bold": null
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Image",
+        "type": "PICTURE (13)",
+        "x": 112.81393700787402,
+        "y": 90.18433070866142,
+        "w": 402.6052755905512,
+        "h": 102.19614173228346
+      },
+      {
+        "id": 9,
+        "name": "Table 8",
+        "type": "TABLE (19)",
+        "x": 112.0,
+        "y": 310.0,
+        "w": 1695.0,
+        "h": 398.93338582677166,
+        "table": [
+          [
+            "Risk Description",
+            "Raised On",
+            "Scope Impact",
+            "Schedule Impact",
+            "Cost Impact",
+            "Mitigation Plan",
+            "Risk Status"
+          ],
+          [
+            "Uncommitted integration capability may prevent full response acceptance",
+            "24 Nov 2026",
+            "High",
+            "High",
+            "TBC",
+            "Obtain supported-now / future matrix and agreed scope disposition. Vendor / Ahmed / PM; 6 Dec proposed checkpoint.",
+            "Open"
+          ],
+          [
+            "Incomplete traffic / stability may weaken learning and detection validation",
+            "17 Nov /1 Dec",
+            "High",
+            "High",
+            "TBC",
+            "Prove BCP and all-site feeds, throughput / DHCP-DNS, effective learning and sustained connectivity. 6 Dec proposed.",
+            "Open"
+          ]
+        ]
+      },
+      {
+        "id": 11,
+        "name": "TextBox 10",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 1015.0,
+        "w": 1070.0,
+        "h": 21.810944881889764,
+        "text": "OIB Internal  |  PSG 2 December 2026 | 19",
+        "runs": [
+          {
+            "text": "OIB Internal  |  PSG 2 December 2026 ",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          },
+          {
+            "text": "| ",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          },
+          {
+            "text": "19",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 14,
+    "slide_id": 278,
+    "show": null,
+    "shapes": [
+      {
+        "id": 8,
+        "name": "Title 1",
+        "type": "TEXT_BOX (17)",
+        "x": 858.0,
+        "y": 958.5902362204724,
+        "w": 1033.0851181102362,
+        "h": 101.78425196850394,
+        "text": "Project Budget Summary",
+        "runs": [
+          {
+            "text": "Project Budget Summary",
+            "font": "Calibri",
+            "size": null,
+            "bold": null
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Image",
+        "type": "PICTURE (13)",
+        "x": 112.81393700787402,
+        "y": 90.18433070866142,
+        "w": 402.6052755905512,
+        "h": 102.19614173228346
+      },
+      {
+        "id": 9,
+        "name": "Table 8",
+        "type": "TABLE (19)",
+        "x": 112.0,
+        "y": 300.0,
+        "w": 1695.0,
+        "h": 481.6666929133858,
+        "table": [
+          [
+            "Project budget position (OMR)",
+            "Capex",
+            "Opex",
+            "Total"
+          ],
+          [
+            "CMF-approved allocation",
+            "1, 702.050",
+            "82, 351.500",
+            "84, 053.550"
+          ],
+          [
+            "Committed",
+            "TBC",
+            "TBC",
+            "TBC"
+          ],
+          [
+            "Spent / paid",
+            "TBC",
+            "TBC",
+            "TBC"
+          ],
+          [
+            "Balance / savings",
+            "TBC",
+            "TBC",
+            "TBC"
+          ],
+          [
+            "Additional budget requested",
+            "0.000",
+            "0.000",
+            "0.000"
+          ]
+        ]
+      },
+      {
+        "id": 11,
+        "name": "TextBox 10",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 1015.0,
+        "w": 1070.0,
+        "h": 34.0,
+        "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  22",
+        "runs": [
+          {
+            "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  22",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 15,
+    "slide_id": 273,
+    "show": null,
+    "shapes": [
+      {
+        "id": 8,
+        "name": "Title 1",
+        "type": "TEXT_BOX (17)",
+        "x": 858.0,
+        "y": 958.5902362204724,
+        "w": 1033.0851181102362,
+        "h": 101.78425196850394,
+        "text": "Recommendations and Approvals",
+        "runs": [
+          {
+            "text": "Recommendations and Approvals",
+            "font": "Calibri",
+            "size": null,
+            "bold": null
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Image",
+        "type": "PICTURE (13)",
+        "x": 112.81393700787402,
+        "y": 90.18433070866142,
+        "w": 402.6052755905512,
+        "h": 102.19614173228346
+      },
+      {
+        "id": 9,
+        "name": "Table 8",
+        "type": "TABLE (19)",
+        "x": 112.0,
+        "y": 300.0,
+        "w": 1695.0,
+        "h": 257.3333070866142,
+        "table": [
+          [
+            "Recommendations and Approvals"
+          ],
+          [
+            "1. Approval for 14 January 2027 closure and Rebaseline of the same on schedule ONLY. \n."
+          ]
+        ]
+      },
+      {
+        "id": 11,
+        "name": "TextBox 10",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 1015.0,
+        "w": 1070.0,
+        "h": 34.0,
+        "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  24",
+        "runs": [
+          {
+            "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  24",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 16,
+    "slide_id": 262,
+    "show": null,
+    "shapes": [
+      {
+        "id": 111,
+        "name": "Title 1",
+        "type": "TEXT_BOX (17)",
+        "x": 1340.359527559055,
+        "y": 741.5331496062992,
+        "w": 416.2703937007874,
+        "h": 218.1092125984252,
+        "text": "شـــــــــــكــــــــــــــــــرًا\nThank you",
+        "runs": [
+          {
+            "text": "ش",
+            "font": "Calibri",
+            "size": null,
+            "bold": null
+          },
+          {
+            "text": "ـــــــــــ",
+            "font": "Calibri",
+            "size": null,
+            "bold": null
+          },
+          {
+            "text": "ك",
+            "font": "Calibri",
+            "size": null,
+            "bold": null
+          },
+          {
+            "text": "ــــــــــــــــــ",
+            "font": "Calibri",
+            "size": null,
+            "bold": null
+          },
+          {
+            "text": "رًا",
+            "font": "Calibri",
+            "size": null,
+            "bold": null
+          },
+          {
+            "text": "Thank you",
+            "font": "Calibri",
+            "size": null,
+            "bold": null
+          }
+        ]
+      },
+      {
+        "id": 112,
+        "name": "Image",
+        "type": "PICTURE (13)",
+        "x": 163.83716535433072,
+        "y": 781.7425196850394,
+        "w": 700.8425984251968,
+        "h": 177.89984251968505
+      },
+      {
+        "id": 113,
+        "name": "TextBox 112",
+        "type": "TEXT_BOX (17)",
+        "x": 165.0,
+        "y": 380.0,
+        "w": 1480.0,
+        "h": 170.0,
+        "text": "NDR & Brand Protection\n2 December 2026 — Project Steering Group",
+        "runs": [
+          {
+            "text": "NDR & Brand Protection",
+            "font": "Helvetica Neue",
+            "size": 36.0,
+            "bold": false
+          },
+          {
+            "text": "2 December 2026 — Project Steering Group",
+            "font": "Helvetica Neue",
+            "size": 36.0,
+            "bold": false
+          }
+        ]
+      },
+      {
+        "id": 114,
+        "name": "TextBox 113",
+        "type": "TEXT_BOX (17)",
+        "x": 112.0,
+        "y": 1015.0,
+        "w": 1070.0,
+        "h": 34.0,
+        "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  25",
+        "runs": [
+          {
+            "text": "OIB Internal  |  PSG 2 December 2026  |  DRAFT v0.2  |  25",
+            "font": "Helvetica Neue",
+            "size": 18.0,
+            "bold": false
+          }
+        ]
+      }
+    ]
+  }
+]

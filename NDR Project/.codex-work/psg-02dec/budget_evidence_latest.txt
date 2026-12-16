@@ -1,0 +1,73 @@
+﻿OIB Internal — Latest budget evidence for 2 December 2026 PSG
+Reviewed locally on 1 December 2026, Asia/Muscat. Original XLSX files were read via ZIP/XML only and remain unchanged. No external research, upload or transmission.
+
+SOURCE SELECTION AND DATES
+Folder: NDR and Brand Protection/Budget
+1. NDR and Brand Protection Budget Summary_Sep26.xlsx
+2. NDR and Brand Protection Budget Summary_Oct26.xlsx — USE this later transaction position for the requested budget slide.
+The October-named workbook adds the remaining Brand Protection 40% invoice and a LinkShadow/KR invoice that are absent from September. This content progression supports selecting it as the newer financial record, rather than relying only on the file's label/modification timestamp.
+Neither workbook includes an explicit accounting 'as at' date or invoice/payment dates. Therefore do not label the values 'as at 31 October', 'as at 1 December paid' or use file dates as transaction dates. Suitable source caption: 'Latest supplied budget workbook: October-named file, reviewed 1 December 2026; accounting cut-off not stated.'
+Internal Office core metadata: September modified 22 September 2026 14:06 UTC / 18:06 Muscat; October modified 1 December 2026 14:50:40 UTC / 18:50:40 Muscat. Both created properties date from 7 October 2023, indicating inherited template provenance, not project commencement. The file creation timestamps of 1 December reflect local copies, not financial event dates.
+Both contain one visible worksheet, 'Project Budget Sheet'. Both retain the stale title 'Waterfront Project' in A1 and a blank Budget Code value. The line items and supplied folder/file context are NDR & Brand Protection; do not carry the erroneous title into the presentation. Do not edit the sources without a separate instruction.
+
+LATEST WORKBOOK EXACT FIGURES (OMR, actual units, not thousands)
+Metric                                  Latest Oct file           Sep file             Movement
+Allocated budget / sheet Total Approved   82,890.300                82,890.300           Nil
+Committed (PO/contract value)             82,890.300                82,890.300           Nil
+Recorded spent (invoice against PO)       70,965.450                13,959.000           +57,006.450
+Remaining to spend against PO             11,924.850                68,931.300           -57,006.450
+Workbook savings (allocated-committed)         0.000                     0.000           Nil
+Latest locations: summary C3 / E3 / G3 / I3 / J3; totals C21 / E21 / G21 / I21 / J21. September totals row22 instead of row21.
+Treat these as amounts recorded in the supplied budget workbook. The files list invoices but do not independently establish bank payment dates, clearance, final account settlement or financial approval. The 'spent' label is the workbook's terminology; 'Recorded spend (invoices)' is precise for the slide.
+
+LATEST LINE ITEMS AND CELL EVIDENCE
+Brand Protection / Dreamlabs (worksheet spelling; project route DreamLab / SOCRadar):
+- Allocated C10 = OMR23,265.000; committed E10 = OMR23,265.000.
+- G10 = OMR13,959.000; F10='60% Payment'; invoice reference H10='2026-0059'.
+- G11 = OMR9,306.000; F11='40% Payment'; invoice reference H11='2026-0069'.
+- Recorded total spent = 13,959+9,306 = OMR23,265.000.
+- I10 formula E10-G10-G11 = OMR0.000; J10 formula C10-E10 = OMR0.000.
+- In September only G10=13,959/ref2026-0059 appears; remaining I10=9,306. No second invoice record.
+- Latest F10/F11 contain payment stage labels rather than PO numbers. No Brand Protection PO reference is established by these cells.
+LinkShadow NDR / KR:
+- Allocated C12 and committed E12 both formula 56786*1.05 = OMR59,625.300.
+- PO field F12='202308-00002' (literal supplied reference; do not infer PO date from it).
+- Recorded spent G12 = OMR47,700.450; invoice reference H12 numeric3070007167.
+- I12 formula E12-G12 = OMR11,924.850; J12 C12-E12 = OMR0.000.
+- In September the LinkShadow row is13: C13/E13=59,625.300, no recorded spend/invoice/PO; remaining I13=59,625.300.
+- Do not describe the latest NDR invoice as exactly80%: 80% of59,625.300 is47,700.240, differing from the supplied47,700.450 by OMR0.210. Use the actual entered amount; supporting invoice reconciliation would be needed to explain the difference.
+Other cost lines are blank/zero. No Capex/Opex split or separate recurring budget is provided in these workbooks.
+
+ARITHMETIC AND CACHE REVIEW
+23,265.000 + 59,625.300 = 82,890.300 allocated/committed.
+13,959.000 + 9,306.000 + 47,700.450 = 70,965.450 recorded spent.
+82,890.300 - 70,965.450 = 11,924.850 remaining against the recorded commitments.
+Allocated minus committed = 0.000 workbook savings.
+New recorded spend versus September = 9,306.000 + 47,700.450 = 57,006.450.
+All13 cached formula cells in each workbook independently recomputed correctly from current input values using Decimal arithmetic. The I12 cache11924.850000000006 is a floating-point artefact and should display11,924.850 at three decimals. No formula errors, external workbook links or additional hidden budget sheets were found.
+Important maintenance limitation: summary G3/I3/J3 and total I21/J21 in the latest workbook are hardcoded rather than automatically linked formulas. They currently reconcile to the inputs but could go stale after future edits. C3/E3 link to the total row; C21/E21/G21 are SUM formulas. No Excel recalc or source saving was needed/performed.
+Recorded spend is85.6137% of workbook commitments (optional85.6% if used); this is invoice-record utilisation, not implementation completion.
+
+CURRENCY / TAX
+A4 explicitly says all amounts should be recorded in OMR and tax should be factored into each PO and invoice, with no separate tax line. Therefore amounts are presented on the workbook's intended tax-inclusive basis; actual tax invoices were not supplied/revalidated in this task.
+NDR allocation/commitment explicitly applies a5% uplift to56,786, giving2,839.300 uplift and59,625.300 total. Brand Protection23,265 is a hardcoded amount and its tax build-up is not shown. Both displayed styles useOMR with two decimals; exact data supports presentation in three OMR decimals consistent with the project baseline.
+A4 also contains an inherited USD conversion statement ('USD always equals OMR amount * .385'). No USD entries or currency conversion are needed here; do not apply or carry that statement into the slide.
+
+GOVERNING APPROVAL / MATERIAL RECONCILIATION
+Formal June CMF approved baseline remains OMR84,053.550, comprising Capex1,702.050 and Opex82,351.500 (CMF feedback16June + paired approved requestp6). Nothing in these budget workbooks is a formal revised budget approval or Capex/Opex reclassification.
+The workbook labels82,890.300 as 'Total Approved', but this is OMR1,163.250 LESS than the governing approved baseline:
+84,053.550 - 82,890.300 = 1,163.250.
+This difference must be explicit/reconciled; do not silently replace the approved baseline with82,890.300 or call1,163.250 certified savings.
+The difference is arithmetically exactly5% of Brand Protection23,265 (and 56,786+23,265, both uplifted5%, equals84,053.550). This is a possible tax-reconciliation lead only; it does not prove omitted VAT because Brand Protection's supplied23,265 may already include tax. Ask Finance/PM to reconcile to approved budget and tax invoices.
+Approved baseline minus recorded spend = OMR13,088.100, comprising the11,924.850 recorded PO balance plus the1,163.250 reconciliation difference. Do NOT conflate13,088.100 with the workbook's 'Remaining to Spend' or certify it as freely available headroom.
+The current slide can report the latest recorded allocation/commitment/spend/PO balance/savings with a clear separate approved-baseline note and the1,163.250 reconciliation item. Keep any formal Cost RAG change separate from these workbook facts.
+
+RECOMMENDED SLIDE LABELS / VALUES
+Title remains 'Project Budget Summary' under the supplied presentation reference.
+'Approved CMF baseline: OMR84,053.550 (16Jun2026); latest workbook allocation/commitment: OMR82,890.300 — OMR1,163.250 to reconcile.'
+Table: Brand Protection | Allocation23,265.000 | Committed23,265.000 | Recorded spend23,265.000 | Remaining against PO0.000 | Workbook savings0.000.
+Table: LinkShadow NDR | Allocation59,625.300 | Committed59,625.300 | Recorded spend47,700.450 | Remaining against PO11,924.850 | Workbook savings0.000.
+Table: Total |82,890.300 |82,890.300 |70,965.450 |11,924.850 |0.000.
+Footnote should identify the latest October-named workbook and the unstated accounting cut-off. No invoice date, formal cost rebaseline, new approval, final cost saving or payment clearance is inferred.
+
+Raw cell/formula/metadata extraction: .codex-work/psg-02dec/budget_raw_latest.json.

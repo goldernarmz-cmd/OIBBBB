@@ -1,0 +1,30 @@
+﻿[
+    {
+        "Slide":  4,
+        "Type":  "Text",
+        "Height":  90,
+        "Bound":  96,
+        "Text":  "61%"
+    },
+    {
+        "Slide":  4,
+        "Type":  "Text",
+        "Height":  90,
+        "Bound":  96,
+        "Text":  "31 / 51"
+    },
+    {
+        "Slide":  4,
+        "Type":  "Text",
+        "Height":  90,
+        "Bound":  96,
+        "Text":  "12"
+    },
+    {
+        "Slide":  4,
+        "Type":  "Text",
+        "Height":  90,
+        "Bound":  96,
+        "Text":  "11"
+    }
+]

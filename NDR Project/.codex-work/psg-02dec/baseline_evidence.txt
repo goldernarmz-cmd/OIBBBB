@@ -1,0 +1,50 @@
+﻿OIB Internal — baseline and governance evidence, reviewed 1 December 2026 (Asia/Muscat)
+
+1. INITIAL DATE AND SCHEDULE HISTORY
+- The original initiation form's Request Date is 25 November 2025. It specifies a 20-week duration and Project Closure Date of 16 June 2026. This is a request date, not evidence of actual implementation commencement.
+  Source: NDR and Brand Protection/CMF Documents/QC Files/NDR Project_Initiation_Request_Form_CMF.pdf, page 3 Fact File. DOCX v1.2/v1.3 agree.
+- The same PDF page 2 records QCR submission 10 December 2025, QCR review/approval 15 December 2025, and recommends the project for CMF initiation deliberation. QCR approval is NOT itself the CMF initiation approval or a project start date.
+- The approved June request's Project Kick-off Date field states: original initiation approved in Dec-2025; implementation did not commence because of the project hold/RFP direction issued 26 January 2026; revised kick-off to occur after CMF rebaseline approval, finance confirmation and vendor award.
+  Source: NDR and Brand Protection/CMF Documents/QC Files/NDR Project Rebaseline Request Form_June26_v1.1.pdf, page 2.
+- The actual PSG meeting dated 7 July 2026 was convened to formally initiate NDR and Brand Protection. The meeting record confirms the phased delivery approach and notes the 20-week rebaselined schedule with Brand Protection go-live 31 August 2026, NDR go-live 12 October 2026 and Project Closure 12 November 2026. July source has an unrelated Waterfront critical path block; do not copy it.
+  Source: NDR and Brand Protection/MoM/PSG/MOM - NDR & Brand Protection Project_7July26.docx, meeting details / Meeting Objective / Implementation Approach and Schedule.
+- Project Governance induction defines Schedule Baseline as the duration from PSG kick-off to latest CMF-approved closure date (p6).
+- Therefore: use 7 July 2026 as evidenced PSG kick-off. Preserve historical initiation in December 2025 and original request 25 November 2025 in schedule history. Exact INITIAL approved commencement/start day is not established in inspected sources; mark TBC rather than inventing 16 December 2025 or back-calculating a date from 20 weeks. A historical proposal's Expected Kick-off Date = Feb 2025 is superseded/unusable for this baseline.
+- January CMF update dated 25 January 2026 already records HoIT direction for a formal RFP; June request records hold as 26 January. Preserve actual dates/source descriptions rather than conflating them. March/May updates show no PSG yet (Nil).
+
+2. GOVERNING CURRENT APPROVED BASELINE
+- CMF Decision 16 June 2026: Approved schedule and cost rebaseline through email circulation without any conditions. PM expected to resume immediately to close regulatory violations before next examination. Circulation date 16 June.
+  Source: NDR and Brand Protection/CMF Documents/CMF_ReBaseline_Feedback_Sheet_NDR.pdf, p1.
+- That feedback sheet incorrectly identifies Jordan Arthur as Project Sponsor. Use Mohammad Amir, supported by request and user/handoff.
+- Paired June request p6 Proposed Schedule: closure 12 November 2026 replaces original 16 June 2026; go-live to be baselined after approvals/mobilisation (later July meeting establishes targets, not actuals).
+- Approved budget: Capex OMR 1,702.050; Opex OMR 82,351.500; total OMR 84,053.550. Year-1 RTB Opex = N/A, final budget presented as Opex, NOT zero or an invented split. Use Opex total in template with explanatory note if its label says One-time Opex.
+  Source: June approved request p6 (and p4 cost explanation) paired with CMF approval p1.
+- Last approved Cost and Schedule Re-baseline: 16 June 2026. Last approved Scope Re-baseline: N/A / no scope change requested in June. Don't use 4 June approval-request date as formal approval date.
+- Current scope remains NDR, network monitoring/analytics, threat hunting/response automation, LogRhythm SIEM integration, user training/knowledge transfer and continuous intelligence; external attack surface/Brand Protection included. Current vendors LinkShadow/KR and SOCRadar/DreamLab supersede historic Fortinet/Manchi. No scope change requested in current schedule-only request, unless evidence/new instructions require it.
+
+3. VARIANCES FOR MID-JANUARY PROPOSAL (calendar-day subtraction)
+- Proposed closure 14 January 2027: +63 days / 9 weeks versus approved 12 November 2026; +212 days versus original 16 June 2026; 191 days from PSG kick-off 7 July 2026.
+- Proposed closure 15 January 2027: +64 days / 9 weeks 1 day versus approved 12 November 2026; +213 days versus original 16 June 2026; 192 days from PSG kick-off.
+- 14 January is Thursday; 15 January is Friday. 14 January is a practical mid-January working-day target in Oman, subject to user/PSG agreement and plan gates. This is PM proposal, not a vendor tracker date unless independently evidenced.
+- Do not reset the start date or describe proposed Jan closure as approved. Timeline extension must compare with current approved 12 November and show original closure separately.
+
+4. APPROVAL ROUTE / RAG
+- Template requires before PM submits form to CMF: formal PSG approval; minutes clearly recording approval OR correspondence with Sponsor written approval; Sponsor approval of filled form prior to submission.
+  Exact source: Templates/Project_Rebaseline_Request_Form_2025.docx, introductory prerequisites.
+- Governance p7: CMF reviews submitted rebaseline forms for Red projects and approves/rejects baseline Return to Green. Governance p10 PSG Meetings: PSG approves baseline RAG and rebaselines prior to CMF submission. PM prepares/circulates slides at least 24 [hours implied by source] prior to meeting and minutes within 48 hours.
+  Source: Project Governance Docs/Project_Mgmt_Induction_2025_V2.0.pdf pp6–7,10.
+- Existing latest PSG record 22 October rejected prior rebaseline in current form, required updated detailed plan confirmed before resubmission, and approved Schedule Red. Keep Red against missed approved date until applicable formal governance decision. A positive recovery outlook does not itself authorise Green.
+- A request prepared on 1 December for 2 December meeting is DRAFT/Pending PSG and Sponsor approval. PSG approval date must remain Pending — planned meeting 2 December 2026, not filled as approval already obtained. CMF approval remains separately pending.
+
+5. TEMPLATE FIELDS TO FILL (preserve structure/branding)
+Cover: Project title; Requestor Name; Requestor Department.
+Fact File: Project Name; PM; Sponsor; Kick-off; PSG Approval date; Scope/Cost/Schedule Y/N; Current Scope; Current Cost (Capex, One-time Opex, Year1 RTB Opex); Approved Closure; Last approved scope/cost/schedule rebaseline dates.
+Scope section: summary, impact of not changing, additional effort, schedule impact, cost impact, notes. For schedule-only, Not Applicable in first row; maintain concise no-change explanations.
+Cost section: summary of overruns, causes, impact of not amending, negotiation efforts, schedule impact, scope impact, notes. For schedule-only, Not Applicable; no additional cost requested; any extension charges/resource impacts require confirmation rather than certifying zero unconditionally.
+Schedule section: delayed tasks with planned versus actual durations; reasons; specific controls to avoid another rebaseline; cost impact; scope impact; additional notes.
+Summary: exact proposed scope; Proposed Go-live date and Proposed Closure date; proposed Capex/Opex/Year1 RTB. Clearly distinguish operational acceptance/go-live from administration/CMF closure.
+Acknowledgement: Standard template contains affirmation that PSG has already understood and approved impact assessment. In a pre-PSG DRAFT add explicit status qualifier that acknowledgements take effect only on submission after formal prerequisites, so template doesn't falsely claim completed approval.
+
+6. USEFUL IMPLEMENTATION NOTES
+Local extractions stored in .codex-work/psg-02dec with *_text.txt or *_pdf_text.txt. Original sources unchanged.
+No external sources were used, no files uploaded, no messages sent.

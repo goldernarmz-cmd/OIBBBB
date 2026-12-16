@@ -1,0 +1,654 @@
+﻿{
+    "Width":  1920,
+    "Height":  1080,
+    "Slides":  [
+                   {
+                       "Slide":  1,
+                       "Layout":  2,
+                       "Shapes":  [
+                                      {
+                                          "Id":  77,
+                                          "Name":  "Title 1",
+                                          "Type":  17,
+                                          "X":  130.334259,
+                                          "Y":  651.7153,
+                                          "W":  1006.66577,
+                                          "H":  171.579208,
+                                          "Text":  "XXX Project – \rSteering Group Closure Meeting"
+                                      },
+                                      {
+                                          "Id":  78,
+                                          "Name":  "Title 1",
+                                          "Type":  17,
+                                          "X":  130.334259,
+                                          "Y":  837.9428,
+                                          "W":  664.202,
+                                          "H":  101.784248,
+                                          "Text":  "Project Manager Name\rDD-MMM-YYY"
+                                      },
+                                      {
+                                          "Id":  2,
+                                          "Name":  "Image",
+                                          "Type":  13,
+                                          "X":  130.334259,
+                                          "Y":  191.165039,
+                                          "W":  700.8426,
+                                          "H":  177.899841,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  3,
+                                          "Name":  "Image",
+                                          "Type":  13,
+                                          "X":  1197.68689,
+                                          "Y":  369.06488,
+                                          "W":  722.313232,
+                                          "H":  710.9351,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  4,
+                                          "Name":  "TextBox 3",
+                                          "Type":  17,
+                                          "X":  891.8637,
+                                          "Y":  56.6909447,
+                                          "W":  933.603149,
+                                          "H":  371.593781,
+                                          "Text":  "General Instructions:\r\rAll Project Steering Group (PSG) closure meetings shall be conducted by using this template.\rThe slides shall be circulated to the PSG by the PM at least 24 hours prior to the meeting.\rThe PM shall schedule a meeting with the PWG prior to the PSG meeting to align on the content of this presentation\rThe Minutes of meeting shall be circulated within 48 hours of meeting taking place"
+                                      }
+                                  ]
+                   },
+                   {
+                       "Slide":  2,
+                       "Layout":  2,
+                       "Shapes":  [
+                                      {
+                                          "Id":  82,
+                                          "Name":  "Rectangle 12",
+                                          "Type":  17,
+                                          "X":  1093.01282,
+                                          "Y":  212.800629,
+                                          "W":  774.6267,
+                                          "H":  735.3415,
+                                          "Text":  "Agenda\rFinal Project Summary\rFinal Project Schedule\rPost-Closure Action Items\rScope Traceability\rFinal Change Request Log\rKey Risks\rKey Issues\rLessons Learned\rFinal Budget Status\rRecommendations \u0026 Approvals"
+                                      },
+                                      {
+                                          "Id":  85,
+                                          "Name":  "Image",
+                                          "Type":  13,
+                                          "X":  126.144722,
+                                          "Y":  90.18433,
+                                          "W":  700.8426,
+                                          "H":  177.899841,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  2,
+                                          "Name":  "Image",
+                                          "Type":  13,
+                                          "X":  0,
+                                          "Y":  520.3556,
+                                          "W":  610.5629,
+                                          "H":  559.6444,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  3,
+                                          "Name":  "TextBox 2",
+                                          "Type":  17,
+                                          "X":  765,
+                                          "Y":  479.636,
+                                          "W":  289.5,
+                                          "H":  240.7281,
+                                          "Text":  "The PWG and PM may determine that additional slides and details are relevant and may add them accordingly. This may include post go-live defect status, etc."
+                                      }
+                                  ]
+                   },
+                   {
+                       "Slide":  3,
+                       "Layout":  2,
+                       "Shapes":  [
+                                      {
+                                          "Id":  8,
+                                          "Name":  "Title 1",
+                                          "Type":  17,
+                                          "X":  1194.314,
+                                          "Y":  958.5902,
+                                          "W":  696.7711,
+                                          "H":  101.784248,
+                                          "Text":  "Final Project Summary"
+                                      },
+                                      {
+                                          "Id":  3,
+                                          "Name":  "Image",
+                                          "Type":  13,
+                                          "X":  112.813934,
+                                          "Y":  90.18433,
+                                          "W":  402.6053,
+                                          "H":  102.196144,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  11,
+                                          "Name":  "Content Placeholder 4",
+                                          "Type":  19,
+                                          "X":  112.813934,
+                                          "Y":  273.4412,
+                                          "W":  1609.18616,
+                                          "H":  505.202667,
+                                          "Text":  {
+
+                                                   }
+                                      }
+                                  ]
+                   },
+                   {
+                       "Slide":  4,
+                       "Layout":  2,
+                       "Shapes":  [
+                                      {
+                                          "Id":  8,
+                                          "Name":  "Title 1",
+                                          "Type":  17,
+                                          "X":  1096.50012,
+                                          "Y":  958.5902,
+                                          "W":  794.585,
+                                          "H":  101.784248,
+                                          "Text":  "Final Project Schedule"
+                                      },
+                                      {
+                                          "Id":  3,
+                                          "Name":  "Image",
+                                          "Type":  13,
+                                          "X":  112.813934,
+                                          "Y":  90.18433,
+                                          "W":  402.6053,
+                                          "H":  102.196144,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  5,
+                                          "Name":  "TextBox 4",
+                                          "Type":  17,
+                                          "X":  590.686035,
+                                          "Y":  136.015747,
+                                          "W":  1216.5,
+                                          "H":  66.24063,
+                                          "Text":  "The PM is expected to create a high-level milestone breakdown of the project schedule to reflect the final timelines of the project. The below is an example, however the design of the illustration is left to the PM."
+                                      },
+                                      {
+                                          "Id":  2,
+                                          "Name":  "Picture 1",
+                                          "Type":  13,
+                                          "X":  112.813934,
+                                          "Y":  249.813782,
+                                          "W":  1694.37207,
+                                          "H":  699.908569,
+                                          "Text":  {
+
+                                                   }
+                                      }
+                                  ]
+                   },
+                   {
+                       "Slide":  5,
+                       "Layout":  2,
+                       "Shapes":  [
+                                      {
+                                          "Id":  8,
+                                          "Name":  "Title 1",
+                                          "Type":  17,
+                                          "X":  1034.82349,
+                                          "Y":  958.5902,
+                                          "W":  856.2615,
+                                          "H":  101.784248,
+                                          "Text":  "Post-Closure Action Items"
+                                      },
+                                      {
+                                          "Id":  3,
+                                          "Name":  "Image",
+                                          "Type":  13,
+                                          "X":  112.813934,
+                                          "Y":  90.18433,
+                                          "W":  402.6053,
+                                          "H":  102.196144,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  2,
+                                          "Name":  "Table 3",
+                                          "Type":  19,
+                                          "X":  112.813934,
+                                          "Y":  294.1171,
+                                          "W":  1514.38342,
+                                          "H":  364.8,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  5,
+                                          "Name":  "TextBox 4",
+                                          "Type":  17,
+                                          "X":  112.813934,
+                                          "Y":  836.634155,
+                                          "W":  1102.186,
+                                          "H":  95.32189,
+                                          "Text":  "The contents of the table are provided simply as an example for illustrative purposes.  The project manager shall work with the PWG and the vendor to identify key action items to deliver the project as per the schedule, cost and scope. Closed items should be displayed until it is presented to the PSG."
+                                      }
+                                  ]
+                   },
+                   {
+                       "Slide":  6,
+                       "Layout":  2,
+                       "Shapes":  [
+                                      {
+                                          "Id":  8,
+                                          "Name":  "Title 1",
+                                          "Type":  17,
+                                          "X":  1034.82349,
+                                          "Y":  958.5902,
+                                          "W":  856.2615,
+                                          "H":  101.784248,
+                                          "Text":  "Scope Traceability"
+                                      },
+                                      {
+                                          "Id":  3,
+                                          "Name":  "Image",
+                                          "Type":  13,
+                                          "X":  112.813934,
+                                          "Y":  90.18433,
+                                          "W":  402.6053,
+                                          "H":  102.196144,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  5,
+                                          "Name":  "TextBox 4",
+                                          "Type":  17,
+                                          "X":  112.813934,
+                                          "Y":  793.0124,
+                                          "W":  1102.186,
+                                          "H":  182.5656,
+                                          "Text":  "The contents of the table are provided simply as an example for illustrative purposes.  The Project Working Group, in this slide, confirm the delivery of the project scope. The scope may have been approved during the initiation phase or may have been added through an approved scope re-baseline. The Delivery status denotes that the deliverable has either been:\rDelivered, tested and deployed as intended.\rNot delivered, and hence, the project has not delivered entirely on its intended scope "
+                                      },
+                                      {
+                                          "Id":  4,
+                                          "Name":  "Table 5",
+                                          "Type":  19,
+                                          "X":  138.587158,
+                                          "Y":  310.10733,
+                                          "W":  1413.42493,
+                                          "H":  252,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  6,
+                                          "Name":  "TextBox 5",
+                                          "Type":  17,
+                                          "X":  140.7059,
+                                          "Y":  229.890945,
+                                          "W":  467.764648,
+                                          "H":  37.15937,
+                                          "Text":  "Approved Scope"
+                                      }
+                                  ]
+                   },
+                   {
+                       "Slide":  7,
+                       "Layout":  2,
+                       "Shapes":  [
+                                      {
+                                          "Id":  8,
+                                          "Name":  "Title 1",
+                                          "Type":  17,
+                                          "X":  1026.353,
+                                          "Y":  958.5902,
+                                          "W":  864.7321,
+                                          "H":  101.784248,
+                                          "Text":  "Final Change Request Log"
+                                      },
+                                      {
+                                          "Id":  3,
+                                          "Name":  "Image",
+                                          "Type":  13,
+                                          "X":  112.813934,
+                                          "Y":  90.18433,
+                                          "W":  402.6053,
+                                          "H":  102.196144,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  2,
+                                          "Name":  "Table 3",
+                                          "Type":  19,
+                                          "X":  57.9139366,
+                                          "Y":  298.507324,
+                                          "W":  1767.49792,
+                                          "H":  144,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  5,
+                                          "Name":  "TextBox 4",
+                                          "Type":  17,
+                                          "X":  112.813934,
+                                          "Y":  822.093567,
+                                          "W":  1102.186,
+                                          "H":  124.403152,
+                                          "Text":  "The contents of the table are provided simply as an example for illustrative purposes. This slide should list all the change requests raised, approved, rejected and dropped during the project’s lifecycle without omission. This slide serves as a final recap to the PSG on the change requests handled during the project."
+                                      }
+                                  ]
+                   },
+                   {
+                       "Slide":  8,
+                       "Layout":  2,
+                       "Shapes":  [
+                                      {
+                                          "Id":  8,
+                                          "Name":  "Title 1",
+                                          "Type":  17,
+                                          "X":  1194.314,
+                                          "Y":  958.5902,
+                                          "W":  696.7711,
+                                          "H":  101.784248,
+                                          "Text":  "Key Risks"
+                                      },
+                                      {
+                                          "Id":  3,
+                                          "Name":  "Image",
+                                          "Type":  13,
+                                          "X":  112.813934,
+                                          "Y":  90.18433,
+                                          "W":  402.6053,
+                                          "H":  102.196144,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  5,
+                                          "Name":  "TextBox 4",
+                                          "Type":  17,
+                                          "X":  112.813934,
+                                          "Y":  836.634155,
+                                          "W":  1102.186,
+                                          "H":  95.32189,
+                                          "Text":  "The risk log is a critical component of PSG reporting and overall project management. During closure, all key risks should have implemented their approved mitigation plans and this should be reflected in this slide to provide PSG with the comfort by which to approve project closure."
+                                      },
+                                      {
+                                          "Id":  4,
+                                          "Name":  "Table 5",
+                                          "Type":  19,
+                                          "X":  130.573624,
+                                          "Y":  314.777649,
+                                          "W":  1667.02649,
+                                          "H":  396.8,
+                                          "Text":  {
+
+                                                   }
+                                      }
+                                  ]
+                   },
+                   {
+                       "Slide":  9,
+                       "Layout":  2,
+                       "Shapes":  [
+                                      {
+                                          "Id":  8,
+                                          "Name":  "Title 1",
+                                          "Type":  17,
+                                          "X":  1194.314,
+                                          "Y":  958.5902,
+                                          "W":  696.7711,
+                                          "H":  101.784248,
+                                          "Text":  "Key Issues"
+                                      },
+                                      {
+                                          "Id":  3,
+                                          "Name":  "Image",
+                                          "Type":  13,
+                                          "X":  112.813934,
+                                          "Y":  90.18433,
+                                          "W":  402.6053,
+                                          "H":  102.196144,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  5,
+                                          "Name":  "TextBox 4",
+                                          "Type":  17,
+                                          "X":  112.813934,
+                                          "Y":  807.5529,
+                                          "W":  1102.186,
+                                          "H":  153.4844,
+                                          "Text":  "The list of issues listed here are usually either:\rKey Risks that have materialized\rNew issues that require PSG guidance \rThe handling plan, during closure, should show sufficient progress toward achieving their handling plans to provide PSG comfort to assess closing the project."
+                                      },
+                                      {
+                                          "Id":  4,
+                                          "Name":  "Table 5",
+                                          "Type":  19,
+                                          "X":  130.573624,
+                                          "Y":  314.777649,
+                                          "W":  1667.02649,
+                                          "H":  272,
+                                          "Text":  {
+
+                                                   }
+                                      }
+                                  ]
+                   },
+                   {
+                       "Slide":  10,
+                       "Layout":  2,
+                       "Shapes":  [
+                                      {
+                                          "Id":  8,
+                                          "Name":  "Title 1",
+                                          "Type":  17,
+                                          "X":  858,
+                                          "Y":  958.5902,
+                                          "W":  1033.08508,
+                                          "H":  101.784248,
+                                          "Text":  "Lessons Learned"
+                                      },
+                                      {
+                                          "Id":  3,
+                                          "Name":  "Image",
+                                          "Type":  13,
+                                          "X":  112.813934,
+                                          "Y":  90.18433,
+                                          "W":  402.6053,
+                                          "H":  102.196144,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  5,
+                                          "Name":  "TextBox 4",
+                                          "Type":  17,
+                                          "X":  139.372681,
+                                          "Y":  736.945068,
+                                          "W":  1510.1,
+                                          "H":  66.24063,
+                                          "Text":  "Lessons learned should capture any learnings that the project team has observed as part of the implementation of this project. This should encompass lessons learned about the system, testing plans, required approvals and any other facet relevant to the project."
+                                      },
+                                      {
+                                          "Id":  4,
+                                          "Name":  "Table 5",
+                                          "Type":  19,
+                                          "X":  93.17646,
+                                          "Y":  272.862762,
+                                          "W":  1708.23523,
+                                          "H":  383.6,
+                                          "Text":  {
+
+                                                   }
+                                      }
+                                  ]
+                   },
+                   {
+                       "Slide":  11,
+                       "Layout":  2,
+                       "Shapes":  [
+                                      {
+                                          "Id":  8,
+                                          "Name":  "Title 1",
+                                          "Type":  17,
+                                          "X":  858,
+                                          "Y":  958.5902,
+                                          "W":  1033.08508,
+                                          "H":  101.784248,
+                                          "Text":  "Final Budget Status"
+                                      },
+                                      {
+                                          "Id":  3,
+                                          "Name":  "Image",
+                                          "Type":  13,
+                                          "X":  112.813934,
+                                          "Y":  90.18433,
+                                          "W":  402.6053,
+                                          "H":  102.196144,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  5,
+                                          "Name":  "TextBox 4",
+                                          "Type":  17,
+                                          "X":  112.813934,
+                                          "Y":  699.291,
+                                          "W":  1510.1,
+                                          "H":  211.646851,
+                                          "Text":  "This slide should capture the final state of the budget at the time of closure. It is vital that all outstanding payments against committed items are settled prior to closure. This data should be substantiated by the project budget sheet maintained by each PM, where LPOs and Invoices are captured to understand the total amounts committed \u0026 spent\r\rAllocated: Budget allocated by CMF\rCommitted: Value of contract or LPOs – i.e. the costs we know we have to pay\rSpent: Amounts that have been approved and paid by the bank"
+                                      },
+                                      {
+                                          "Id":  4,
+                                          "Name":  "Table 5",
+                                          "Type":  19,
+                                          "X":  142.893143,
+                                          "Y":  318.835754,
+                                          "W":  917.65,
+                                          "H":  254,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  6,
+                                          "Name":  "TextBox 5",
+                                          "Type":  17,
+                                          "X":  142.893143,
+                                          "Y":  595.0918,
+                                          "W":  917.65,
+                                          "H":  56.5468521,
+                                          "Text":  "All committed costs have been paid\rThe savings of OMR 2,000 may be returned to the CMF Portfolio Budget Pool"
+                                      }
+                                  ]
+                   },
+                   {
+                       "Slide":  12,
+                       "Layout":  2,
+                       "Shapes":  [
+                                      {
+                                          "Id":  8,
+                                          "Name":  "Title 1",
+                                          "Type":  17,
+                                          "X":  858,
+                                          "Y":  958.5902,
+                                          "W":  1033.08508,
+                                          "H":  101.784248,
+                                          "Text":  "Recommendations and Approvals"
+                                      },
+                                      {
+                                          "Id":  3,
+                                          "Name":  "Image",
+                                          "Type":  13,
+                                          "X":  112.813934,
+                                          "Y":  90.18433,
+                                          "W":  402.6053,
+                                          "H":  102.196144,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  2,
+                                          "Name":  "Table 3",
+                                          "Type":  19,
+                                          "X":  132.313858,
+                                          "Y":  306,
+                                          "W":  1620.88611,
+                                          "H":  496.8,
+                                          "Text":  {
+
+                                                   }
+                                      },
+                                      {
+                                          "Id":  5,
+                                          "Name":  "TextBox 4",
+                                          "Type":  17,
+                                          "X":  132.313858,
+                                          "Y":  857.3789,
+                                          "W":  1510.1,
+                                          "H":  37.15937,
+                                          "Text":  "Both decisions listed above are mandatory. Any additional approvals sought as a part of closure may also be added"
+                                      }
+                                  ]
+                   },
+                   {
+                       "Slide":  13,
+                       "Layout":  2,
+                       "Shapes":  [
+                                      {
+                                          "Id":  111,
+                                          "Name":  "Title 1",
+                                          "Type":  17,
+                                          "X":  1340.3595,
+                                          "Y":  741.533142,
+                                          "W":  416.2704,
+                                          "H":  218.1092,
+                                          "Text":  "شـــــــــــكــــــــــــــــــرًا\rThank you"
+                                      },
+                                      {
+                                          "Id":  112,
+                                          "Name":  "Image",
+                                          "Type":  13,
+                                          "X":  163.837158,
+                                          "Y":  781.7425,
+                                          "W":  700.8426,
+                                          "H":  177.899841,
+                                          "Text":  {
+
+                                                   }
+                                      }
+                                  ]
+                   }
+               ]
+}

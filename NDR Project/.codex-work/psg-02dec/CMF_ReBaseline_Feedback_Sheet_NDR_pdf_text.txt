@@ -1,0 +1,37 @@
+
+=== PAGE 1 ===
+ 
+ 
+ 
+Project Re-Baseline – CMF Feedback Sheet 
+Version Date: 05th April 2026 
+Background & Context 
+ 
+This sheet outlines any feedback shared by CMF at the time of approving/rejecting a re-baseline request 
+that provides additional context and – instructions where applicable – to the requestor/PM and Project 
+Sponsor. This sheet is attached within WorkHUB in the “CMF Output” column. 
+ 
+In case of re-baseline approval, the contents herein, need to be incorporated into the project. In case of 
+re-baseline rejection, it will provide reasoning and potential remedial actions to enable re-submission. 
+ 
+Project Name 
+Network Detection Response 
+Requestor 
+Jordan Arthur 
+Project Sponsor 
+Jordan Arthur 
+Date of CMF Decision 
+16-Jun-2026 
+CMF Decision 
+Approved 
+CMF Feedback 
+CMF approved this schedule & cost re-baseline through email circulation 
+without any conditions. 
+ 
+The PM is expected to resume the project with immediate effect to ensure 
+regulatory violations are closed before the next examination period. 
+Date of Circulation by CM 
+16-Jun-2026 
+ 
+---End of Document--- 
+ 

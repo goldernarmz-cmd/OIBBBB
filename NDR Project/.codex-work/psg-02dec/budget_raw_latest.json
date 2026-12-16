@@ -1,0 +1,1062 @@
+[
+  {
+    "name": "NDR and Brand Protection Budget Summary_Oct26.xlsx",
+    "core": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r\n<cp:coreProperties xmlns:cp=\"http://schemas.openxmlformats.org/package/2006/metadata/core-properties\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:dcterms=\"http://purl.org/dc/terms/\" xmlns:dcmitype=\"http://purl.org/dc/dcmitype/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><dc:title></dc:title><dc:subject></dc:subject><dc:creator>Ahmed Al Harthy</dc:creator><cp:keywords></cp:keywords><dc:description></dc:description><cp:lastModifiedBy>Jordan Arthur</cp:lastModifiedBy><cp:revision></cp:revision><dcterms:created xsi:type=\"dcterms:W3CDTF\">2023-10-07T18:49:33Z</dcterms:created><dcterms:modified xsi:type=\"dcterms:W3CDTF\">2026-12-01T14:50:40Z</dcterms:modified><cp:category></cp:category><cp:contentStatus></cp:contentStatus></cp:coreProperties>",
+    "workbook": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r\n<workbook xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" mc:Ignorable=\"x15 xr xr6 xr10 xr2\" xmlns:x15=\"http://schemas.microsoft.com/office/spreadsheetml/2010/11/main\" xmlns:xr=\"http://schemas.microsoft.com/office/spreadsheetml/2014/revision\" xmlns:xr6=\"http://schemas.microsoft.com/office/spreadsheetml/2016/revision6\" xmlns:xr10=\"http://schemas.microsoft.com/office/spreadsheetml/2016/revision10\" xmlns:xr2=\"http://schemas.microsoft.com/office/spreadsheetml/2015/revision2\"><fileVersion appName=\"xl\" lastEdited=\"7\" lowestEdited=\"4\" rupBuild=\"24334\"/><workbookPr defaultThemeVersion=\"166925\"/><mc:AlternateContent xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\"><mc:Choice Requires=\"x15\"><x15ac:absPath url=\"D:\\VS\\NDR Project\\NDR and Brand Protection\\Budget\\\" xmlns:x15ac=\"http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac\"/></mc:Choice></mc:AlternateContent><xr:revisionPtr revIDLastSave=\"0\" documentId=\"13_ncr:1_{20BA5A15-21A6-40FD-9FF5-56D79BAF06BC}\" xr6:coauthVersionLast=\"47\" xr6:coauthVersionMax=\"47\" xr10:uidLastSave=\"{00000000-0000-0000-0000-000000000000}\"/><bookViews><workbookView xWindow=\"-120\" yWindow=\"-120\" windowWidth=\"29040\" windowHeight=\"15720\" xr2:uid=\"{00000000-000D-0000-FFFF-FFFF00000000}\"/></bookViews><sheets><sheet name=\"Project Budget Sheet\" sheetId=\"1\" r:id=\"rId1\"/></sheets><calcPr calcId=\"191028\"/><extLst><ext uri=\"{B58B0392-4F1F-4190-BB64-5DF3571DCE5F}\" xmlns:xcalcf=\"http://schemas.microsoft.com/office/spreadsheetml/2018/calcfeatures\"><xcalcf:calcFeatures><xcalcf:feature name=\"microsoft.com:RD\"/><xcalcf:feature name=\"microsoft.com:Single\"/><xcalcf:feature name=\"microsoft.com:FV\"/><xcalcf:feature name=\"microsoft.com:CNMTM\"/><xcalcf:feature name=\"microsoft.com:LET_WF\"/></xcalcf:calcFeatures></ext><ext uri=\"{D14903EA-33C4-47F7-8F05-3474C54BE107}\" xmlns:xlwcv=\"http://schemas.microsoft.com/office/spreadsheetml/2024/workbookCompatibilityVersion\"><xlwcv:version setVersion=\"1\"/></ext></extLst></workbook>",
+    "sheets": [
+      {
+        "name": "Project Budget Sheet",
+        "cells": [
+          {
+            "cell": "A1",
+            "style": "14",
+            "type": "s",
+            "value": "Waterfront Project",
+            "formula": null
+          },
+          {
+            "cell": "A2",
+            "style": "7",
+            "type": "s",
+            "value": "Budget Code",
+            "formula": null
+          },
+          {
+            "cell": "C2",
+            "style": "1",
+            "type": "s",
+            "value": "Total Approved",
+            "formula": null
+          },
+          {
+            "cell": "E2",
+            "style": "1",
+            "type": "s",
+            "value": "Total Committed",
+            "formula": null
+          },
+          {
+            "cell": "G2",
+            "style": "1",
+            "type": "s",
+            "value": "Total Spent",
+            "formula": null
+          },
+          {
+            "cell": "I2",
+            "style": "1",
+            "type": "s",
+            "value": "Total Remaining to Spend",
+            "formula": null
+          },
+          {
+            "cell": "J2",
+            "style": "1",
+            "type": "s",
+            "value": "Total Savings",
+            "formula": null
+          },
+          {
+            "cell": "C3",
+            "style": "2",
+            "type": null,
+            "value": "82890.3",
+            "formula": "C21"
+          },
+          {
+            "cell": "D3",
+            "style": "2",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "E3",
+            "style": "2",
+            "type": null,
+            "value": "82890.3",
+            "formula": "E21"
+          },
+          {
+            "cell": "G3",
+            "style": "2",
+            "type": null,
+            "value": "70965.45",
+            "formula": null
+          },
+          {
+            "cell": "I3",
+            "style": "2",
+            "type": null,
+            "value": "11924.850000000006",
+            "formula": null
+          },
+          {
+            "cell": "J3",
+            "style": "2",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "A4",
+            "style": "15",
+            "type": "s",
+            "value": "All amounts are to be recorded in OMR (USD always equals OMR amount * .385)\nEach approved invoice should be listed in a separate row, with the cost line item merged to cover all invoices\nTax amounts should be factored into the P.O. Amount and into each invoice amount, there is no separate line item to enter tax amounts.",
+            "formula": null
+          },
+          {
+            "cell": "A7",
+            "style": "20",
+            "type": "s",
+            "value": "Cost Items\n",
+            "formula": null
+          },
+          {
+            "cell": "B7",
+            "style": "25",
+            "type": "s",
+            "value": "Additional Notes",
+            "formula": null
+          },
+          {
+            "cell": "C7",
+            "style": "19",
+            "type": "s",
+            "value": "Allocated Budget",
+            "formula": null
+          },
+          {
+            "cell": "D7",
+            "style": "19",
+            "type": "s",
+            "value": "Vendor Name",
+            "formula": null
+          },
+          {
+            "cell": "E7",
+            "style": "19",
+            "type": "s",
+            "value": "Committed Amount (P.O./Contract Value)",
+            "formula": null
+          },
+          {
+            "cell": "F7",
+            "style": "19",
+            "type": "s",
+            "value": "P.O. \nNumber (Where Applicable)",
+            "formula": null
+          },
+          {
+            "cell": "G7",
+            "style": "19",
+            "type": "s",
+            "value": "Amount Spent \n(Invoice against P.O.)",
+            "formula": null
+          },
+          {
+            "cell": "H7",
+            "style": "22",
+            "type": "s",
+            "value": "Invoice No./Ref. ID",
+            "formula": null
+          },
+          {
+            "cell": "I7",
+            "style": "19",
+            "type": "s",
+            "value": "Remaining to Spend (Against P.O.)",
+            "formula": null
+          },
+          {
+            "cell": "J7",
+            "style": "19",
+            "type": "s",
+            "value": "Savings (Allocated minus Commited)",
+            "formula": null
+          },
+          {
+            "cell": "A10",
+            "style": "4",
+            "type": "s",
+            "value": "Line 1 ",
+            "formula": null
+          },
+          {
+            "cell": "B10",
+            "style": "28",
+            "type": "s",
+            "value": "Brand Protection",
+            "formula": null
+          },
+          {
+            "cell": "C10",
+            "style": "12",
+            "type": null,
+            "value": "23265",
+            "formula": null
+          },
+          {
+            "cell": "D10",
+            "style": "12",
+            "type": "s",
+            "value": "Dreamlabs",
+            "formula": null
+          },
+          {
+            "cell": "E10",
+            "style": "12",
+            "type": null,
+            "value": "23265",
+            "formula": null
+          },
+          {
+            "cell": "F10",
+            "style": "5",
+            "type": "s",
+            "value": "60% Payment ",
+            "formula": null
+          },
+          {
+            "cell": "G10",
+            "style": "5",
+            "type": null,
+            "value": "13959",
+            "formula": null
+          },
+          {
+            "cell": "H10",
+            "style": "9",
+            "type": "s",
+            "value": "2026-0059",
+            "formula": null
+          },
+          {
+            "cell": "I10",
+            "style": "12",
+            "type": null,
+            "value": "0",
+            "formula": "E10-G10-G11"
+          },
+          {
+            "cell": "J10",
+            "style": "12",
+            "type": null,
+            "value": "0",
+            "formula": "C10-E10"
+          },
+          {
+            "cell": "F11",
+            "style": "5",
+            "type": "s",
+            "value": "40% Payment",
+            "formula": null
+          },
+          {
+            "cell": "G11",
+            "style": "5",
+            "type": null,
+            "value": "9306",
+            "formula": null
+          },
+          {
+            "cell": "H11",
+            "style": "9",
+            "type": "s",
+            "value": "2026-0069",
+            "formula": null
+          },
+          {
+            "cell": "A12",
+            "style": "4",
+            "type": "s",
+            "value": "Line 2",
+            "formula": null
+          },
+          {
+            "cell": "B12",
+            "style": "10",
+            "type": "s",
+            "value": "LinkShadow NDR",
+            "formula": null
+          },
+          {
+            "cell": "C12",
+            "style": "12",
+            "type": null,
+            "value": "59625.3",
+            "formula": "56786*1.05"
+          },
+          {
+            "cell": "D12",
+            "style": "12",
+            "type": "s",
+            "value": "KR",
+            "formula": null
+          },
+          {
+            "cell": "E12",
+            "style": "12",
+            "type": null,
+            "value": "59625.3",
+            "formula": "56786*1.05"
+          },
+          {
+            "cell": "F12",
+            "style": "12",
+            "type": "s",
+            "value": "202308-00002",
+            "formula": null
+          },
+          {
+            "cell": "G12",
+            "style": "5",
+            "type": null,
+            "value": "47700.45",
+            "formula": null
+          },
+          {
+            "cell": "H12",
+            "style": "9",
+            "type": null,
+            "value": "3070007167",
+            "formula": null
+          },
+          {
+            "cell": "I12",
+            "style": "5",
+            "type": null,
+            "value": "11924.850000000006",
+            "formula": "E12-G12"
+          },
+          {
+            "cell": "J12",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": "C12-E12"
+          },
+          {
+            "cell": "A13",
+            "style": "4",
+            "type": "s",
+            "value": "Line 3",
+            "formula": null
+          },
+          {
+            "cell": "I13",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "J13",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "A14",
+            "style": "4",
+            "type": "s",
+            "value": "Line 4",
+            "formula": null
+          },
+          {
+            "cell": "I14",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "J14",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "A15",
+            "style": "4",
+            "type": "s",
+            "value": "Line 5",
+            "formula": null
+          },
+          {
+            "cell": "I15",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "J15",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "A16",
+            "style": "4",
+            "type": "s",
+            "value": "Line 6",
+            "formula": null
+          },
+          {
+            "cell": "I16",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "J16",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "A17",
+            "style": "4",
+            "type": "s",
+            "value": "Line 7",
+            "formula": null
+          },
+          {
+            "cell": "I17",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "J17",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "A18",
+            "style": "4",
+            "type": "s",
+            "value": "Line 8",
+            "formula": null
+          },
+          {
+            "cell": "I18",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "J18",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "A19",
+            "style": "4",
+            "type": "s",
+            "value": "Line 9",
+            "formula": null
+          },
+          {
+            "cell": "I19",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "J19",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "A20",
+            "style": "4",
+            "type": "s",
+            "value": "Line 10",
+            "formula": null
+          },
+          {
+            "cell": "I20",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": "E20-G20"
+          },
+          {
+            "cell": "J20",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": "C20-E20"
+          },
+          {
+            "cell": "A21",
+            "style": "3",
+            "type": "s",
+            "value": "Grand Total",
+            "formula": null
+          },
+          {
+            "cell": "C21",
+            "style": "6",
+            "type": null,
+            "value": "82890.3",
+            "formula": "SUM(C10:C20)"
+          },
+          {
+            "cell": "E21",
+            "style": "6",
+            "type": null,
+            "value": "82890.3",
+            "formula": "SUM(E10:E20)"
+          },
+          {
+            "cell": "G21",
+            "style": "6",
+            "type": null,
+            "value": "70965.45",
+            "formula": "SUM(G10:G20)"
+          },
+          {
+            "cell": "I21",
+            "style": "6",
+            "type": null,
+            "value": "11924.850000000006",
+            "formula": null
+          },
+          {
+            "cell": "J21",
+            "style": "6",
+            "type": null,
+            "value": "0",
+            "formula": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "NDR and Brand Protection Budget Summary_Sep26.xlsx",
+    "core": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r\n<cp:coreProperties xmlns:cp=\"http://schemas.openxmlformats.org/package/2006/metadata/core-properties\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:dcterms=\"http://purl.org/dc/terms/\" xmlns:dcmitype=\"http://purl.org/dc/dcmitype/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><dc:title></dc:title><dc:subject></dc:subject><dc:creator>Ahmed Al Harthy</dc:creator><cp:keywords></cp:keywords><dc:description></dc:description><cp:lastModifiedBy>Jordan Arthur</cp:lastModifiedBy><cp:revision></cp:revision><dcterms:created xsi:type=\"dcterms:W3CDTF\">2023-10-07T18:49:33Z</dcterms:created><dcterms:modified xsi:type=\"dcterms:W3CDTF\">2026-09-22T14:06:00Z</dcterms:modified><cp:category></cp:category><cp:contentStatus></cp:contentStatus></cp:coreProperties>",
+    "workbook": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r\n<workbook xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" mc:Ignorable=\"x15 xr xr6 xr10 xr2\" xmlns:x15=\"http://schemas.microsoft.com/office/spreadsheetml/2010/11/main\" xmlns:xr=\"http://schemas.microsoft.com/office/spreadsheetml/2014/revision\" xmlns:xr6=\"http://schemas.microsoft.com/office/spreadsheetml/2016/revision6\" xmlns:xr10=\"http://schemas.microsoft.com/office/spreadsheetml/2016/revision10\" xmlns:xr2=\"http://schemas.microsoft.com/office/spreadsheetml/2015/revision2\"><fileVersion appName=\"xl\" lastEdited=\"7\" lowestEdited=\"4\" rupBuild=\"24334\"/><workbookPr defaultThemeVersion=\"166925\"/><mc:AlternateContent xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\"><mc:Choice Requires=\"x15\"><x15ac:absPath url=\"T:\\IT Sec\\_Projects\\NDR and Brand Protection\\Budget\\\" xmlns:x15ac=\"http://schemas.microsoft.com/office/spreadsheetml/2010/11/ac\"/></mc:Choice></mc:AlternateContent><xr:revisionPtr revIDLastSave=\"0\" documentId=\"13_ncr:1_{B958DD32-A739-45C9-9E00-6A0EA5411A81}\" xr6:coauthVersionLast=\"47\" xr6:coauthVersionMax=\"47\" xr10:uidLastSave=\"{00000000-0000-0000-0000-000000000000}\"/><bookViews><workbookView xWindow=\"28680\" yWindow=\"-120\" windowWidth=\"29040\" windowHeight=\"15720\" xr2:uid=\"{00000000-000D-0000-FFFF-FFFF00000000}\"/></bookViews><sheets><sheet name=\"Project Budget Sheet\" sheetId=\"1\" r:id=\"rId1\"/></sheets><calcPr calcId=\"191028\"/><extLst><ext uri=\"{B58B0392-4F1F-4190-BB64-5DF3571DCE5F}\" xmlns:xcalcf=\"http://schemas.microsoft.com/office/spreadsheetml/2018/calcfeatures\"><xcalcf:calcFeatures><xcalcf:feature name=\"microsoft.com:RD\"/><xcalcf:feature name=\"microsoft.com:Single\"/><xcalcf:feature name=\"microsoft.com:FV\"/><xcalcf:feature name=\"microsoft.com:CNMTM\"/><xcalcf:feature name=\"microsoft.com:LET_WF\"/></xcalcf:calcFeatures></ext><ext uri=\"{D14903EA-33C4-47F7-8F05-3474C54BE107}\" xmlns:xlwcv=\"http://schemas.microsoft.com/office/spreadsheetml/2024/workbookCompatibilityVersion\"><xlwcv:version setVersion=\"1\"/></ext></extLst></workbook>",
+    "sheets": [
+      {
+        "name": "Project Budget Sheet",
+        "cells": [
+          {
+            "cell": "A1",
+            "style": "10",
+            "type": "s",
+            "value": "Waterfront Project",
+            "formula": null
+          },
+          {
+            "cell": "A2",
+            "style": "7",
+            "type": "s",
+            "value": "Budget Code",
+            "formula": null
+          },
+          {
+            "cell": "C2",
+            "style": "1",
+            "type": "s",
+            "value": "Total Approved",
+            "formula": null
+          },
+          {
+            "cell": "E2",
+            "style": "1",
+            "type": "s",
+            "value": "Total Committed",
+            "formula": null
+          },
+          {
+            "cell": "G2",
+            "style": "1",
+            "type": "s",
+            "value": "Total Spent",
+            "formula": null
+          },
+          {
+            "cell": "I2",
+            "style": "1",
+            "type": "s",
+            "value": "Total Remaining to Spend",
+            "formula": null
+          },
+          {
+            "cell": "J2",
+            "style": "1",
+            "type": "s",
+            "value": "Total Savings",
+            "formula": null
+          },
+          {
+            "cell": "C3",
+            "style": "2",
+            "type": null,
+            "value": "82890.3",
+            "formula": "C22"
+          },
+          {
+            "cell": "D3",
+            "style": "2",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "E3",
+            "style": "2",
+            "type": null,
+            "value": "82890.3",
+            "formula": "E22"
+          },
+          {
+            "cell": "G3",
+            "style": "2",
+            "type": null,
+            "value": "13959",
+            "formula": null
+          },
+          {
+            "cell": "I3",
+            "style": "2",
+            "type": null,
+            "value": "68931.3",
+            "formula": null
+          },
+          {
+            "cell": "J3",
+            "style": "2",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "A4",
+            "style": "11",
+            "type": "s",
+            "value": "All amounts are to be recorded in OMR (USD always equals OMR amount * .385)\nEach approved invoice should be listed in a separate row, with the cost line item merged to cover all invoices\nTax amounts should be factored into the P.O. Amount and into each invoice amount, there is no separate line item to enter tax amounts.",
+            "formula": null
+          },
+          {
+            "cell": "A7",
+            "style": "16",
+            "type": "s",
+            "value": "Cost Items\n",
+            "formula": null
+          },
+          {
+            "cell": "B7",
+            "style": "21",
+            "type": "s",
+            "value": "Additional Notes",
+            "formula": null
+          },
+          {
+            "cell": "C7",
+            "style": "15",
+            "type": "s",
+            "value": "Allocated Budget",
+            "formula": null
+          },
+          {
+            "cell": "D7",
+            "style": "15",
+            "type": "s",
+            "value": "Vendor Name",
+            "formula": null
+          },
+          {
+            "cell": "E7",
+            "style": "15",
+            "type": "s",
+            "value": "Committed Amount (P.O./Contract Value)",
+            "formula": null
+          },
+          {
+            "cell": "F7",
+            "style": "15",
+            "type": "s",
+            "value": "P.O. \nNumber (Where Applicable)",
+            "formula": null
+          },
+          {
+            "cell": "G7",
+            "style": "15",
+            "type": "s",
+            "value": "Amount Spent \n(Invoice against P.O.)",
+            "formula": null
+          },
+          {
+            "cell": "H7",
+            "style": "18",
+            "type": "s",
+            "value": "Invoice No./Ref. ID",
+            "formula": null
+          },
+          {
+            "cell": "I7",
+            "style": "15",
+            "type": "s",
+            "value": "Remaining to Spend (Against P.O.)",
+            "formula": null
+          },
+          {
+            "cell": "J7",
+            "style": "15",
+            "type": "s",
+            "value": "Savings (Allocated minus Commited)",
+            "formula": null
+          },
+          {
+            "cell": "A10",
+            "style": "4",
+            "type": "s",
+            "value": "Line 1 ",
+            "formula": null
+          },
+          {
+            "cell": "B10",
+            "style": "24",
+            "type": "s",
+            "value": "Brand Protection",
+            "formula": null
+          },
+          {
+            "cell": "C10",
+            "style": "27",
+            "type": null,
+            "value": "23265",
+            "formula": null
+          },
+          {
+            "cell": "D10",
+            "style": "27",
+            "type": "s",
+            "value": "Dreamlabs",
+            "formula": null
+          },
+          {
+            "cell": "E10",
+            "style": "27",
+            "type": null,
+            "value": "23265",
+            "formula": null
+          },
+          {
+            "cell": "F10",
+            "style": "5",
+            "type": "s",
+            "value": "60% Payment ",
+            "formula": null
+          },
+          {
+            "cell": "G10",
+            "style": "5",
+            "type": null,
+            "value": "13959",
+            "formula": null
+          },
+          {
+            "cell": "H10",
+            "style": "5",
+            "type": "s",
+            "value": "2026-0059",
+            "formula": null
+          },
+          {
+            "cell": "I10",
+            "style": "27",
+            "type": null,
+            "value": "9306",
+            "formula": "E10-G10"
+          },
+          {
+            "cell": "J10",
+            "style": "27",
+            "type": null,
+            "value": "0",
+            "formula": "C10-E10"
+          },
+          {
+            "cell": "A13",
+            "style": "4",
+            "type": "s",
+            "value": "Line 2",
+            "formula": null
+          },
+          {
+            "cell": "B13",
+            "style": "4",
+            "type": "s",
+            "value": "LinkShadow NDR",
+            "formula": null
+          },
+          {
+            "cell": "C13",
+            "style": "5",
+            "type": null,
+            "value": "59625.3",
+            "formula": "56786*1.05"
+          },
+          {
+            "cell": "D13",
+            "style": "8",
+            "type": "s",
+            "value": "KR",
+            "formula": null
+          },
+          {
+            "cell": "E13",
+            "style": "5",
+            "type": null,
+            "value": "59625.3",
+            "formula": "56786*1.05"
+          },
+          {
+            "cell": "I13",
+            "style": "5",
+            "type": null,
+            "value": "59625.3",
+            "formula": "E13-G13"
+          },
+          {
+            "cell": "J13",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": "C13-E13"
+          },
+          {
+            "cell": "A14",
+            "style": "4",
+            "type": "s",
+            "value": "Line 3",
+            "formula": null
+          },
+          {
+            "cell": "I14",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "J14",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "A15",
+            "style": "4",
+            "type": "s",
+            "value": "Line 4",
+            "formula": null
+          },
+          {
+            "cell": "I15",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "J15",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "A16",
+            "style": "4",
+            "type": "s",
+            "value": "Line 5",
+            "formula": null
+          },
+          {
+            "cell": "I16",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "J16",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "A17",
+            "style": "4",
+            "type": "s",
+            "value": "Line 6",
+            "formula": null
+          },
+          {
+            "cell": "I17",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "J17",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "A18",
+            "style": "4",
+            "type": "s",
+            "value": "Line 7",
+            "formula": null
+          },
+          {
+            "cell": "I18",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "J18",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "A19",
+            "style": "4",
+            "type": "s",
+            "value": "Line 8",
+            "formula": null
+          },
+          {
+            "cell": "I19",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "J19",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "A20",
+            "style": "4",
+            "type": "s",
+            "value": "Line 9",
+            "formula": null
+          },
+          {
+            "cell": "I20",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "J20",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": null
+          },
+          {
+            "cell": "A21",
+            "style": "4",
+            "type": "s",
+            "value": "Line 10",
+            "formula": null
+          },
+          {
+            "cell": "I21",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": "E21-G21"
+          },
+          {
+            "cell": "J21",
+            "style": "5",
+            "type": null,
+            "value": "0",
+            "formula": "C21-E21"
+          },
+          {
+            "cell": "A22",
+            "style": "3",
+            "type": "s",
+            "value": "Grand Total",
+            "formula": null
+          },
+          {
+            "cell": "C22",
+            "style": "6",
+            "type": null,
+            "value": "82890.3",
+            "formula": "SUM(C10:C21)"
+          },
+          {
+            "cell": "E22",
+            "style": "6",
+            "type": null,
+            "value": "82890.3",
+            "formula": "SUM(E10:E21)"
+          },
+          {
+            "cell": "G22",
+            "style": "6",
+            "type": null,
+            "value": "13959",
+            "formula": "SUM(G10:G21)"
+          },
+          {
+            "cell": "I22",
+            "style": "6",
+            "type": null,
+            "value": "68931.3",
+            "formula": null
+          },
+          {
+            "cell": "J22",
+            "style": "6",
+            "type": null,
+            "value": "0",
+            "formula": null
+          }
+        ]
+      }
+    ]
+  }
+]

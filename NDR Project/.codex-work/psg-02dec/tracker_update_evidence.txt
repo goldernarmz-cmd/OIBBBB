@@ -1,0 +1,63 @@
+﻿OIB Internal — updated tracker evidence
+Reviewed 1 December 2026, Asia/Muscat. Read live PROJECT-HANDOFF.md v1.14 first.
+
+Source locators
+NEW: NDR and Brand Protection/Project Plan/LinkShadow NDR Project Tracker_1Dec26_v1.1.pdf (3 pages).
+PRIOR: NDR and Brand Protection/Project Plan/LinkShadow NDR Project Tracker_1Dec26.pdf (3 pages, 55% version). Both original PDFs preserved.
+Prior reliable extraction: .codex-work/psg-02dec/LinkShadow NDR Project Tracker_1Dec26.txt.
+New direct text extraction is corrupted by its PDF font encoding. Evidence was therefore checked visually against local page renders, not inferred from the scrambled text:
+.codex-work/psg-02dec/tracker-v1.1-page1.png
+.codex-work/psg-02dec/tracker-v1.1-page2.png
+.codex-work/psg-02dec/tracker-v1.1-page3.png
+The new raw extraction .codex-work/psg-02dec/LinkShadow NDR Project Tracker_1Dec26_v1.1.txt is retained for traceability but is NOT reliable readable evidence.
+
+Verified new summary (new PDF p1, upper-right STATUS SUMMARY)
+Overall Complete: 61% (previous 55%)
+Tasks in Scope: 51 (unchanged)
+Done: 31 (previous 28)
+In Progress: 12 (previous 13)
+Blocked: 0 (unchanged)
+Overdue: 11 (previous 12)
+Derived Not Started: 8 (previous 10); 31+12+8=51. Two SIEM rows remain N/A and are excluded from the in-scope denominator.
+31/51=60.78%, rounded to61%. This remains supplier-reported, unweighted task-count progress; it is not independently accepted overall NDR & Brand Protection delivery or signed technical acceptance.
+
+Exactly three changed task statuses
+1. Phase3: 'Deploy, configure and validate Sensor' — the row with Plan Start5-Nov / Plan End5-Nov (new p2, second row).
+   Prior In Progress, Late26; new Done and Late blank.
+   Actual completion field remains BLANK in the new source.
+   Owner Team Linkshadow Consultant; Owner Zeeshan Shaheen, unchanged.
+   The row does not name a site. Do not identify it as BCP/DR/HQ or date actual completion5November without evidence from the Appliances sheet/vendor.
+2. Phase9: 'Create analyst and administrator accounts' (new p3).
+   Prior Not Started; new Done.
+   Plan Start7-Dec / Plan End8-Dec unchanged; Actual completion field BLANK.
+   Owner Team Linkshadow Consultant; Owner Zeeshan Shaheen, unchanged.
+3. Phase9: 'Apply anomaly whitelisting agreed with the customer' (new p3).
+   Prior Not Started; new Done.
+   Plan Start7-Dec / Plan End8-Dec unchanged; Actual completion field BLANK.
+   Owner Team Linkshadow Consultant; Owner Zeeshan Shaheen, unchanged.
+
+The sensor status change reduces In Progress and Overdue by1; the two Phase9 changes reduce Not Started by2. All3 increase Done by3. The changes reconcile exactly with the new summary. A visual row-by-row comparison against the prior extracted content found no other task-status or planned/actual-date changes. The new status should be reported as newly supplied supplier progress, with completion dates TBC. It is not evidence the future planned dates have already occurred.
+
+What remains open (new version)
+- Three appliance deployment/validation rows remain In Progress: Master planned2-Nov, Sensor3-Nov and Sensor4-Nov. Their actual dates remain blank. One unnamed Sensor row5-Nov is Done. Full four-appliance milestoneM3 remains unproven; obtain full Appliances sheet and per-site actual/test evidence.
+- Phase4 SPAN setup, licensed-throughput validation and DHCP/DNS visibility remain In Progress, all planned9–12Nov, Late19. Full traffic acceptanceM4 still unproven. Zone import22Nov, asset/subnet verification12Nov and baseline start12Nov remain Done as before.
+- Credentials handover, FortiGate, FortiMail, Sangfor EDR and ManageEngine remain In Progress, planned19Nov, Late12; Azure/Entra remains Done actual12Nov.
+- In-scope response tests remain Not Started, planned19Nov–9Dec. No new integration/response completion or capability commitment is established.
+- Preliminary two-hour tuning remains In Progress, planned6–8Dec.
+- Post-baseline detection review remains Not Started, planned7–8Dec.
+- All six Phase10 handover/closure tasks remain Not Started, planned9–10Dec: as-builts, guides, KT, open-item/risk/deferred-scope review, customer-owned credentials/removal of build credentials, customer acceptance sign-off.
+- Two SIEM forwarding/receipt rows remain N/A with note customer does not want alerts forwarded to SIEM. The underlying reconciliation with approved LogRhythm scope and30Nov PM direction is unchanged.
+- Prior24Nov email confirms Sangfor EDR/FortiMail plugins unavailable/no delivery date. New tracker still marks those rows InProgress; it supplies no later plugin capability solution or release commitment.
+- BCP SPAN absence and earlier DR intermittent connectivity remain evidence follow-ups; the generic sensor rowDone does not resolve named-site coverage/stability by inference.
+
+Dates/targets unchanged
+Header Project Start07-Oct-2026 and Target Completion10-Dec-2026 unchanged; Progress Call blank.
+Response tests through9Dec; tuning6–8Dec; Phase10handover9–10Dec unchanged.
+The revised separate plan's learning window19Nov–3Dec and tracker actual baseline start12Nov still require reconciliation/sufficiency confirmation.
+No new vendor January dates, rebaseline approval, cost approval, signed UAT, handover or formal closure appear in this update. Approved12Nov closure and ScheduleRed remain unless applicable governance changes them. PM14Jan proposal and intermediate bank gates retain proposal status.
+
+Implications for deliverables/handoff updates
+Replace current55% /28of51 /13InProgress /10NotStarted /12Overdue with61% /31of51 /12InProgress /8NotStarted /11Overdue.
+Replace 'all four appliance rows remain In Progress' with 'three appliance rows In Progress; one unnamed sensor row Done, actual dateTBC'.
+Add accounts and agreed anomaly whitelisting as newly reported completed tasks, actual datesTBC. Preserve tuning/post-baseline review outstanding.
+Retain original55%source as an earlier1December checkpoint and cite updated_v1.1source for current position; add distinct source reference in handoff. Do not overwrite older snapshot/source records or misdate the new completed rows.

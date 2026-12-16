@@ -1,0 +1,362 @@
+﻿[
+    {
+        "Slide":  1,
+        "Id":  77,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  80,
+        "Text":  "Waterfront Project "
+    },
+    {
+        "Slide":  1,
+        "Id":  78,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  36,
+        "Text":  " Jordan Arthur\r14-July-26"
+    },
+    {
+        "Slide":  2,
+        "Id":  82,
+        "Name":  "Rectangle 12",
+        "Font":  "Calibri",
+        "Size":  66,
+        "Text":  "Agenda\rProject Summary\rVisual Update\rProject Schedule\rShipment Schedule \rMovement Plan\rKey Action Items\rChange Request Log\rKey Risks\rKey Issues\rBudget Summary\rRecommendations \u0026 Approvals"
+    },
+    {
+        "Slide":  3,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Project Summary"
+    },
+    {
+        "Slide":  4,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Visual Update"
+    },
+    {
+        "Slide":  5,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Visual Update"
+    },
+    {
+        "Slide":  6,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Project Schedule"
+    },
+    {
+        "Slide":  7,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Project Schedule"
+    },
+    {
+        "Slide":  7,
+        "Id":  5,
+        "Name":  "Text 4",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "APPROVAL TO OCCUPANCY CHAIN"
+    },
+    {
+        "Slide":  7,
+        "Id":  12,
+        "Name":  "Text 14",
+        "Font":  "Helvetica Neue",
+        "Size":  24,
+        "Text":  "Important: dates are tentative and remain subject to authority response times, utility clearance and successful testing."
+    },
+    {
+        "Slide":  8,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Project Schedule"
+    },
+    {
+        "Slide":  8,
+        "Id":  5,
+        "Name":  "Text 4",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "What Still Has to Move Before OIB Can Occupy"
+    },
+    {
+        "Slide":  9,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Shipment Schedule"
+    },
+    {
+        "Slide":  10,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Movement Readiness"
+    },
+    {
+        "Slide":  10,
+        "Id":  6,
+        "Name":  "TextBox 5",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Critical / Action Items"
+    },
+    {
+        "Slide":  11,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "IT Migration"
+    },
+    {
+        "Slide":  11,
+        "Id":  4,
+        "Name":  "TextBox 3",
+        "Font":  "Helvetica Neue",
+        "Size":  36,
+        "Text":  "Planned Approach\rIT migration will be phased (configure Waterfront initially as a “branch”, then switch-over) to reduce risk to critical external services (CBO Net / MSX / Malaa).\r\rStaff move simplified to 2 waves over 2 weekends (Facilities recommendation).\r\rNetwork milestones agreed with clear target dates (Core → Access → Internet → Services → Ready-for-Pilot)."
+    },
+    {
+        "Slide":  11,
+        "Id":  6,
+        "Name":  "TextBox 5",
+        "Font":  null,
+        "Size":  72,
+        "Text":  "Executive Summary"
+    },
+    {
+        "Slide":  12,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "IT Migration"
+    },
+    {
+        "Slide":  12,
+        "Id":  4,
+        "Name":  "TextBox 3",
+        "Font":  "Helvetica Neue",
+        "Size":  36,
+        "Text":  "Decision: Phased IT cutover (Branch-first → Switch-over\rWaterfront becomes HQ, but will be brought online first as a branch to stabilise connectivity and validate services.\r\rThis reduces cutover risk to externally dependent services requiring public IP / DNS / allowlisting\r"
+    },
+    {
+        "Slide":  12,
+        "Id":  6,
+        "Name":  "TextBox 5",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Approach: Why Phased (Big Bang rejected)"
+    },
+    {
+        "Slide":  12,
+        "Id":  2,
+        "Name":  "TextBox 1",
+        "Font":  "Helvetica Neue",
+        "Size":  36,
+        "Text":  "Why not “Big Bang”\rBig bang was initially preferred (resource efficiency), but rejected due to ISP cutover risk and potential disruption to CBO Net / MSX / Malaa.\r\rKey implication to manage\rNew public IPs → DNS changes / external allowlists must be planned and controlled.\r\rCabinets movement to be considered and planned"
+    },
+    {
+        "Slide":  13,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Movement Plan"
+    },
+    {
+        "Slide":  13,
+        "Id":  4,
+        "Name":  "TextBox 3",
+        "Font":  "Helvetica Neue",
+        "Size":  36,
+        "Text":  "Move method (each weekend)\rThursday: Staff encouraged to pack belongs (Non-IT Equipment) into supplied crates.\r\rFriday: Movers relocate staff belongings + monitors/VDI/accessories + departmental safes; KR + IT assist with plug-in/setup.\r\rSaturday: Staff attend for login/validation (prevent Sunday surprises).\r\rSunday: Staff work from the new office."
+    },
+    {
+        "Slide":  13,
+        "Id":  6,
+        "Name":  "TextBox 5",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Staff Movement Plan (2 waves / 2 weekends)"
+    },
+    {
+        "Slide":  13,
+        "Id":  2,
+        "Name":  "TextBox 1",
+        "Font":  "Helvetica Neue",
+        "Size":  36,
+        "Text":  "Wave 1 (Weekend 1 – date TBC)\rMove entire current 7th floor + Trans Banking + Markets + COO’s Office + Support (IT, Admin) cira 60 Staff.\rEnables removal of 5 × 65” screens from 7th floor for repurpose for marketing digital broadcasting / brand content. Removal of Board Room screen \r\rKey implications to manage: Loss of  Meeting room and Boardroom\r\rWave 2 (Weekend 1 – date TBC)\rMove remaining staff from floors 5 \u0026 6"
+    },
+    {
+        "Slide":  14,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Movement Plan"
+    },
+    {
+        "Slide":  14,
+        "Id":  6,
+        "Name":  "TextBox 5",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Logistic Movement Plan (2 waves / 2 weekends)"
+    },
+    {
+        "Slide":  14,
+        "Id":  7,
+        "Name":  "TextBox 6",
+        "Font":  "Helvetica Neue",
+        "Size":  36,
+        "Text":  "Wave 1 (Weekend 1 – date TBC)\rThursday 5PM - logistic company commence packing user items.\r\rFriday AM - Items delivered to new office\r\rFriday 2PM - Items ready for IT connection \u0026 cable management.\r\rSaturday 10AM to 2PM - Staff attend site to ensure login success.\r\rSunday - Staff working from New Office. \r"
+    },
+    {
+        "Slide":  14,
+        "Id":  9,
+        "Name":  "TextBox 8",
+        "Font":  "Helvetica Neue",
+        "Size":  36,
+        "Text":  "Wave 2 (Weekend 2 – date TBC)\rThursday 3PM / 5PM - logistic company commence packing user items.\r\rFriday AM - Items delivered to new office\r\rFriday 4PM / 7PM - Items ready for IT connection \u0026 cable management.\r\rSaturday 10AM to 2PM / 12PM to 4PM - Staff attend site to ensure login success.\r\rSunday - Staff working from New Office. \r"
+    },
+    {
+        "Slide":  15,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Movement Plan"
+    },
+    {
+        "Slide":  16,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Movement Plan"
+    },
+    {
+        "Slide":  17,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Key Action Items"
+    },
+    {
+        "Slide":  17,
+        "Id":  4,
+        "Name":  "TextBox 3",
+        "Font":  "Helvetica Neue",
+        "Size":  44,
+        "Text":  "Waterfront Project Workspace"
+    },
+    {
+        "Slide":  18,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Change Request Log"
+    },
+    {
+        "Slide":  18,
+        "Id":  4,
+        "Name":  "TextBox 3",
+        "Font":  "Helvetica Neue",
+        "Size":  24,
+        "Text":  "*Shipment fees approximate. Final invoices will be shared once complete. Fees incorporate new rates posed on shipment companies, war surcharges and new insurance fees."
+    },
+    {
+        "Slide":  18,
+        "Id":  5,
+        "Name":  "TextBox 4",
+        "Font":  "Helvetica Neue",
+        "Size":  24,
+        "Text":  "Assuming above is approved and target cost hit. Remaining budget circa OMR 3,000"
+    },
+    {
+        "Slide":  19,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Key Risks"
+    },
+    {
+        "Slide":  20,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Key Risks"
+    },
+    {
+        "Slide":  21,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Key Issues"
+    },
+    {
+        "Slide":  22,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Project Budget Summary"
+    },
+    {
+        "Slide":  23,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Recommendation"
+    },
+    {
+        "Slide":  23,
+        "Id":  6,
+        "Name":  "TextBox 5",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Recommendation: Movement Plan and Lift Scenario"
+    },
+    {
+        "Slide":  24,
+        "Id":  8,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  72,
+        "Text":  "Recommendations and Approvals"
+    },
+    {
+        "Slide":  25,
+        "Id":  111,
+        "Name":  "Title 1",
+        "Font":  "Calibri",
+        "Size":  96,
+        "Text":  "شـــــــــــكــــــــــــــــــرًا\rThank you"
+    }
+]

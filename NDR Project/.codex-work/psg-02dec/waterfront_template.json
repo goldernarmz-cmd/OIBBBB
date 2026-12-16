@@ -1,0 +1,4155 @@
+{
+  "width": 1920.0,
+  "height": 1080.0,
+  "slides": [
+    {
+      "slide": 1,
+      "shapes": [
+        {
+          "id": 77,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 130.33425196850393,
+          "y": 616.4211811023622,
+          "w": 1006.665748031496,
+          "h": 101.78425196850394,
+          "text": "Waterfront Project ",
+          "runs": [
+            {
+              "text": "Waterfront Project ",
+              "font": "Calibri",
+              "size": 80.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 78,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 130.33425196850393,
+          "y": 837.9428346456693,
+          "w": 664.2020472440945,
+          "h": 101.78425196850394,
+          "text": " Jordan Arthur\n14-July-26",
+          "runs": [
+            {
+              "text": " Jordan Arthur",
+              "font": "Calibri",
+              "size": 36.0,
+              "bold": true
+            },
+            {
+              "text": "14-July-26",
+              "font": "Calibri",
+              "size": 36.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 130.33425196850393,
+          "y": 191.16503937007874,
+          "w": 700.8425984251968,
+          "h": 177.89984251968505
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 1197.6867716535432,
+          "y": 369.0648818897638,
+          "w": 722.3132283464566,
+          "h": 710.9351181102362
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "shapes": [
+        {
+          "id": 82,
+          "name": "Rectangle 12",
+          "type": "TEXT_BOX (17)",
+          "x": 1093.0128346456693,
+          "y": 212.80062992125985,
+          "w": 774.6266929133858,
+          "h": 798.3508661417322,
+          "text": "Agenda\nProject Summary\nVisual Update\nProject Schedule\nShipment Schedule \nMovement Plan\nKey Action Items\nChange Request Log\nKey Risks\nKey Issues\nBudget Summary\nRecommendations & Approvals",
+          "runs": [
+            {
+              "text": "Agenda",
+              "font": "Calibri",
+              "size": 66.0,
+              "bold": null
+            },
+            {
+              "text": "Project Summary",
+              "font": "Calibri",
+              "size": 28.0,
+              "bold": null
+            },
+            {
+              "text": "Visual Update",
+              "font": "Calibri",
+              "size": 28.0,
+              "bold": null
+            },
+            {
+              "text": "Project Schedule",
+              "font": "Calibri",
+              "size": 28.0,
+              "bold": null
+            },
+            {
+              "text": "Shipment Schedule ",
+              "font": "Calibri",
+              "size": 28.0,
+              "bold": null
+            },
+            {
+              "text": "Movement Plan",
+              "font": "Calibri",
+              "size": 28.0,
+              "bold": null
+            },
+            {
+              "text": "Key Action Items",
+              "font": "Calibri",
+              "size": 28.0,
+              "bold": null
+            },
+            {
+              "text": "Change Request Log",
+              "font": "Calibri",
+              "size": 28.0,
+              "bold": null
+            },
+            {
+              "text": "Key Risks",
+              "font": "Calibri",
+              "size": 28.0,
+              "bold": null
+            },
+            {
+              "text": "Key Issues",
+              "font": "Calibri",
+              "size": 28.0,
+              "bold": null
+            },
+            {
+              "text": "Budget Summary",
+              "font": "Calibri",
+              "size": 28.0,
+              "bold": null
+            },
+            {
+              "text": "Recommendations & Approvals",
+              "font": "Calibri",
+              "size": 28.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 85,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 126.14472440944881,
+          "y": 90.18433070866142,
+          "w": 700.8425984251968,
+          "h": 177.89984251968505
+        },
+        {
+          "id": 2,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 0.0,
+          "y": 520.3555905511811,
+          "w": 610.5629133858267,
+          "h": 559.6444094488189
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1194.313937007874,
+          "y": 958.5902362204724,
+          "w": 696.7711023622047,
+          "h": 101.78425196850394,
+          "text": "Project Summary",
+          "runs": [
+            {
+              "text": "Project Summary",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 11,
+          "name": "Content Placeholder 4",
+          "type": "TABLE (19)",
+          "x": 112.81393700787402,
+          "y": 273.4411811023622,
+          "w": 1609.186062992126,
+          "h": 505.2026771653543,
+          "table": [
+            [
+              "Project Name",
+              "Waterfront Project",
+              "Project Sponsor",
+              "Zac Fortune"
+            ],
+            [
+              "Project Manager",
+              "Jordan Arthur",
+              "Third Party Provider(s)",
+              "SSI | KR"
+            ],
+            [
+              "Facilities Lead",
+              "Dhamodharan Gopalakrishnan",
+              "Network Lead",
+              "Adil Al Sinawi"
+            ],
+            [
+              "Kick-Off Date",
+              "1/09/25",
+              "Approved Closure Date",
+              "30th September 26"
+            ],
+            [
+              "Project Badging",
+              "Cost RAG",
+              "Schedule RAG",
+              "Scope RAG"
+            ],
+            [
+              "",
+              "GREEN",
+              "GREEN",
+              "GREEN"
+            ]
+          ],
+          "cell_runs": [
+            {
+              "text": "Project Name",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Waterfront Project",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Project Sponsor",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Zac Fortune",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Project Manager",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Jordan Arthur",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Third Party Provider(s)",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "SSI | KR",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Facilities Lead",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Dhamodharan Gopalakrishnan",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Network Lead",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Adil Al Sinawi",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Kick-Off Date",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "1/09/25",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Approved Closure Date",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "30",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "th",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": " September 26",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Project Badging",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Cost RAG",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Schedule RAG",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Scope RAG",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "GREEN",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "GREEN",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "GREEN",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1194.313937007874,
+          "y": 958.5902362204724,
+          "w": 696.7711023622047,
+          "h": 101.78425196850394,
+          "text": "Visual Update",
+          "runs": [
+            {
+              "text": "Visual Update",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 5,
+          "name": "Object 4",
+          "type": "EMBEDDED_OLE_OBJECT (7)",
+          "x": 801.5,
+          "y": 381.87503937007875,
+          "w": 317.0,
+          "h": 316.25
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1194.313937007874,
+          "y": 958.5902362204724,
+          "w": 696.7711023622047,
+          "h": 101.78425196850394,
+          "text": "Visual Update",
+          "runs": [
+            {
+              "text": "Visual Update",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 83,
+          "name": "Diagram 82",
+          "type": "None",
+          "x": 165.64700787401574,
+          "y": 160.09023622047243,
+          "w": 1467.7647244094487,
+          "h": 829.7254330708662
+        }
+      ]
+    },
+    {
+      "slide": 6,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1012.6010236220473,
+          "y": 90.18433070866142,
+          "w": 794.5850393700788,
+          "h": 101.78425196850394,
+          "text": "Project Schedule",
+          "runs": [
+            {
+              "text": "Project Schedule",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 4,
+          "name": "Table 3",
+          "type": "TABLE (19)",
+          "x": 198.61669291338583,
+          "y": 191.96858267716536,
+          "w": 1487.5011811023621,
+          "h": 667.2946456692913,
+          "table": [
+            [
+              "Description",
+              "Scope / timing",
+              "Current Anticipated Dates",
+              "Status",
+              "Remarks"
+            ],
+            [
+              "NAMA Inspection",
+              "",
+              "23rd Jun-26",
+              "Completed",
+              "Date supplied 21st June."
+            ],
+            [
+              "Expected Permanent Power",
+              "",
+              "20th to 21st June",
+              "Completed",
+              "Completed 5th July."
+            ],
+            [
+              "Testing & Commissioning (4–5 weeks from permanent power)",
+              "",
+              "5th July to 26th July",
+              "In-Progress",
+              ""
+            ],
+            [
+              "First Floor full completion",
+              "Cleaning, snagging, furniture installation and rectifications",
+              "23-July-26",
+              "In-Progress\n",
+              ""
+            ],
+            [
+              "Second Floor full completion",
+              "Cleaning, snagging, furniture installation and rectifications",
+              "26-July-26\n",
+              "In-Progress\n",
+              ""
+            ],
+            [
+              "Ground Floor full completion",
+              "Cleaning, snagging, furniture installation and rectifications",
+              "30-July-26",
+              "In-Progress\n",
+              ""
+            ],
+            [
+              "Network Handover",
+              "",
+              "31-July-26",
+              "In-Progress\n",
+              ""
+            ],
+            [
+              "Final Handover Updated ",
+              "",
+              "12-Aug-26",
+              "In-Progress",
+              "Changes to SF along with visible flooring issues due to prolonged heat"
+            ]
+          ],
+          "cell_runs": [
+            {
+              "text": "Description",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Scope / timing",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Current Anticipated Dates",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Status",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Remarks",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "NAMA Inspection",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "23",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "rd",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": " Jun-26",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Completed",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Date supplied 21",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "st",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": " June.",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Expected Permanent Power",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "20",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "th",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": " to 21",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "st",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": " June",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Completed",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Completed 5",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "th",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": " July.",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Testing & Commissioning (4–5 weeks from permanent power)",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "5",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "th",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": " July to 26",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "th",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": " July",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "In-Progress",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "First Floor full completion",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Cleaning, snagging, furniture installation and rectifications",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "23-July-26",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "In-Progress",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Second Floor full completion",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Cleaning, snagging, furniture installation and rectifications",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "26-July-26",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "In-Progress",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Ground Floor full completion",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Cleaning, snagging, furniture installation and rectifications",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "30-July-26",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "In-Progress",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Network Handover",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "31-July-26",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "In-Progress",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Final Handover ",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Updated",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": " ",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "12-Aug-26",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "In-Progress",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Changes to SF along with visible flooring issues due to prolonged heat",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 7,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1012.6010236220473,
+          "y": 90.18433070866142,
+          "w": 794.5850393700788,
+          "h": 101.78425196850394,
+          "text": "Project Schedule",
+          "runs": [
+            {
+              "text": "Project Schedule",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 5,
+          "name": "Text 4",
+          "type": "AUTO_SHAPE (1)",
+          "x": 112.81393700787402,
+          "y": 214.3583464566929,
+          "w": 1046.5329921259843,
+          "h": 66.24,
+          "text": "APPROVAL TO OCCUPANCY CHAIN",
+          "runs": [
+            {
+              "text": "APPROVAL TO OCCUPANCY CHAIN",
+              "font": "Calibri",
+              "size": 72.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Group 1",
+          "type": "GROUP (6)",
+          "x": 347.2652755905512,
+          "y": 368.16976377952756,
+          "w": 1225.4693700787402,
+          "h": 204.30370078740157
+        },
+        {
+          "id": 12,
+          "name": "Text 14",
+          "type": "AUTO_SHAPE (1)",
+          "x": 360.45307086614173,
+          "y": 618.7844094488189,
+          "w": 1199.0938582677165,
+          "h": 41.26047244094488,
+          "text": "Important: dates are tentative and remain subject to authority response times, utility clearance and successful testing.",
+          "runs": [
+            {
+              "text": "Important: dates are tentative and remain subject to authority response times, utility clearance and successful testing.",
+              "font": null,
+              "size": null,
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 8,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1012.6010236220473,
+          "y": 90.18433070866142,
+          "w": 794.5850393700788,
+          "h": 101.78425196850394,
+          "text": "Project Schedule",
+          "runs": [
+            {
+              "text": "Project Schedule",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 5,
+          "name": "Text 4",
+          "type": "AUTO_SHAPE (1)",
+          "x": 0.0,
+          "y": 199.16511811023622,
+          "w": 1524.0840157480316,
+          "h": 66.24,
+          "text": "What Still Has to Move Before OIB Can Occupy",
+          "runs": [
+            {
+              "text": "What Still Has to Move Before OIB Can Occupy",
+              "font": "Calibri",
+              "size": 72.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "name": "Group 3",
+          "type": "GROUP (6)",
+          "x": -14.693779527559055,
+          "y": 280.5983464566929,
+          "w": 1810.285590551181,
+          "h": 747.9730708661417
+        }
+      ]
+    },
+    {
+      "slide": 9,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1012.6010236220473,
+          "y": 90.18433070866142,
+          "w": 794.5850393700788,
+          "h": 101.78425196850394,
+          "text": "Shipment Schedule",
+          "runs": [
+            {
+              "text": "Shipment Schedule",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 2,
+          "name": "Table 1",
+          "type": "TABLE (19)",
+          "x": 49.33330708661418,
+          "y": 191.96858267716536,
+          "w": 1828.0,
+          "h": 498.6805511811024,
+          "table": [
+            [
+              "Category / Area",
+              "Status as at 16 June 2026",
+              "Key items included",
+              "Comments"
+            ],
+            [
+              "Boardroom – critical items",
+              "Arrived at Salalah Port",
+              "Boardroom table (Poltrona Frau\nDomingo side/centre/console tables for boardroom",
+              ""
+            ],
+            [
+              "Meeting rooms – tables",
+              "On route",
+              "Meeting room chairs are generally arrived (Sitlosophy), but meeting tables by Famo in GF meeting rooms and FF Meeting Room 10 and SF meeting room.",
+              "Expected 28th June – awaiting confirmation"
+            ],
+            [
+              "Executive offices",
+              "Arrived at Salalah Port",
+              "Exec desk / meeting table / low-height cabinet (Bralco). Chair / visitor chairs / centre tables (Poltrona Frau). ",
+              ""
+            ],
+            [
+              "Multipurpose Hall",
+              "-",
+              "MPH Chairs",
+              "Expected 7th July"
+            ]
+          ],
+          "cell_runs": [
+            {
+              "text": "Category / Area",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Status as at 16 June 2026",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Key items included",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Comments",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Boardroom – critical items",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Arrived at Salalah Port",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Boardroom table (Poltrona Frau",
+              "font": null,
+              "size": 24.0,
+              "bold": false
+            },
+            {
+              "text": "Domingo side/centre/console tables for boardroom",
+              "font": null,
+              "size": 24.0,
+              "bold": false
+            },
+            {
+              "text": "Meeting rooms – tables",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "On route",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Meeting room chairs are generally arrived (Sitlosophy), but meeting tables by Famo in GF meeting rooms and FF Meeting Room 10 and SF meeting room.",
+              "font": null,
+              "size": 24.0,
+              "bold": false
+            },
+            {
+              "text": "Expected 28",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "th",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": " June – awaiting confirmation",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Executive offices",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Arrived at Salalah Port",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Exec desk / meeting table / low-height cabinet (Bralco). Chair / visitor chairs / centre tables (Poltrona Frau). ",
+              "font": null,
+              "size": 24.0,
+              "bold": false
+            },
+            {
+              "text": "Multipurpose Hall",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "-",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "MPH Chairs",
+              "font": null,
+              "size": 24.0,
+              "bold": false
+            },
+            {
+              "text": "Expected 7",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "th",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": " July",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 10,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1065.0,
+          "y": 99.32062992125984,
+          "w": 737.866062992126,
+          "h": 93.05984251968503,
+          "text": "Movement Readiness",
+          "runs": [
+            {
+              "text": "Movement Readiness",
+              "font": "Calibri",
+              "size": 72.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 6,
+          "name": "TextBox 5",
+          "type": "TEXT_BOX (17)",
+          "x": 52.92,
+          "y": 212.41669291338582,
+          "w": 1297.8,
+          "h": 94.51409448818897,
+          "text": "Critical / Action Items",
+          "runs": [
+            {
+              "text": "Critical / Action Items",
+              "font": "Calibri",
+              "size": 72.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Table 3",
+          "type": "TABLE (19)",
+          "x": 52.92,
+          "y": 326.96700787401574,
+          "w": 1816.2,
+          "h": 465.6,
+          "table": [
+            [
+              "Action Item",
+              "Status",
+              "Owner",
+              "Target Date",
+              "Comments"
+            ],
+            [
+              "Internet Up",
+              "Closed",
+              "Adil Al Sinawi",
+              "14-May-26",
+              ""
+            ],
+            [
+              "Services up (CBO Net / Malaa / MSX)",
+              "In-Progress",
+              "Adil Al Sinawi",
+              "TBC",
+              "Installation date to be confirmed"
+            ],
+            [
+              "Ready-for-Pilot sign-off",
+              "In-Progress",
+              "Adil Al Sinawi",
+              "31-July-2026",
+              "Test VDI’s are at site testing connectivity. Confirmed this morning as operational."
+            ],
+            [
+              "UAT Testing Week",
+              "In-Progress",
+              "Omran Al Zadjali ",
+              "26-July-26",
+              "Dependent on Pilot Sign-off"
+            ],
+            [
+              "Confirm Wave 1 + Wave 2 weekend dates",
+              "Yet to start",
+              "Facilities / IT",
+              "TBC",
+              "Pending PSG approval"
+            ]
+          ],
+          "cell_runs": [
+            {
+              "text": "Action Item",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Status",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Owner",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Target Date",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Comments",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Internet Up",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Closed",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Adil Al Sinawi",
+              "font": "+mn-lt",
+              "size": 32.0,
+              "bold": false
+            },
+            {
+              "text": "14-May-26",
+              "font": "+mn-lt",
+              "size": 32.0,
+              "bold": false
+            },
+            {
+              "text": "Services up (CBO Net / Malaa / MSX)",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "In-Progress",
+              "font": "Helvetica Neue",
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Adil Al Sinawi",
+              "font": "Helvetica Neue",
+              "size": 32.0,
+              "bold": false
+            },
+            {
+              "text": "TBC",
+              "font": "+mn-lt",
+              "size": 32.0,
+              "bold": false
+            },
+            {
+              "text": "Installation date to be confirmed",
+              "font": "+mn-lt",
+              "size": 32.0,
+              "bold": false
+            },
+            {
+              "text": "Ready-for-Pilot sign-off",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "In-Progress",
+              "font": "+mn-lt",
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Adil Al Sinawi",
+              "font": "Helvetica Neue",
+              "size": 32.0,
+              "bold": false
+            },
+            {
+              "text": "31",
+              "font": "+mn-lt",
+              "size": 32.0,
+              "bold": false
+            },
+            {
+              "text": "-",
+              "font": "+mn-lt",
+              "size": 32.0,
+              "bold": false
+            },
+            {
+              "text": "July-2026",
+              "font": "+mn-lt",
+              "size": 32.0,
+              "bold": false
+            },
+            {
+              "text": "Test VDI’s are at site testing connectivity. Confirmed this morning as operational.",
+              "font": "+mn-lt",
+              "size": 32.0,
+              "bold": false
+            },
+            {
+              "text": "UAT Testing Week",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "In-Progress",
+              "font": "+mn-lt",
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Omran Al Zadjali ",
+              "font": "+mn-lt",
+              "size": 32.0,
+              "bold": false
+            },
+            {
+              "text": "26-July-26",
+              "font": "+mn-lt",
+              "size": 32.0,
+              "bold": false
+            },
+            {
+              "text": "Dependent on Pilot Sign-off",
+              "font": "+mn-lt",
+              "size": 32.0,
+              "bold": false
+            },
+            {
+              "text": "Confirm Wave 1 + Wave 2 weekend dates",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Yet to start",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Facilities / IT",
+              "font": "+mn-lt",
+              "size": 32.0,
+              "bold": false
+            },
+            {
+              "text": "TBC",
+              "font": "+mn-lt",
+              "size": 32.0,
+              "bold": false
+            },
+            {
+              "text": "Pending PSG approval",
+              "font": "+mn-lt",
+              "size": 32.0,
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 11,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1480.32,
+          "y": 958.5902362204724,
+          "w": 410.76511811023624,
+          "h": 93.05984251968503,
+          "text": "IT Migration",
+          "runs": [
+            {
+              "text": "IT Migration",
+              "font": "Calibri",
+              "size": 72.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 4,
+          "name": "TextBox 3",
+          "type": "TEXT_BOX (17)",
+          "x": 52.92,
+          "y": 340.1170866141732,
+          "w": 849.96,
+          "h": 399.8671653543307,
+          "text": "Planned Approach\nIT migration will be phased (configure Waterfront initially as a “branch”, then switch-over) to reduce risk to critical external services (CBO Net / MSX / Malaa).\n\nStaff move simplified to 2 waves over 2 weekends (Facilities recommendation).\n\nNetwork milestones agreed with clear target dates (Core → Access → Internet → Services → Ready-for-Pilot).",
+          "runs": [
+            {
+              "text": "Planned Approach",
+              "font": null,
+              "size": 36.0,
+              "bold": true
+            },
+            {
+              "text": "IT migration will be phased (configure Waterfront initially as a “branch”, then switch-over) to reduce risk to critical external services (CBO Net / MSX / Malaa).",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "Staff move simplified to 2 waves over 2 weekends (Facilities recommendation).",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "Network milestones agreed with clear target dates (Core → Access → Internet → Services → Ready-for-Pilot).",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "TextBox 5",
+          "type": "TEXT_BOX (17)",
+          "x": 52.92,
+          "y": 212.41669291338582,
+          "w": 743.5444094488189,
+          "h": 94.51409448818897,
+          "text": "Executive Summary",
+          "runs": [
+            {
+              "text": "Executive",
+              "font": "Calibri",
+              "size": 72.0,
+              "bold": true
+            },
+            {
+              "text": " ",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "Summary",
+              "font": "Calibri",
+              "size": 72.0,
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 12,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1480.32,
+          "y": 958.5902362204724,
+          "w": 410.76511811023624,
+          "h": 93.05984251968503,
+          "text": "IT Migration",
+          "runs": [
+            {
+              "text": "IT Migration",
+              "font": "Calibri",
+              "size": 72.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 4,
+          "name": "TextBox 3",
+          "type": "TEXT_BOX (17)",
+          "x": 52.92,
+          "y": 340.1170866141732,
+          "w": 849.96,
+          "h": 365.9390551181102,
+          "text": "Decision: Phased IT cutover (Branch-first → Switch-over\nWaterfront becomes HQ, but will be brought online first as a branch to stabilise connectivity and validate services.\n\nThis reduces cutover risk to externally dependent services requiring public IP / DNS / allowlisting\n",
+          "runs": [
+            {
+              "text": "Decision: Phased IT cutover (Branch-first → Switch-over",
+              "font": null,
+              "size": 36.0,
+              "bold": true
+            },
+            {
+              "text": "Waterfront becomes HQ, but will be brought online first as a branch to stabilise connectivity and validate services.",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "This reduces cutover risk to externally dependent services requiring public IP / DNS / allowlisting",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "TextBox 5",
+          "type": "TEXT_BOX (17)",
+          "x": 52.92,
+          "y": 212.41669291338582,
+          "w": 1297.8,
+          "h": 94.51409448818897,
+          "text": "Approach: Why Phased (Big Bang rejected)",
+          "runs": [
+            {
+              "text": "Approach: Why Phased (Big Bang rejected)",
+              "font": "Calibri",
+              "size": 72.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "TextBox 1",
+          "type": "TEXT_BOX (17)",
+          "x": 960.0,
+          "y": 340.11700787401577,
+          "w": 849.96,
+          "h": 404.71409448818895,
+          "text": "Why not “Big Bang”\nBig bang was initially preferred (resource efficiency), but rejected due to ISP cutover risk and potential disruption to CBO Net / MSX / Malaa.\n\nKey implication to manage\nNew public IPs → DNS changes / external allowlists must be planned and controlled.\n\nCabinets movement to be considered and planned",
+          "runs": [
+            {
+              "text": "Why not “Big Bang”",
+              "font": null,
+              "size": 36.0,
+              "bold": true
+            },
+            {
+              "text": "Big bang was initially preferred (resource efficiency), but rejected due to ISP cutover risk and potential disruption to CBO Net / MSX / Malaa.",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "Key implication to manage",
+              "font": null,
+              "size": 36.0,
+              "bold": true
+            },
+            {
+              "text": "New public IPs → DNS changes / external allowlists must be planned and controlled.",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "Cabinets movement to be considered and planned",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 13,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1383.84,
+          "y": 958.5902362204724,
+          "w": 507.2451181102362,
+          "h": 93.05984251968503,
+          "text": "Movement Plan",
+          "runs": [
+            {
+              "text": "Movement Plan",
+              "font": "Calibri",
+              "size": 72.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 4,
+          "name": "TextBox 3",
+          "type": "TEXT_BOX (17)",
+          "x": 52.92,
+          "y": 340.1170866141732,
+          "w": 849.96,
+          "h": 477.41716535433073,
+          "text": "Move method (each weekend)\nThursday: Staff encouraged to pack belongs (Non-IT Equipment) into supplied crates.\n\nFriday: Movers relocate staff belongings + monitors/VDI/accessories + departmental safes; KR + IT assist with plug-in/setup.\n\nSaturday: Staff attend for login/validation (prevent Sunday surprises).\n\nSunday: Staff work from the new office.",
+          "runs": [
+            {
+              "text": "Move method (each weekend)",
+              "font": null,
+              "size": 36.0,
+              "bold": true
+            },
+            {
+              "text": "Thursday: ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Staff encouraged to pack belongs (Non-IT Equipment) into supplied crates.",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "Friday: ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Movers relocate staff belongings + monitors/VDI/accessories + departmental safes; KR + IT assist with plug-in/setup.",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "Saturday: ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Staff attend for login/validation (prevent Sunday surprises).",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "Sunday: ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Staff work from the new office.",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "TextBox 5",
+          "type": "TEXT_BOX (17)",
+          "x": 52.92,
+          "y": 212.41669291338582,
+          "w": 1698.12,
+          "h": 94.51409448818897,
+          "text": "Staff Movement Plan (2 waves / 2 weekends)",
+          "runs": [
+            {
+              "text": "Staff Movement Plan (2 waves / 2 weekends)",
+              "font": "Calibri",
+              "size": 72.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "TextBox 1",
+          "type": "TEXT_BOX (17)",
+          "x": 960.0,
+          "y": 340.11700787401577,
+          "w": 849.96,
+          "h": 482.26409448818896,
+          "text": "Wave 1 (Weekend 1 – date TBC)\nMove entire current 7th floor + Trans Banking + Markets + COO’s Office + Support (IT, Admin) cira 60 Staff.\nEnables removal of 5 × 65” screens from 7th floor for repurpose for marketing digital broadcasting / brand content. Removal of Board Room screen \n\nKey implications to manage: Loss of  Meeting room and Boardroom\n\nWave 2 (Weekend 1 – date TBC)\nMove remaining staff from floors 5 & 6",
+          "runs": [
+            {
+              "text": "Wave 1 (Weekend 1 – date TBC)",
+              "font": null,
+              "size": 36.0,
+              "bold": true
+            },
+            {
+              "text": "Move entire current 7th floor + Trans Banking + Markets + COO’s Office + Support (IT, Admin) cira ",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "60 Staff",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": ".",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "Enables removal of 5 × 65” screens from 7th floor for repurpose for marketing digital broadcasting / brand content. Removal of Board Room screen ",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "Key implications to manage:",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": " Loss of  Meeting room and Boardroom",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "Wave 2 (Weekend 1 – date TBC)",
+              "font": null,
+              "size": 36.0,
+              "bold": true
+            },
+            {
+              "text": "Move remaining staff from floors 5 & 6",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 14,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1383.84,
+          "y": 958.5902362204724,
+          "w": 507.2451181102362,
+          "h": 93.05984251968503,
+          "text": "Movement Plan",
+          "runs": [
+            {
+              "text": "Movement Plan",
+              "font": "Calibri",
+              "size": 72.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 6,
+          "name": "TextBox 5",
+          "type": "TEXT_BOX (17)",
+          "x": 52.92,
+          "y": 212.41669291338582,
+          "w": 1698.12,
+          "h": 94.51409448818897,
+          "text": "Logistic Movement Plan (2 waves / 2 weekends)",
+          "runs": [
+            {
+              "text": "Logistic Movement Plan (2 waves / 2 weekends)",
+              "font": "Calibri",
+              "size": 72.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "name": "TextBox 6",
+          "type": "TEXT_BOX (17)",
+          "x": 52.92,
+          "y": 340.11700787401577,
+          "w": 849.96,
+          "h": 554.9671653543307,
+          "text": "Wave 1 (Weekend 1 – date TBC)\nThursday 5PM - logistic company commence packing user items.\n\nFriday AM - Items delivered to new office\n\nFriday 2PM - Items ready for IT connection & cable management.\n\nSaturday 10AM to 2PM - Staff attend site to ensure login success.\n\nSunday - Staff working from New Office. \n",
+          "runs": [
+            {
+              "text": "Wave 1 (Weekend 1 – date TBC)",
+              "font": null,
+              "size": 36.0,
+              "bold": true
+            },
+            {
+              "text": "Thursday 5PM - ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "logistic company commence packing user items.",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "Friday AM - ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Items delivered to new office",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "Friday 2PM - ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Items ready for IT connection & cable management.",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "Saturday 10AM to 2PM - ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Staff attend site to ensure login success.",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "Sunday - ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Staff working from New Office. ",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "name": "TextBox 8",
+          "type": "TEXT_BOX (17)",
+          "x": 1017.12,
+          "y": 340.11692913385826,
+          "w": 849.96,
+          "h": 554.9671653543307,
+          "text": "Wave 2 (Weekend 2 – date TBC)\nThursday 3PM / 5PM - logistic company commence packing user items.\n\nFriday AM - Items delivered to new office\n\nFriday 4PM / 7PM - Items ready for IT connection & cable management.\n\nSaturday 10AM to 2PM / 12PM to 4PM - Staff attend site to ensure login success.\n\nSunday - Staff working from New Office. \n",
+          "runs": [
+            {
+              "text": "Wave 2 (Weekend 2 – date TBC)",
+              "font": null,
+              "size": 36.0,
+              "bold": true
+            },
+            {
+              "text": "Thursday ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "3PM",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": " / ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "5PM",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": " - ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "logistic company commence packing user items.",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "Friday AM - ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Items delivered to new office",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "Friday ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "4PM",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": " / ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "7PM",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": " - ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Items ready for IT connection & cable management.",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "Saturday ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "10AM to 2PM ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "/ ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "12PM to 4PM ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "-",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": " ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Staff attend site to ensure login success.",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            },
+            {
+              "text": "Sunday - ",
+              "font": null,
+              "size": 32.0,
+              "bold": true
+            },
+            {
+              "text": "Staff working from New Office. ",
+              "font": null,
+              "size": 32.0,
+              "bold": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 15,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1385.2799212598425,
+          "y": 43.654409448818896,
+          "w": 503.40511811023623,
+          "h": 93.05984251968503,
+          "text": "Movement Plan",
+          "runs": [
+            {
+              "text": "Movement Plan",
+              "font": "Calibri",
+              "size": 72.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 4,
+          "name": "Picture 3",
+          "type": "PICTURE (13)",
+          "x": 154.7172440944882,
+          "y": 192.38047244094489,
+          "w": 1610.5654330708662,
+          "h": 844.8094488188976
+        }
+      ]
+    },
+    {
+      "slide": 16,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1388.1599212598426,
+          "y": 43.654409448818896,
+          "w": 500.52511811023624,
+          "h": 93.05984251968503,
+          "text": "Movement Plan",
+          "runs": [
+            {
+              "text": "Movement Plan",
+              "font": "Calibri",
+              "size": 72.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 4,
+          "name": "Picture 3",
+          "type": "PICTURE (13)",
+          "x": 155.24700787401574,
+          "y": 192.38047244094489,
+          "w": 1609.505905511811,
+          "h": 455.81015748031496
+        }
+      ]
+    },
+    {
+      "slide": 17,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1194.313937007874,
+          "y": 958.5902362204724,
+          "w": 696.7711023622047,
+          "h": 101.78425196850394,
+          "text": "Key Action Items",
+          "runs": [
+            {
+              "text": "Key Action Items",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 4,
+          "name": "TextBox 3",
+          "type": "TEXT_BOX (17)",
+          "x": 515.4192125984252,
+          "y": 478.60622047244095,
+          "w": 743.04,
+          "h": 61.393779527559055,
+          "text": "Waterfront Project Workspace",
+          "runs": [
+            {
+              "text": "Waterfront Project Workspace",
+              "font": "+mn-lt",
+              "size": 44.0,
+              "bold": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 18,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1194.313937007874,
+          "y": 958.5902362204724,
+          "w": 696.7711023622047,
+          "h": 101.78425196850394,
+          "text": "Change Request Log",
+          "runs": [
+            {
+              "text": "Change Request Log",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 2,
+          "name": "Table 3",
+          "type": "TABLE (19)",
+          "x": 65.91692913385826,
+          "y": 216.0,
+          "w": 1788.166062992126,
+          "h": 633.6,
+          "table": [
+            [
+              "Change Request",
+              "Date Raised",
+              "Cost Impact (OMR)",
+              "Schedule Impact",
+              "PSG Approval",
+              "Delivery Date",
+              "CR Status"
+            ],
+            [
+              "Shipment Fees",
+              "10-Mar-26",
+              "Circa 32,000",
+              "Yes",
+              "Approved",
+              "",
+              ""
+            ],
+            [
+              "Manager Office (Research)",
+              "12-Apr-26",
+              "7,644",
+              "Yes",
+              "Approved",
+              "",
+              "Work started. Temporary furniture will be installed until items have arrived. ETA to be shared"
+            ],
+            [
+              "Markets (Meeting Room Change)",
+              "12-Apr-26",
+              "3,712",
+              "Yes",
+              "Approved",
+              "",
+              "Work started. "
+            ],
+            [
+              "SF Meeting Room Change TB",
+              "31-May-26",
+              "7,707",
+              "Yes",
+              "Approved",
+              "",
+              "In-Progress (Temp Furniture will be in place)"
+            ],
+            [
+              "Service Kitchen / Nice Touches",
+              "Aug-25",
+              "8,000",
+              "Yes",
+              "Approved",
+              "",
+              "In-Progress"
+            ],
+            [
+              "Lift Finish",
+              "18-May-26",
+              "900",
+              "Nil",
+              "Approved",
+              "",
+              "Completed"
+            ],
+            [
+              "Rear Security Gates Reinstated ",
+              "29-Mar-26",
+              "12,850",
+              "Nil",
+              "Approved",
+              "",
+              "In-Progress"
+            ],
+            [
+              "Executive Waiting Area",
+              "31-May-26",
+              "7,955",
+              "Nil",
+              "Approved",
+              "",
+              "In-Progress (Temp Furniture will be in place)"
+            ],
+            [
+              "Terrace Seating Area",
+              "12-Apr-26",
+              "31,178 – Target 9,000",
+              "Yes – likely",
+              "",
+              "",
+              "Pending final Costs. 3D Designs have been provided"
+            ],
+            [
+              "Internal Signage",
+              "12-Apr-26",
+              "Circa 10,000",
+              "Nil",
+              "",
+              "",
+              "Pending Approval"
+            ],
+            [
+              "Tactile Flooring",
+              "",
+              "11,960",
+              "Nil\n",
+              "",
+              "",
+              "Pending Approval"
+            ]
+          ],
+          "cell_runs": [
+            {
+              "text": "Change Request",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Date Raised",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Cost Impact (OMR)",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Schedule Impact",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "PSG Approval",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Delivery Date",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "CR Status",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Shipment Fees",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "10-Mar-26",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "Circa 32,000",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Yes",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Approved",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "Manager Office (Research)",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "12-Apr-26",
+              "font": "Helvetica Neue",
+              "size": 24.0,
+              "bold": false
+            },
+            {
+              "text": "7,644",
+              "font": "Helvetica Neue",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Yes",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Approved",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "Work started. Temporary furniture will be installed until items have arrived. ETA to be shared",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "Markets (Meeting Room Change)",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "12-Apr-26",
+              "font": "Helvetica Neue",
+              "size": 24.0,
+              "bold": false
+            },
+            {
+              "text": "3,712",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Yes",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Approved",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "Work started. ",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "SF Meeting Room Change TB",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "31-May-26",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "7,707",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Yes",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Approved",
+              "font": null,
+              "size": 24.0,
+              "bold": false
+            },
+            {
+              "text": "In-Progress (Temp Furniture will be in place)",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "Service ",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Kitchen / Nice Touches",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Aug-25",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "8,000",
+              "font": "Helvetica Neue",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Yes",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Approved",
+              "font": null,
+              "size": 24.0,
+              "bold": false
+            },
+            {
+              "text": "In-Progress",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "Lift Finish",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "18-May-26",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "900",
+              "font": "Helvetica Neue",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Nil",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Approved",
+              "font": null,
+              "size": 24.0,
+              "bold": false
+            },
+            {
+              "text": "Completed",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "Rear Security ",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Gates Reinstated ",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "29-Mar-26",
+              "font": "Helvetica Neue",
+              "size": 24.0,
+              "bold": false
+            },
+            {
+              "text": "12,850",
+              "font": "Helvetica Neue",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Nil",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Approved",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": false
+            },
+            {
+              "text": "In-Progress",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "Executive Waiting Area",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "31-May-26",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "7,955",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Nil",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Approved",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": false
+            },
+            {
+              "text": "In-Progress (Temp Furniture will be in place)",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "Terrace Seating Area",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "12-Apr-26",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "31,178 – Target 9,000",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Yes – likely",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Pending final Costs. 3D Designs have been provided",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "Internal Signage",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "12-Apr-26",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "Circa 10,000",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Nil",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Pending Approval",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            },
+            {
+              "text": "Tactile Flooring",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "11,960",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Nil",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "Pending Approval",
+              "font": null,
+              "size": 24.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "name": "TextBox 3",
+          "type": "TEXT_BOX (17)",
+          "x": 1344.74968503937,
+          "y": 38.09606299212599,
+          "w": 509.3333070866142,
+          "h": 153.4844094488189,
+          "text": "*Shipment fees approximate. Final invoices will be shared once complete. Fees incorporate new rates posed on shipment companies, war surcharges and new insurance fees.",
+          "runs": [
+            {
+              "text": "*Shipment fees approximate",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": ". Final invoices will be shared once complete. Fees incorporate new rates posed on shipment companies, war surcharges and new insurance fees.",
+              "font": null,
+              "size": null,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "TextBox 4",
+          "type": "TEXT_BOX (17)",
+          "x": 200.0,
+          "y": 917.771811023622,
+          "w": 724.0,
+          "h": 66.24062992125984,
+          "text": "Assuming above is approved and target cost hit. Remaining budget circa OMR 3,000",
+          "runs": [
+            {
+              "text": "Assuming above is approved and target cost hit. Remaining budget circa OMR 3,000",
+              "font": "+mn-lt",
+              "size": 24.0,
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 19,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1194.313937007874,
+          "y": 958.5902362204724,
+          "w": 696.7711023622047,
+          "h": 101.78425196850394,
+          "text": "Key Risks",
+          "runs": [
+            {
+              "text": "Key Risks",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 4,
+          "name": "Table 5",
+          "type": "TABLE (19)",
+          "x": 112.81393700787402,
+          "y": 206.59023622047243,
+          "w": 1667.0263779527559,
+          "h": 752.0,
+          "table": [
+            [
+              "Risk Description",
+              "Raised On",
+              "Scope Impact",
+              "Schedule Impact",
+              "Cost Impact",
+              "Mitigation Plan",
+              "Risk Status"
+            ],
+            [
+              "",
+              "",
+              "Low/Med/High",
+              "",
+              "",
+              "",
+              "O/C"
+            ],
+            [
+              "Ramp Crack, As the Fire Water Tank is located beneath the ramp structure, closure of this matter is critical in order to allow completion, testing, and inspection of the fire-fighting system and to proceed with the ROP–Civil Defence inspection and approvals. Until this matter is conclusively addressed and closed, advancement of the authority inspection process will remain constrained.",
+              "13-Jan-26",
+              "Low",
+              "High",
+              "High",
+              "Planned completion 2-3 weeks. Without the issue being resolved ROP – Civil Defense will not provide their approval. Assured plan and resolution understand and will be complete.  ",
+              "C"
+            ],
+            [
+              "Long Lead Furniture & Bespoke Items – 16+ weeks exceeds float in 180-day programme \u000bUPDATE: KR have formally submitted force majeure on the delivery of items due to conflict.",
+              "08-Sep-25\n",
+              "Low",
+              "High",
+              "High",
+              "KR reviewing options and alternative routes. Likely to have cost implications.\nUPDATE: Vast Majority of desk furnishings have arrived in 3 containers.",
+              "C\n"
+            ],
+            [
+              "Delay in MAS approvals & order placement  long lead items at risk (soft seating, board tables, lighting, Fortinet hardware)",
+              "08-Sep-25",
+              "Low",
+              "High",
+              "Low",
+              "All long lead and key items MAS have been approved. Pending items are pantry items, white goods, EMS and Rear entrance options. ",
+              "C"
+            ],
+            [
+              "Telecoms Room Completed and commissioned by OmanBoradband",
+              "9-Feb-26",
+              "Low",
+              "High",
+              "Low",
+              "Daily Progress updates from Site / SSI",
+              "C"
+            ],
+            [
+              "ISP Activation of Internet lines\u000bUPDATE: 1 ISP is in and configured the other ISP’s are unable to run the required cable as there is a Porta-Cabin over the manhole. Until this is removed we we can not get the connection.",
+              "11-Feb-26",
+              "Low",
+              "High",
+              "Low",
+              "Constant follow ups with related parties. Attempted to utilize the Omantel path was rejected by the provider. MCDC to agree cemented date for the removal of the cabin. ",
+              "O"
+            ]
+          ],
+          "cell_runs": [
+            {
+              "text": "Risk Description",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Raised On",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Scope Impact",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Schedule Impact",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Cost Impact",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Mitigation Plan",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Risk Status",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Low/Med/High",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "O/C",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Ramp Crack, As the Fire Water Tank is located beneath the ramp structure, closure of this matter is critical in order to allow completion, testing, and inspection of the fire-fighting system and to proceed with the ROP–Civil Defence inspection and approvals. Until this matter is conclusively addressed and closed, advancement of the authority inspection process will remain constrained.",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "13-Jan-26",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "Low",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "High",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "High",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Planned completion 2-3 weeks. Without the issue being resolved ROP – Civil Defense will not provide their approval. Assured plan and resolution understand and will be complete.  ",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "C",
+              "font": "+mn-lt",
+              "size": 18.0,
+              "bold": true
+            },
+            {
+              "text": "Long Lead Furniture & Bespoke Items – 16+ weeks exceeds float in 180-day programme ",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "UPDATE",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": ": KR have formally submitted force majeure on the delivery of items due to conflict.",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "08-Sep-25",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "Low",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "High",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "High",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "KR reviewing options and alternative routes. Likely to have cost implications.",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "UPDATE: Vast Majority of desk furnishings have arrived in 3 containers.",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "C",
+              "font": "+mn-lt",
+              "size": 18.0,
+              "bold": true
+            },
+            {
+              "text": "Delay in MAS approvals & order placement  long lead items at risk (soft seating, board tables, lighting, Fortinet hardware)",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "08-Sep-25",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "Low",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "High",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Low",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "All long lead and key items MAS have been approved. Pending items are pantry items, white goods, EMS and Rear entrance options. ",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "C",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Telecoms Room Completed and commissioned by OmanBoradband",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "9-Feb-26",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "Low",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "High",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Low",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Daily Progress updates from Site / SSI",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "C",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "ISP Activation of Internet lines",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "UPDATE",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": ": 1 ISP is in and configured the other ISP’s are unable to run the required cable as there is a Porta-Cabin over the manhole. Until this is removed we we can not get the connection.",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "11-Feb-26",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "Low",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "High",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Low",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Constant follow ups with related parties. Attempted to utilize the Omantel path was rejected by the provider. MCDC to agree cemented date for the removal of the cabin. ",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "O",
+              "font": null,
+              "size": null,
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 20,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1194.313937007874,
+          "y": 958.5902362204724,
+          "w": 696.7711023622047,
+          "h": 101.78425196850394,
+          "text": "Key Risks",
+          "runs": [
+            {
+              "text": "Key Risks",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 4,
+          "name": "Table 5",
+          "type": "TABLE (19)",
+          "x": 112.81393700787402,
+          "y": 226.93763779527558,
+          "w": 1667.0263779527559,
+          "h": 435.2,
+          "table": [
+            [
+              "Risk Description",
+              "Raised On",
+              "Scope Impact",
+              "Schedule Impact",
+              "Cost Impact",
+              "Mitigation Plan",
+              "Risk Status"
+            ],
+            [
+              "",
+              "",
+              "Low/Med/High",
+              "",
+              "",
+              "",
+              "O/C"
+            ],
+            [
+              "Telecom/UPS/IDF dependencies slipping; delays ISP readiness and commissioning.",
+              "9-Feb-26",
+              "Low",
+              "High",
+              "Low",
+              "Planned completion 2-3 weeks. Without the issue being resolved ROP – Civil Defense will not provide their approval. Assured plan and resolution understand and will be complete.  ",
+              "C"
+            ],
+            [
+              "Public IP/DNS / allowlisting impacts for CBO Net / MSX / Malaa.",
+              "9-Feb-26",
+              "Low",
+              "High",
+              "Low",
+              "No movement dates confirmed to staff until Ready-for-Pilot signed.",
+              "O\n"
+            ],
+            [
+              "Force Majeure / Regional conflict escalation may disrupt logistics (road/sea/air) and delay delivery of critical materials and long-lead items, impacting program milestones and commissioning readiness. KR has issued a Force Majeure notice citing transportation disruptions and potential shipment/delivery delays.",
+              "10-March-26",
+              "Med",
+              "High",
+              "High",
+              "Mitigation: KR exploring alternative routing items.  Commercial/contractual: discussed with legal and they within the bounds of the contract. Awaiting full analysis from KR initial discussions they are requesting OMR 3,000. Following discussions with Head of HR email response submitted (after legal review). Awaiting response from KR\n",
+              "C"
+            ]
+          ],
+          "cell_runs": [
+            {
+              "text": "Risk Description",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Raised On",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Scope Impact",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Schedule Impact",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Cost Impact",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Mitigation Plan",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Risk Status",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Low/Med/High",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "O/C",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Telecom/UPS/IDF dependencies slipping; delays ISP readiness and commissioning.",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "9-Feb-26",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "Low",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "High",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Low",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Planned completion 2-3 weeks. Without the issue being resolved ROP – Civil Defense will not provide their approval. Assured plan and resolution understand and will be complete.  ",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "C",
+              "font": "+mn-lt",
+              "size": 18.0,
+              "bold": true
+            },
+            {
+              "text": "Public IP/DNS / allowlisting impacts for CBO Net / MSX / Malaa.",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "9-Feb-26",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "Low",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "High",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Low",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "No movement dates confirmed to staff until Ready-for-Pilot signed.",
+              "font": "+mn-lt",
+              "size": 18.0,
+              "bold": false
+            },
+            {
+              "text": "O",
+              "font": "+mn-lt",
+              "size": 18.0,
+              "bold": true
+            },
+            {
+              "text": "Force Majeure / Regional conflict escalation may disrupt logistics (road/sea/air) and delay delivery of critical materials and long-lead items, impacting program milestones and commissioning readiness. KR has issued a Force Majeure notice citing transportation disruptions and potential shipment/delivery delays.",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "10-March-26",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "Med",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "High",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "High",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Mitigation",
+              "font": "+mn-lt",
+              "size": 18.0,
+              "bold": true
+            },
+            {
+              "text": ": KR exploring alternative routing items.  ",
+              "font": "+mn-lt",
+              "size": 18.0,
+              "bold": false
+            },
+            {
+              "text": "Commercial/contractual",
+              "font": "+mn-lt",
+              "size": 18.0,
+              "bold": true
+            },
+            {
+              "text": ": discussed with legal and they within the bounds of the contract. Awaiting full analysis from KR initial discussions they are requesting ",
+              "font": "+mn-lt",
+              "size": 18.0,
+              "bold": false
+            },
+            {
+              "text": "OMR 3,000",
+              "font": "+mn-lt",
+              "size": 18.0,
+              "bold": true
+            },
+            {
+              "text": ". Following discussions with Head of HR email response submitted (after legal review). Awaiting response from KR",
+              "font": "+mn-lt",
+              "size": 18.0,
+              "bold": false
+            },
+            {
+              "text": "C",
+              "font": "+mn-lt",
+              "size": 18.0,
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 21,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1194.313937007874,
+          "y": 958.5902362204724,
+          "w": 696.7711023622047,
+          "h": 101.78425196850394,
+          "text": "Key Issues",
+          "runs": [
+            {
+              "text": "Key Issues",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 4,
+          "name": "Table 5",
+          "type": "TABLE (19)",
+          "x": 130.5736220472441,
+          "y": 314.7776377952756,
+          "w": 1667.0263779527559,
+          "h": 316.20472440944883,
+          "table": [
+            [
+              "Issue Description",
+              "Raised On",
+              "Impact",
+              "Likelihood",
+              "Overall",
+              "Owner",
+              "Handling Plan",
+              "Target / Status"
+            ],
+            [
+              "",
+              "",
+              "Low/Med/High",
+              "",
+              "",
+              "",
+              "",
+              "O/C"
+            ],
+            [
+              "Landlord awarded the right-side Ground Floor space to a tenant (outside OIB leased scope).",
+              "2-Feb-25",
+              "Low",
+              "Low",
+              "Low",
+              "SSI / Landlord",
+              "Continue to track as an item; ensure demised boundaries and access segregation are fully aligned in drawings and on site. Lease to have clearly stated boundaries. ",
+              "Open (monitor)"
+            ],
+            [
+              "Lift 4 access proposal: Landlord requesting 3rd-floor tenant access via Lift 4 (front-right). The rear lift designated for 3rd floor does not reach basement. \n",
+              "11-Feb-26",
+              "Med",
+              "Low",
+              "Low-Med",
+              "SSI / Landlord / OIB",
+              "OIB position: protect OIB boundary and prevent loss of Lift 4/adjacent space. SSI to revert with landlord-approved alternative that provides tenant access without impacting OIB demised areas.",
+              "Closed – all four lifts at front of building have been designated for solely OIB"
+            ]
+          ],
+          "cell_runs": [
+            {
+              "text": "Issue Description",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Raised On",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Impact",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Likelihood",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Overall",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Owner",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Handling Plan",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Target / Status",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Low/Med/High",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "O/C",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Landlord awarded the right-side Ground Floor space to a tenant (outside OIB leased scope).",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "2-Feb-25",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "Low",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Low",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Low",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "SSI / Landlord",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "Continue to track as an item; ensure demised boundaries and access segregation are fully aligned in drawings and on site. Lease to have clearly stated boundaries. ",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "Open (monitor)",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Lift 4 access proposal: Landlord requesting 3rd-floor tenant access via Lift 4 (front-right). The rear lift designated for 3rd floor does not reach basement.",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": " ",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "11-Feb-26",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "Med",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Low",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "Low-Med",
+              "font": null,
+              "size": null,
+              "bold": true
+            },
+            {
+              "text": "SSI / Landlord / OIB",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "OIB position: protect OIB boundary and prevent loss of Lift 4/adjacent space. SSI to revert with landlord-approved alternative that provides tenant access without impacting OIB demised areas.",
+              "font": null,
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "Closed – all four lifts at front of building have been designated for solely OIB",
+              "font": null,
+              "size": null,
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 22,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 858.0,
+          "y": 958.5902362204724,
+          "w": 1033.0851181102362,
+          "h": 101.78425196850394,
+          "text": "Project Budget Summary",
+          "runs": [
+            {
+              "text": "Project Budget Summary",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 4,
+          "name": "Object 3",
+          "type": "EMBEDDED_OLE_OBJECT (7)",
+          "x": 241.3332283464567,
+          "y": 177.74133858267717,
+          "w": 1565.8528346456692,
+          "h": 780.8488976377953
+        }
+      ]
+    },
+    {
+      "slide": 23,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1318.9930708661418,
+          "y": 958.5902362204724,
+          "w": 572.0920472440945,
+          "h": 93.05984251968503,
+          "text": "Recommendation",
+          "runs": [
+            {
+              "text": "Recommendation",
+              "font": "Calibri",
+              "size": 72.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 6,
+          "name": "TextBox 5",
+          "type": "TEXT_BOX (17)",
+          "x": 101.81992125984252,
+          "y": 449.12110236220474,
+          "w": 1716.360157480315,
+          "h": 94.51409448818897,
+          "text": "Recommendation: Movement Plan and Lift Scenario",
+          "runs": [
+            {
+              "text": "Recommendation: ",
+              "font": "Calibri",
+              "size": 72.0,
+              "bold": true
+            },
+            {
+              "text": "Movement Plan and Lift Scenario",
+              "font": "Calibri",
+              "size": 72.0,
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 24,
+      "shapes": [
+        {
+          "id": 8,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 858.0,
+          "y": 958.5902362204724,
+          "w": 1033.0851181102362,
+          "h": 101.78425196850394,
+          "text": "Recommendations and Approvals",
+          "runs": [
+            {
+              "text": "Recommendations and Approvals",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 112.81393700787402,
+          "y": 90.18433070866142,
+          "w": 402.6052755905512,
+          "h": 102.19614173228346
+        },
+        {
+          "id": 2,
+          "name": "Table 3",
+          "type": "TABLE (19)",
+          "x": 132.31385826771654,
+          "y": 306.0,
+          "w": 1620.8861417322835,
+          "h": 496.8,
+          "table": [
+            [
+              "Recommendations and Approvals"
+            ],
+            [
+              "PSG Approval sought on Additional CR’s (Tactile flooring, Terrace, Internal Signage)\nPSG Approval on Wave 1 & 2 Move Dates\n\n"
+            ]
+          ],
+          "cell_runs": [
+            {
+              "text": "Recommendations and Approvals",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "PSG Approval sought on Additional CR’s (Tactile flooring, Terrace, Internal Signage)",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            },
+            {
+              "text": "PSG Approval on Wave 1 & 2 Move Dates",
+              "font": null,
+              "size": 24.0,
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 25,
+      "shapes": [
+        {
+          "id": 111,
+          "name": "Title 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1340.359527559055,
+          "y": 741.5331496062992,
+          "w": 416.2703937007874,
+          "h": 218.1092125984252,
+          "text": "شـــــــــــكــــــــــــــــــرًا\nThank you",
+          "runs": [
+            {
+              "text": "ش",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "ـــــــــــ",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "ك",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "ــــــــــــــــــ",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "رًا",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            },
+            {
+              "text": "Thank you",
+              "font": "Calibri",
+              "size": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "id": 112,
+          "name": "Image",
+          "type": "PICTURE (13)",
+          "x": 163.83716535433072,
+          "y": 781.7425196850394,
+          "w": 700.8425984251968,
+          "h": 177.89984251968505
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,655 @@
+
+=== PAGE 1 ===
+Project Management 
+Induction
+Ahmed Al Harthy
+2025
+
+
+=== PAGE 2 ===
+Agenda & Scope
+Training Aims
+Change Management Structure - Projects
+Brief on Change Management Forum
+Roles & Responsibilities
+Project Artefacts
+
+
+=== PAGE 3 ===
+Training Aims
+The aims of the annual project management induction:
+To ensure project sponsors & project managers are aligned with the organization's governance processes & standards.
+To reinforce understanding of roles, responsibilities, & decision-making authority in project management.
+To provide a refresher on mandatory project artefacts & their importance in successful project delivery.
+To support adherence to best practices & compliance with the bank’s Project Governance Guidelines.
+To enhance the quality & consistency of project execution across the portfolio. 
+
+
+=== PAGE 4 ===
+What is a Project?
+•
+Project: A change initiative that has definitive start & end date that meets one or more of the defining criteria established by the Bank.
+The criteria are:
+•
+Effort Estimate: Change initiatives requiring over 50 man-days to implement end-to-end.
+•
+Cost Estimate: Change initiatives requiring a total expenditure of over OMR 25,000, including associated hardware, resourcing/training costs, & all
+other associated expenses.
+•
+New Application: Change initiatives introducing new applications into OIB’s architecture.
+•
+Outsourcing: Initiatives to outsource a core service (as determined by the bank’s Outsourcing Policy) to a third-party service provider.
+•
+Cloud-Hosting: Initiatives falling within the definition of Cloud Services as per the Bank’s Third-Party Management Framework
+
+
+=== PAGE 5 ===
+Change Management Structure - Projects
+MEC
+CMF
+Approve Project 
+Initiation
+Active Project 
+Portfolio
+Project Re-baseline 
+Management
+Approve Project Closure
+Closed Project 
+Repository
+Portfolio Budget Control
+Budgetary 
+Allocation/Re-allocation
+Approve Portfolio 
+Prioritization & Budget
+Approved Project 
+Portfolio
+Approving Authority
+MEC Scope
+CMF Scope
+Output
+
+
+=== PAGE 6 ===
+Key Definitions
+•Approved Project: A project proposed & approved by MEC as part of the annual project proposal timetable.
+•Active Project: An MEC-approved project that has been approved by CMF for initiation & has an active project budget code.
+•Baseline: The approved scope, schedule, & budget constraints of the project as determined by PSG & CMF throughout the project lifecycle.
+Baselines are used to assess a project’s health & are approved by the PSG monthly.
+•Scope Baseline: The sum of committed deliverables of the project
+•Cost Baseline: The total capex and opex budgets allocated by CMF
+•Schedule Baseline: The duration of the project from PSG kick-off to the latest CMF-approved closure date
+•Change Request: A proposed change to a project, regardless of its impact on the project’s scope, timelines, or budget. Examples include team
+member changes, enhancements to project deliverables, de-scoping of deliverables, changes to go-live dates, or additional budget requirements
+outside approved Opex & Capex budgets.
+
+
+=== PAGE 7 ===
+Brief on Change Management Forum
+CMF membership is composed from bank-wide functions that include front & back-office departments as well as second-line functions 
+to enable enhanced transparency & effective decision-making. The members of CMF are nominated by MEC on an annual basis.
+CMF convenes during the last week of each month & reviews the following:
+Project Initiation
+• Reviews Submitted Project Initiation Forms
+• Approves/Rejects Initiation Requests
+• Allocates Budgets to Initiation-Approved Projects
+Project Status
+• Reviews RAG Status of Project Scope, Schedule & Cost Baselines of Active Projects
+Project Re-Baseline
+• Reviews Submitted Project Re-baseline Forms for Red RAG Status Projects
+• Approves/Rejects Baseline “Return to Green”
+• For Cost Re-baselines, assesses budget availability
+Project Closure
+• Reviews Submitted Project Closure Forms
+• Approves/Rejects Project Closure
+
+
+=== PAGE 8 ===
+Project Lifecycle
+CMF Initiation 
+& Budgetary 
+Allocation
+Project Kick-
+Off
+Project 
+Planning
+Development 
+& Setup
+Testing
+Go-Live
+Closure
+
+Project Initiation 
+Form Submission
+
+Revised Budget 
+Submission
+
+CMF Initiation 
+Approval
+
+PSG Kick-Off
+
+Contract Signing
+
+LPO Issuance
+
+High-Level 
+Schedule
+
+Detailed Schedule 
+Development
+
+Testing Strategy 
+Development
+
+Training Plan 
+Formulation
+
+Go-Live and 
+Closure Planning
+
+Test Case Design
+
+Test Env. 
+Preparation
+
+Completion of all 
+testing pre-
+requisites
+
+Vendor 
+Development
+
+Technical Testing 
+Execution
+
+Functional Testing 
+Execution
+
+Service Solution 
+Finalization
+
+Testing Sign-Off
+
+PSG Approval on 
+Go-Live
+
+Execution of Run-
+Book
+
+Implementation of 
+Service Solutions
+
+End-User Training
+
+Risk Acceptance & 
+Management 
+Processes
+
+Review of Go-Live
+
+Lessons Learned
+
+Complete all 
+pending payments
+
+Scope Tracing
+
+PSG Closure 
+Approval
+
+CMF Closure 
+Approval
+
+Closure of Budget 
+Code
+CMF Governance on Active Projects
+
+
+=== PAGE 9 ===
+PSG & PWG 
+Lynchpin between all project 
+stakeholders
+Aligns and coordinates project 
+schedule, project plans & 
+strategies
+Facilitates collaboration and 
+information-sharing to drive 
+project delivery and decision-
+making
+Project Manager
+Team on the ground executing 
+day-to-day activities
+Provides SME input on project 
+schedule, project plans and 
+strategies
+Raise Key Issues & Risks
+Project Working Group
+Ultimate owners of project 
+delivery within scope, schedule 
+and cost
+Guides the project team on 
+project schedule, project plans 
+and strategies
+Takes decisions to drive project 
+delivery 
+Project Steering Group
+Change Management Forum
+
+
+=== PAGE 10 ===
+Roles & Responsibilities
+Domain
+Roles & Responsibilities
+Project Sponsor
+Project Steering Group
+Project Manager
+Functional Lead
+Technical Lead
+Project Working Group
+PSG Membership 
+Identification
+Responsible for 
+identifying all PSG 
+members and 
+obtaining their buy-in
+Make recommendations to 
+the sponsor on 
+membership 
+additions/omissions
+None
+PWG Membership 
+Identification
+Nominates the 
+Project’s Functional 
+Lead & Project 
+Manager
+Nominates members from 
+their Org. Units, where 
+required
+None
+Schedule Baseline
+
+Ensures proposed timelines are realistic
+
+Works to maintain the integrity of the baseline
+
+Guides the PWG on strategies to accommodate 
+delays within the approved baseline
+
+Assesses resource needs and assigns them 
+accordingly to mitigate delays
+
+Owns the formulation, integrity monitoring & re-planning 
+of the schedule
+
+Proposes RAG status to PSG on a monthly basis
+Provides input on required activities & their duration
+Scope Baseline
+
+Traces project deliverables against approved 
+scope baseline
+
+Works to maintain the integrity of the baseline
+
+Reviews Change Requests to avoid scope 
+creep, where feasible
+
+Manages a change request log to document any & all 
+changes
+
+Analyzes change requests’ impact on scope, schedule & 
+cost baselines and advises PSG in decision-making
+
+Documents PSG decisions on proposed change requests
+
+Monitors implementation of approved change requests by 
+liaising with the vendor
+Documents 
+functional change 
+requests through a 
+change request 
+document
+Documents technical 
+change requests through a 
+change request document
+
+Proposes change requests as 
+required to serve the interests 
+of the project
+
+Test & validate approved & 
+delivered change requests
+Cost Baseline
+
+Oversees and reviews cost escalations
+
+Works to maintain the integrity of the baseline
+
+Reviews Change Requests to avoid cost 
+escalations, where feasible
+
+Tracks project commitment & spend in the project budget 
+sheet
+
+Records and stores all LPOs and invoices within the 
+budget sheet
+Obtains necessary 
+invoicing approval 
+on all, non-IT LPOs 
+& invoices and 
+updates the PM 
+Obtains necessary 
+invoicing approval on all IT 
+LPOs & invoices and 
+updates the PM
+None
+PSG Meetings
+
+Attends and ensure quorum
+
+Ensures PSG meetings are scheduled monthly 
+and may mandate higher frequency of meetings
+
+Approves baseline RAG status
+
+Approves re-baselines prior to CMF submission
+
+Schedules monthly PSG meetings, or as per frequency 
+set by PSG
+
+Prepares & Circulates slides at least 24 prior to meeting
+
+Prepares Circulates minutes within 48 hours of meeting
+
+Ensures integrity of PSG meeting materials and 
+information
+
+Ensures key issues and risks are raised and included in PSG reporting
+
+Provides the PM with timely updates on key action items and on ongoing 
+activities
+
+
+=== PAGE 11 ===
+Roles & Responsibilities
+Domain
+Roles & Responsibilities
+Project Sponsor
+Project Steering 
+Group
+Project Manager
+Functional Lead
+Technical Lead
+Project Working Group
+Testing Strategy
+Reviews & Approves the Strategy
+Sponsor stores the strategy document post 
+Go-Live
+Coordinates PWG effort in drafting 
+a comprehensive testing strategy in 
+the planning phase
+Provides input on functional 
+testing pre-requisites, testing 
+resources and exit criteria.
+Signs off the finalized testing 
+strategy
+Provides input on technical 
+testing pre-requisites, testing 
+resources and exit criteria
+Signs off the finalized testing 
+strategy
+Provides input on testing requirements 
+pertaining to their domain, where 
+applicable
+Testing
+
+Reviews & Approves Testing Results 
+against Testing Strategy
+
+Follow-up with the PM in case testing 
+updates not being provided at the frequency 
+set by PSG
+
+Formulates day-wise test plans
+
+Tracks readiness of testing pre-
+requisites
+
+Coordinates defect triage 
+meetings
+
+Reports frequently on testing 
+progress to PSG
+
+Formulates the test design of 
+functional testing of their 
+domain
+
+Coordinates with PWG 
+members to complete the test 
+design of scenarios within their 
+respective domains
+
+Collects functional testing 
+evidence & sign-offs from all 
+testers
+
+Provides final sign-off on 
+functional testing results
+
+Ensures availability of test 
+environment and 
+configuration of related 
+applications
+
+Coordinates test 
+environment activities within 
+IT (e.g., EOD Runs)
+
+Ensures availability of all 
+technical support for 
+functional testers (e.g., 
+Recorded Line setup)
+
+Provides final sign-off on 
+technical testing results 
+
+Executes testing within agreed 
+timelines
+
+Updates the status of the test cases 
+within their purview
+
+Raises testing defects & issues
+
+Creates test execution evidence in a 
+uniform manner
+Risk Management
+
+Advises on and approves mitigation 
+strategies to identified risks
+
+Guides the PWG/PM on internal risk 
+management processes within the Bank
+
+Sponsor stores the finalized Risk Log post 
+Go-live
+
+Maintains the risk log to track 
+and report on open risks and the 
+status of approved mitigation 
+strategies
+
+Identifies and raises risks to the PM
+
+Proposes mitigation strategies to the PM for PSG approval
+
+Implement controls where required
+
+
+=== PAGE 12 ===
+Roles & Responsibilities
+Domain
+Roles & Responsibilities
+Project Sponsor
+Project Steering Group
+Project Manager
+Functional Lead
+Technical Lead
+Project Working Group
+
+Reviews the go-live & roll-back plan
+
+Validates the status of any pending risk 
+acceptance processes
+
+Reviews the outstanding deliverables and 
+exceptions with which the project will go-live
+
+Approves the go-live/launch
+
+Tracks and monitors execution of 
+agreed go-live plans within their 
+intended timelines
+
+Presents go-live plans and their 
+status to PSG for approval
+
+Plans and executes relevant 
+functional training plans
+
+Plans and executes relevant 
+marketing & launch plans/events
+
+Ensures Product Profile(s) is signed-
+off prior to go-live (where applicable)
+Prepares and executes run-
+book and roll-back plan and 
+documents the results
+Executes their assigned roles 
+within the established go-live 
+plans
+EWOF Readiness
+Ambassadors of EWOF
+Holds project team accountable on relevant 
+products, policies and service solutions to service 
+the deliverables of the project
+Provides regular PSG updates on 
+EWOF readiness progression in 
+monthly PSG meetings
+Liaises with functional units involved in 
+the project to track and monitor EWOF 
+readiness
+Reports EWOF readiness to the PM
+Proposes, designs, builds, tests and implements services 
+solutions, as required
+Project Closure
+
+Identifies closure pre-requisites and ensures 
+PWG compliance
+
+Reviews lessons learned, states of closure pre-
+requisites and ensures completeness
+
+Approves Project Closure prior to CMF 
+submission
+
+Tracks and ensures completion 
+of closure pre-requisites
+
+Compiles project closure slides 
+and circulates to PSG 24 hours 
+prior to meeting
+
+Complies closure minutes and 
+circulates to PSG 48 hours after 
+meeting
+
+Ensures all pending invoices are 
+paid and the budgetary 
+commitments are settled
+
+Submits a CMF closure request 
+post-PSG Closure Approval
+
+Works to close all pending items that are defined as closure pre-requisites by the PSG
+
+Raises lessons learned and recommends preventative actions to avoid them in future projects to the PM 
+for the closure meeting
+Project Artefact 
+Handover
+
+Ensures all project 
+artefacts are handed 
+over by the PM
+
+Stores the project 
+artefacts for future 
+reference and 
+potential audits
+None
+
+Ensures completeness of project 
+artefacts at all times
+
+Performs a formal handover of 
+project artefacts to the Project 
+Sponsor post CMF closure 
+approval
+
+Provides testing evidences in a consolidated manner to the PM
+
+Provides any secondary artefacts produced during the project to the PM, such as: BRD, Change Request 
+Documents, etc.
+
+
+=== PAGE 13 ===
+Project Artefacts
+Artefact
+Owner
+Remarks
+Project Budget Sheet
+Project Manager
+Update all LPOs issued and invoices paid to maintain an updated and real-time status of the allocated budget. Reported to PSG for Cost 
+Baseline confirmation
+Project Schedule
+Project Manager
+Requires input from the project working group to set and maintain the schedule baseline. Includes a detailed breakdown of tasks planned as 
+part of the implementation.
+Project Kick-off Presentation
+Project Manager
+A standard template provided by CM to kick-off projects newly-approved for initiation by CMF with the PSG
+Monthly PSG Meeting Presentation
+Project Manager
+A standard template provided by CM to manage the monthly PSG meetings to cover all aspects of reporting required
+Testing Strategy
+PWG
+A document that scopes and plans all applicable testing activities and cycles within the project. It outlines testing pre-requisites and exit 
+criteria and informs on the resources involved in each testing activity.
+Project Closure Meeting Presentation
+Project Manager
+A standard template presentation presented to PG to recap on the implementation of the project: 
+Tracing actual deliverables against approved scope
+Confirmation on settling of all outstanding invoices and closure of LPOs
+Lessons Learned Review
+List of Pending items and deliverables that have been accepted to be delivered post-closure
+Run-Book & Go-Live Plan
+Technical Lead
+An outline of all the planned technical activities that are to take place on the day of go-live
+A roll-back strategy that defines the steps that need to take place to revert any changes in production in case of go-live failures
+Risk Log
+Project Manager
+A log of all identified project-specific risks that are listed and presented to the PSG with clearly defined mitigation plans and the ongoing 
+status of the risk
+Change Request Log
+Project Manager
+A log of all change requests proposed, approved, rejected and dropped during the lifecycle of the project with details of impact on the 
+project’s baselines
+
+
+=== PAGE 14 ===
+ك ــــــ ش
+ـــــــــ
+رًا
+Thank you

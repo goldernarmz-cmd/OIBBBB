@@ -1,0 +1,340 @@
+
+--- PAGE 1 ---
+ OIB NDR Rollback Plan
+
+
+
+ Date: 27/10/2026                                                                             Version: 1.0
+
+
+
+
+
+Submitted by:
+
+
+
+
+
+Classification: CONFIDENTIAL
+DOCUMENT CONTROL
+
+
+  ITEM                               DESCRIPTION
+
+
+  Document Title:                       OIB NDR Rollback Plan
+
+   Reference:                               Rollback Plan
+
+   Publish Date:                         27/10/2026
+
+
+
+
+
+                                              Suite 444, 320 E Clayton Street Athens, Georgia 30601, USA
+                                             info@linkshadow.com | W: linkshadow.com
+
+--- PAGE 2 ---
+© LinkShadow All rights reserved
+This document contains proprietary information about LinkShadow, it is protected by copyright and law and
+non- disclosure agreements.
+
+
+
+Trademark
+LinkShadow is a registered trademark of LinkShadow. All other company or product names mentioned may be
+trademarks, registered trademarks, or service marks of their respective holders.
+
+
+
+
+
+ OIB NDR Rollback Plan
+
+
+                                                   Classification: CONFIDENTIAL                          Page 2 of 7
+
+--- PAGE 3 ---
+               Table of Contents
+
+
+1.   Purpose of this document .......................................................................................................................... 4
+
+2.   Scope ........................................................................................................................................................... 4
+
+3. Rollback objectives .......................................................................................................................................... 4
+
+4. Rollback initiation criteria ................................................................................................................................ 4
+
+5. Pre-rollback readiness ..................................................................................................................................... 4
+
+6. Step-by-step rollback procedure ..................................................................................................................... 5
+
+   6.1 Stop implementation activities ................................................................................................................. 5
+
+   6.2 Restore SPAN/TAP monitoring configuration ........................................................................................... 5
+
+   6.3 Revert firewall and network access changes ............................................................................................ 5
+
+   6.4 Revert third-party security integrations ................................................................................................... 5
+
+   6.5 Safely isolate LinkShadow appliances ....................................................................................................... 5
+
+   6.6 Revert cloud changes if deployed ............................................................................................................. 5
+
+   6.7 Validate restoration of production services.............................................................................................. 5
+
+   6.8 Document and close the rollback .............................................................................................................. 6
+
+7. Post-rollback validation checklist .................................................................................................................... 6
+
+8. Rollback responsibilities and escalation .......................................................................................................... 6
+
+9. Rollback completion and acceptance .............................................................................................................. 6
+
+10. Project contacts ............................................................................................................................................. 6
+
+11. Plan approval ................................................................................................................................................. 7
+
+
+
+
+
+ OIB NDR Rollback Plan
+
+
+                                                   Classification: CONFIDENTIAL                          Page 3 of 7
+
+--- PAGE 4 ---
+1.   Purpose of this document
+This rollback plan outlines the steps to restore the environment to its previous stable state if the LinkShadow
+NDR implementation encounters technical issues, integration failures, or unexpected impacts on the existing
+infrastructure.
+
+
+2.   Scope
+The following activities are included in the scope of this project:
+
+LinkShadow Master Appliance, Sensors, SPAN/TAP configurations, network connectivity, firewall rules, third-
+party integrations, and system configurations.
+
+
+3. Rollback objectives
+
+  Minimize disruption to the customer's production environment.
+
+  Restore the original network configuration if implementation causes issues.
+
+   Safely disconnect LinkShadow components without affecting existing security controls.
+
+  Preserve logs, configurations, and troubleshooting evidence.
+
+   Validate that production services are operating normally after rollback.
+
+
+4. Rollback initiation criteria
+
+ Scenario                         Rollback trigger
+
+ Network disruption               Production connectivity or application performance is affected
+
+ SPAN/TAP configuration issue     Network performance degradation or incorrect traffic mirroring
+
+ Firewall configuration issue      New firewall policies unexpectedly affect existing communication
+
+ Appliance deployment failure      Master or Sensor deployment cannot be completed successfully
+
+                                     Integration changes disrupt existing SIEM, EDR, or other security
+ Integration failure
+                                 systems
+
+ Performance issue                 Excessive CPU, memory, or network resource consumption
+
+
+
+An integration test failure or missing telemetry does not automatically require a complete rollback.  If
+production services remain unaffected, the preferred approach is to stop the affected activity, troubleshoot,
+and roll back only the relevant change.
+
+
+5. Pre-rollback readiness
+
+  Obtain the approved change reference, rollback decision authority, maintenance window, and escalation
+    contacts.
+
+
+ OIB NDR Rollback Plan
+
+
+                                                   Classification: CONFIDENTIAL                          Page 4 of 7
+
+--- PAGE 5 ---
+  Capture pre-change switch/SPAN, firewall, cloud, and integration configurations and verify usable
+    backups.
+
+  Record existing production service baselines, logging destinations, appliance management details, and
+    affected sites.
+
+   Identify dependencies and confirm that customer network, security, systems, identity, cloud, and SIEM
+   teams are available.
+
+
+6. Step-by-step rollback procedure
+
+6.1 Stop implementation activities
+
+Suspend further configuration and integration work. Inform OIB stakeholders, record the reason for rollback,
+affected site(s), timestamp, and change reference.
+
+6.2 Restore SPAN/TAP monitoring configuration
+
+Customer Network Team disables only newly introduced switch SPAN/port-mirroring sessions and restores
+the pre-change switch settings. For a physical TAP, disconnect only its monitoring output; do not disturb
+production links or remove inline hardware without an approved network procedure.
+
+6.3 Revert firewall and network access changes
+
+Review the rules and routes introduced for LinkShadow Master/Sensor communication and integrations.
+Disable or remove only dedicated changes, checking for shared dependencies. Verify original connectivity and
+firewall behavior.
+
+6.4 Revert third-party security integrations
+
+Stop newly enabled syslog forwarding, API integrations, SIEM/EDR connectors, Active Directory and alerting
+changes where they are in rollback scope. Restore prior destinations, credentials and settings without
+affecting existing monitoring.
+
+6.5 Safely isolate LinkShadow appliances
+
+After monitoring traffic and integrations have been reverted, disconnect sensor monitoring interfaces as
+required. For an approved  full rollback, isolate Master and Sensor management connectivity. Retain
+configuration backups, logs and diagnostic evidence; do not factory-reset appliances without authorization.
+
+6.6 Revert cloud changes if deployed
+
+Disable newly introduced Azure vTAP, flow-log forwarding or cloud monitoring resources specifically created
+for this implementation. Revert cloud access or permissions only after confirming that no other service
+depends on them.
+
+6.7 Validate restoration of production services
+
+OIB teams validate network connectivity, critical applications, firewall functions, SIEM ingestion and system
+performance against the recorded pre-change baseline at each affected site.
+
+
+ OIB NDR Rollback Plan
+
+
+                                                   Classification: CONFIDENTIAL                          Page 5 of 7
+
+--- PAGE 6 ---
+6.8 Document and close the rollback
+
+Record actions taken, evidence, outstanding issues,  final status and customer confirmation. Escalate
+unresolved defects to LinkShadow Support and capture the support case reference.
+
+
+7. Post-rollback validation checklist
+
+  Production connectivity and critical applications are functioning at affected OIB sites.
+
+   Original switch/SPAN and TAP monitoring configuration has been restored or safely isolated.
+
+   Firewall policies and network access are restored and verified.
+
+   Existing SIEM/security log forwarding and third-party security services continue normally.
+
+  Cloud configuration changes are reverted where applicable.
+
+  Appliance logs, configuration backups and troubleshooting evidence are retained.
+
+  Customer confirms service restoration and approves rollback closure.
+
+
+8. Rollback responsibilities and escalation
+
+  LinkShadow PM coordinates the rollback and stakeholder communication;
+
+  LinkShadow Consultant executes approved platform-side activities;
+
+  LinkShadow Support investigates product-specific failures.
+
+  The Customer PM approves change/rollback decisions.
+
+  Customer Network, Security, Identity, Systems and SIEM teams revert and validate their respective
+    infrastructure and integrations.
+
+  Partner coordinates activities within its agreed scope.
+
+
+9. Rollback completion and acceptance
+
+Rollback is complete when implementation-related changes are reversed or safely isolated, all affected
+production services meet the pre-change baseline, evidence is documented, and Oman Investment Bank
+confirms restoration. Any residual risks or pending corrective actions must be recorded and assigned.
+
+
+10. Project contacts
+
+ Role                     Name                       Email                            Telephone
+
+ LinkShadow Project Manager        Nikita Punia                n.punia@linkshadow.com          +971 52 513 6630
+
+ LinkShadow Consultant           Zeeshan Shaheen            zeeshan@linkshadow.com          +971 52 261 3060
+
+ LinkShadow Support              Support desk               support@linkshadow.com          +971 800 78275465
+
+ Partner Project Manager             T. Phaneendra Kumar Reddy   p.talamanchi@kr.om
+
+
+
+ OIB NDR Rollback Plan
+
+
+                                                   Classification: CONFIDENTIAL                          Page 6 of 7
+
+--- PAGE 7 ---
+ Role                     Name                       Email                            Telephone
+
+ Customer Project Manager         Jordan Arthur               Jordan.Arthur@oib.om
+
+ Customer Technical Lead           Jordan Arthur               Jordan.Arthur@oib.om
+
+ Customer Network Lead           Jordan Arthur               Jordan.Arthur@oib.om
+
+ Customer Security Lead            Jordan Arthur               Jordan.Arthur@oib.om
+
+ Customer Identity Lead            Jordan Arthur               Jordan.Arthur@oib.om
+
+
+
+11. Plan approval
+The signatories below approve this OIB NDR rollback plan. Subsequent changes are subject to the customer-
+approved change management process.
+
+
+ LinkShadow                                   Oman Investment Bank
+
+ Name                                        Name
+
+
+  Title                                                                     Title
+
+
+ Signature                                                     Signature
+
+
+
+
+ Date                                                   Date
+
+
+
+
+
+ OIB NDR Rollback Plan
+
+
+                                                   Classification: CONFIDENTIAL                          Page 7 of 7

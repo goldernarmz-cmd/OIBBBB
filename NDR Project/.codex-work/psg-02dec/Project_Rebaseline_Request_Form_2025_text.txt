@@ -1,0 +1,168 @@
+﻿
+
+
+
+
+
+
+
+
+
+
+
+Project Re-Baseline Request Form –
+XXX Project
+
+
+
+
+
+
+
+
+
+Requestor Name
+Requestor Department
+
+
+The project re-baseline request form is a document that provides the Change Management Forum (CMF) with the necessary information by which to take decisions on approving or rejecting the re-baselining of a project’s scope, cost and/or schedule baselines.  
+
+The objective of this form is to ensure that every active project’s material variance against approved scope, cost and schedule baselines are well-articulated and well-understood to facilitate decision-making during the lifetime of a project and to create the necessary audit trails that enable post-implementation reviews, where and when necessary.
+
+This request form is to be submitted by the project manager after fulfilling the following pre-requisites:
+
+The Project Steering Group (PSG) has approved the re-baseline request formally.
+The minutes of the PSG meeting clearly indicate their approval to re-baseline, or if by email, the correspondence contains the project sponsor’s written approval
+This form, having been filled, has been approved by the project sponsor prior to submission.
+
+
+Fact File
+Project Name
+
+Project Manager
+
+Project Sponsor
+
+Project Kick-off Date
+
+Date of PSG Approval on Baseline Change
+The date on which the PSG provided approval to re-baseline any or all of the project’s badges
+Baseline Requesting Change
+Scope
+Cost
+Schedule
+
+Y/N
+Y/N
+Y/N
+Current Scope Baseline
+Provide a summary of the project’s scope, as per the approved project initiation form by CMF; or if this is a secondary or further re-baseline then provide a summary of the most recently-approved scope
+Current Cost Baseline
+Approved Capex (OMR):
+
+Approved One-time Opex (OMR):
+
+Approved Year 1 RTB Opex (OMR):
+Current Schedule Baseline
+Approved Closure Date:
+Date of Last Approved Scope Re-baseline
+DD-MMM-YYYY or N/A
+Date of Last Approved Cost Re-baseline
+DD-MMM-YYYY or N/A
+Date of Last Approved Schedule Re-baseline
+DD-MMM-YYYY or N/A
+
+
+Scope Baseline
+The requestor is to fill in this section when requesting a scope re-baseline request. If a schedule re-baseline is not being requested in this instance, please mark ‘Not Applicable’ in the first row.
+Scope Baseline
+Summary of the Change(s)
+
+What is the project or operational impact of not amending the project’s scope baseline?
+
+What is the additional effort required after approving the scope re-baseline request?
+Here you may outline the additional work that needs to be completed due to the change in the scope baseline. You will need to consider vendor development, testing, policy amendments, product amendments, service solutions amendments as well as any additional work that need to be done within the project.
+How does the scope re-baseline impact the schedule baseline?
+This is not a ‘yes or no’ question. You must explain how this re-baseline impacts the project schedule. If it does not impact, you must justify so accordingly.
+How does the scope re-baseline impact the cost baseline?
+This is not a ‘yes or no’ question. You must explain how this re-baseline impacts the project cost. If it does not impact, you must justify so accordingly.
+Additional Notes on Scope Re-baseline
+The requestor is able to provide further context and understanding pertaining to the re-baseline request, as required.
+
+
+
+
+
+
+Cost Baseline
+The requestor is to fill in this section when requesting a cost re-baseline request. If a cost re-baseline is not being requested in this instance, please mark ‘Not Applicable’ in the first row.
+Cost Baseline
+Summary of the Cost Overrun(s)
+List the cost items (and their amounts) that are leading to the potential breach of the cost baseline.
+What are the reasons for the cost overrun(s)
+Provide explanatory notes that clearly describe how the cost escalation has occurred. 
+What is the project or operational impact of not amending the project’s cost baseline?
+Explain the impact on the project or on the post-implementation environment should the CMF reject the re-baseline request.
+Has the project team attempted to negotiate on the cost items that are leading to a breach in the cost baseline? If so, what was the outcome? If not, why not?
+
+How does the cost re-baseline impact the schedule baseline?
+This is not a ‘yes or no’ question. You must explain how this re-baseline impacts the project schedule. If it does not impact, you must justify so accordingly.
+How does the cost re-baseline impact the scope baseline?
+This is not a ‘yes or no’ question. You must explain how this re-baseline impacts the project scope. If it does not impact, you must justify so accordingly.
+Additional Notes on Cost Re-baseline
+The requestor is able to provide further context and understanding pertaining to the re-baseline request, as required.
+
+
+Schedule Baseline
+The requestor is to fill in this section when requesting a schedule re-baseline request. If a schedule re-baseline is not being requested in this instance, please mark ‘Not Applicable’ in the first row.
+Schedule Baseline
+Summary of the Delay(s)
+List the activities/tasks that have been delayed (with their planned vs actual durations) and are thus leading to the breach of the schedule baseline
+What are the reasons for the delay(s)
+Provide explanatory notes that clearly describe how and why the delays have taken place.
+By being granted the schedule re-baseline, how will the project manager work toward avoiding a future re-baseline?
+List the mitigating actions that will be taken to avoid further re-baselining. This could vary from project to project and shall be as specific as possible to give CMF the appropriate level of comfort to approve the request.
+How does the schedule re-baseline impact the cost baseline?
+This is not a ‘yes or no’ question. You must explain how this re-baseline impacts the project cost. If it does not impact, you must justify so accordingly.
+How does the schedule re-baseline impact the scope baseline?
+This is not a ‘yes or no’ question. You must explain how this re-baseline impacts the project scope. If it does not impact, you must justify so accordingly.
+Additional Notes on Schedule Re-baseline
+The requestor is able to provide further context and understanding pertaining to the re-baseline request, as required.
+
+
+
+Re-Baseline Request Summary
+The requestor shall fill in the table below with the exact re-baseline proposed to CMF for the baselines being amended:
+Schedule Baseline
+Proposed Scope to CMF
+Summary of requested changes to scope
+Proposed Schedule to CMF
+Proposed Go-live Date:
+Proposed Closure Date:
+Proposed Cost to CMF
+Proposed Capex:
+Proposed One-time Opex:
+Proposed Year 1 RTB Opex:
+
+
+
+
+
+
+
+
+
+
+Acknowledgement
+By submitting this re-baseline request form, the project manager affirms the accuracy of the information, data and justifications mentioned within this document.
+
+The project manager hereby confirms that all the information provided in this re-baseline request form is accurate and complete to the best of their knowledge. They acknowledge that:
+
+Impact Assessments: The implications of the proposed re-baseline on project scope, schedule, cost, have been thoroughly evaluated. The outcome of such impact assessments has been presented to the Project Steering Group (PSG) and has been understood and approved before submitting the re-baseline request form.
+
+Alignment: The proposed changes align with the project’s objectives, and by re-baselining the requested baselines the project is able to deliver the outcomes intended of the project.
+
+Implementation: If approved, the re-baseline will be implemented as outlined in this request, and appropriate measures will be taken to monitor and control the revised baseline. Any further changes to the approved baselines will be communicated to the CMF by submitting a new re-baseline request form.
+
+
+--- End of Document ---

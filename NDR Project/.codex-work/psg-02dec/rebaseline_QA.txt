@@ -1,0 +1,7 @@
+OIB Internal
+Final rebaseline QA: 1 December 2026 Asia/Muscat
+11-page editable DOCX created from requested OIB template; PDF exported by local Microsoft Word.
+All 11 final pages rendered to .codex-work/psg-02dec/rebaseline-preview/page-01.png through page-11.png. Contact sheets 1 and 2 reflect final output. Superseded page12/13 previews removed.
+Visually checked cover, OIB logo/footer, fact fields, scope/cost sections, schedule rows, recovery gates, summary, acknowledgement and final source appendix. Native tables repeat headers; rows do not split. No blank pages, clipped text or out-of-page words found.
+Dates/budget checked: current12Nov2026; original16Jun2026; proposed14Jan2027(+63calendar days); conditional17Dec operational gate; approved totalOMR84,053.550.
+Original startday remainsTBC; actualPSG kickoff7Jul2026; request25Nov2025; historicalinitiationDec2025 kept distinct. All approvals pending. No source templates or originals edited.

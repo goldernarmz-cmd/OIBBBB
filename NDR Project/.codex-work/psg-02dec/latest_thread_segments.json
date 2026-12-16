@@ -1,0 +1,262 @@
+﻿[
+    {
+        "Index":  0,
+        "Header":  "Jordan Arthur | 30 November 2026 08:09",
+        "Body":  "Hi Asad,\nI am not keen on sending logs to another platform simply to give us a second view of the same information. As explained, all syslog should feed into the SIEM, which remains our central source of truth.\nWe need meaningful integrations that make full use of the NDR’s capabilities, particularly around response. The aim is to improve visibility, save time and reduce alert fatigue. Log collection alone does not meet that objective. Please confirm which integrations currently support response actions and which depend on future development.\nIt may help if I share our security architecture so we can review other meaningful integration options.\nThe immediate priority, however, is the updated project plan and tracker. I have a management meeting this afternoon and need the tracker beforehand, showing progress, outstanding tasks, owners, dependencies and target completion dates. Please prioritise this and confirm when I can expect it."
+    },
+    {
+        "Index":  1,
+        "Header":  " Asad Ali \u003casad@linkshadow.com\u003e | Sent: 24 November 2026 17:30",
+        "Body":  "Dear @Ahmed Al Ghamari \u003cmailto:Ahmed.AlGhamari@oib.om\u003e\nGreetings!\nAs discussed during today\u0027s call, the Sangfor EDR and FortiMail plugins are currently unavailable in the LinkShadow Plugin Store. We have raised a feature request to introduce these integrations; however, the request involves multiple dependencies and may require additional time for implementation.\nwe can proceed with syslog-based integration for both security solutions to enable log collection and monitoring. However, response actions such as blocking emails or quarantining hosts will not be supported through syslog integration."
+    },
+    {
+        "Index":  2,
+        "Header":  " Ahmed Al Ghamari \u003cAhmed.AlGhamari@oib.om \u003cmailto:Ahmed.AlGhamari@oib.om\u003e \u003e | Sent: Tuesday, November 24, 2026 9:49 AM",
+        "Body":  "Hi Asad,\nWe had allow the below ."
+    },
+    {
+        "Index":  3,
+        "Header":  " Asad Ali \u003casad@linkshadow.com \u003cmailto:asad@linkshadow.com\u003e \u003e | Sent: Monday, November 23, 2026 4:57 PM",
+        "Body":  "Dear @Ahmed Al Ghamari \u003cmailto:Ahmed.AlGhamari@oib.om\u003e\nGreetings!\nAs discussed during the session, Kindly request the network team to allow the network communication listed below to configure Manage engine service desk plugin integration.\nSource\nDestination\nDestination Port 443\nLinkshadow management IP\nhelpdesk.oib.com\n443"
+    },
+    {
+        "Index":  4,
+        "Header":  " Ahmed Al Ghamari \u003cAhmed.AlGhamari@oib.om \u003cmailto:Ahmed.AlGhamari@oib.om\u003e \u003e | Sent: Sunday, November 22, 2026 9:05 AM",
+        "Body":  "Hi Dear ,\nSure will connect at 10 ."
+    },
+    {
+        "Index":  5,
+        "Header":  " p.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e  \u003cp.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e \u003e | Sent: Saturday, November 21, 2026 10:05 AM",
+        "Body":  "Dear Asad,\nThank you for your confirmation and support in accommodating the session on Sunday at 10:00 AM Oman time.\nDear Jordan / Ahmed,\nKindly acknowledge and accept the meeting invitation for Sunday at 10:00 AM Oman time."
+    },
+    {
+        "Index":  6,
+        "Header":  " Asad Ali \u003casad@linkshadow.com \u003cmailto:asad@linkshadow.com\u003e \u003e | Sent: Friday, November 20, 2026 9:50 AM",
+        "Body":  "Dear @p.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e\nWe confirm our availability for the session On Sunday at 10AM Oman time. We will share the meeting invite.\nWe understand the urgency of the OIB project and will extend our support to complete the pending activities and achieve the targeted project closure on time."
+    },
+    {
+        "Index":  7,
+        "Header":  " p.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e  \u003cp.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e \u003e | Sent: Thursday, November 19, 2026 5:44 PM",
+        "Body":  "Dear Asad / LinkShadow Team,\nWe understand that Sunday is a weekly off for your team. However, considering the critical stage of the OIB project and the need to expedite closure, we request your support in accommodating the customer\u0027s proposed session on Sunday at 10:00 AM Oman time.\nAs LinkShadow operates across different regions, we request you to explore arranging support from available resources.\nOur target is to complete all pending activities and achieve project closure by 30th November 2026. To meet this timeline, we request LinkShadow\u0027s support, flexibility and commitment in prioritizing the remaining activities and avoiding further delays."
+    },
+    {
+        "Index":  8,
+        "Header":  " Asad Ali \u003casad@linkshadow.com \u003cmailto:asad@linkshadow.com\u003e \u003e | Sent: Thursday, November 19, 2026 2:59 PM",
+        "Body":  "Dear Jordan\nSunday is a weekly off here. Can we schedule on Monday between 1PM-4PM."
+    },
+    {
+        "Index":  9,
+        "Header":  " Jordan Arthur \u003cJordan.Arthur@oib.om \u003cmailto:Jordan.Arthur@oib.om\u003e \u003e | Sent: Thursday, November 19, 2026 2:16 PM",
+        "Body":  "Hi Asad,\nI was away but expected Ahmed to join, but looking at the meeting invite, only I was invited  (from OIB). Kindly always include @Ahmed Al Ghamari \u003cmailto:Ahmed.AlGhamari@oib.om\u003e , as he is the technical lead for the project. Please book for Sunday at 10 am."
+    },
+    {
+        "Index":  10,
+        "Header":  " Asad Ali \u003casad@linkshadow.com \u003cmailto:asad@linkshadow.com\u003e \u003e | Sent: 19 November 2026 10:17",
+        "Body":  "Dear Jordan\nWe noticed that you were unable to join the scheduled session. Kindly share multiple available time slots so we can reschedule the session."
+    },
+    {
+        "Index":  11,
+        "Header":  " Asad Ali \u003casad@linkshadow.com \u003cmailto:asad@linkshadow.com\u003e \u003e | Sent: Tuesday, November 17, 2026 3:31 PM",
+        "Body":  "Dear Jordan\nThank you for joining the session.\nDuring the session we successfully integrated all the sensors with master appliance. However, no SPAN traffic was observed from the BCP sensor.\nAs discussed, I have sent you the meeting invite for Thursday 10AM Oman time to complete the remaining pending activities."
+    },
+    {
+        "Index":  12,
+        "Header":  " Jordan Arthur \u003cJordan.Arthur@oib.om \u003cmailto:Jordan.Arthur@oib.om\u003e \u003e | Sent: Tuesday, November 17, 2026 10:44 AM",
+        "Body":  "Ok – I have shifted things around. 12 is fine"
+    },
+    {
+        "Index":  13,
+        "Header":  " Asad Ali \u003casad@linkshadow.com \u003cmailto:asad@linkshadow.com\u003e \u003e | Sent: 17 November 2026 09:06",
+        "Body":  "Dear Jordan\nI have other sessions scheduled till 12. I am available post 12 O\u0027clock.\n________________________________"
+    },
+    {
+        "Index":  14,
+        "Header":  " Jordan Arthur \u003cJordan.Arthur@oib.om \u003cmailto:Jordan.Arthur@oib.om\u003e \u003e | Sent: Monday, November 16, 2026 7:35 PM",
+        "Body":  "Hi Asad,\nSorry was supposed to say pre 12 O’clock."
+    },
+    {
+        "Index":  15,
+        "Header":  " Asad Ali \u003casad@linkshadow.com \u003cmailto:asad@linkshadow.com\u003e \u003e | Sent: Monday, 16 November 2026 17:02:47",
+        "Body":  "Dear Jordan\nYes, We can connect from 1PM-2PM.  I will send you the meeting invite.\n________________________________"
+    },
+    {
+        "Index":  16,
+        "Header":  " Jordan Arthur \u003cJordan.Arthur@oib.om \u003cmailto:Jordan.Arthur@oib.om\u003e \u003e | Sent: Monday, November 16, 2026 2:57 PM",
+        "Body":  "Hi Asad,\nWe now have BCP connectivity and I am able to access the device over HTTP. I have uploaded the license accordingly.\nNHO is getting SPAN traffic just; its not showing up on master.\nDR -not sure but the device seems faulty as it keep loosing connection. We are checking from the rack perspective.\nCan we arrange session tomorrow post 12 o’clock?"
+    },
+    {
+        "Index":  17,
+        "Header":  " Asad Ali \u003casad@linkshadow.com \u003cmailto:asad@linkshadow.com\u003e \u003e | Sent: 16 November 2026 14:22",
+        "Body":  "Dear @p.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e\nGreetings!\nPlease find below the summary of activities completed and the pending action items for the LinkShadow NDR implementation.\nActivities Completed:\n1.\tSuccessfully completed the Azure log collection plugin integration and validated the associated dashboards.\n2.\tReviewed and verified the Identity Intelligence dashboards.\n3.\tReviewed and verified the Asset Discovery dashboards.\nPending Action Items:\n1.\tMaster–Sensor Connectivity: Allow the required network connectivity between the sensors and the Master appliance to establish communication.\n2.\tNew HO Sensor: Enable SPAN traffic forwarding to the New HO Sensor.\n3.\tBCP Branch Sensor: Enable the required network connectivity for the BCP branch office sensor.\n4.\tStatic Subnet Configuration: Share the list of static subnets for configuration in LinkShadow NDR.\n5.\tSangfor EDR Integration: Configure syslog forwarding from Sangfor EDR to LinkShadow NDR.\n6.\tFortiMail Integration: Configure syslog forwarding from the FortiMail Email Security Gateway to LinkShadow NDR.\n7.\tPending Plugin Integrations: The FortiGate Firewall and ManageEngine ServiceDesk plugin integration guides have been shared with Mr. Jordan for reference and further configuration.\nKindly confirm once the pending prerequisites and network configurations are completed so we can proceed with the remaining integration, configuration, and validation activities.\n________________________________"
+    },
+    {
+        "Index":  18,
+        "Header":  " p.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e  \u003cp.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e \u003e | Sent: Monday, November 16, 2026 12:17 PM",
+        "Body":  "Dear Asad Ali,\nGood Afternoon!!\nAs discussed, kindly share the latest consolidated project status update to ensure all stakeholders have clear visibility on the implementation progress.\nPlease also highlight if any pending dependencies ,anticipated challenges or risks that may affect project completion with in the timeline.\nKindly prioritize and make every effort to complete all pending implementation, configuration, and fine-tuning activities by the end of November 2026."
+    },
+    {
+        "Index":  19,
+        "Header":  " Rajadurai Subramanian \u003cr.subramanian@kr.om \u003cmailto:r.subramanian@kr.om\u003e \u003e | Sent: Wednesday, November 11, 2026 5:16 PM",
+        "Body":  "Hello Everyone,\nI am writing to update you on the progress of the LinkShadow NDR deployment at the BCP site:\n1. BCP Site Status:\nCompleted: The SR500 unit power cord has been connected, and the device is powered on.\nConnectivity: Both the iDRAC and Management ports, as well as the SPAN port, have been successfully connected to their respective switch ports.\n2. Next Steps \u0026 Action Required:\n@Ahmed: Once you are able to access the Web GUI console for the BCP device, please update the license (previously shared by Asad from LinkShadow).\nPlease let me know once the license update is complete\n@asad - thanks for the support and sharing the licenses."
+    },
+    {
+        "Index":  20,
+        "Header":  " Rajadurai Subramanian \u003cr.subramanian@kr.om \u003cmailto:r.subramanian@kr.om\u003e \u003e | Sent: Wednesday, November 11, 2026 3:44 PM",
+        "Body":  "Dear Asad,\nPlease find the details below for the BCP device SR500 , kindly share the license for the system ID provided.\nSerial number - GQ3WNH4 , System ID - thUJlb76s/d64RwfFZe0FKblHFT4xyaTCLso7r9M6uGa5GemCLp76mMmzuKGo/2/CHSvpAtcEOzIhnM73GJT6A=="
+    },
+    {
+        "Index":  21,
+        "Header":  " Jordan Arthur \u003cJordan.Arthur@oib.om \u003cmailto:Jordan.Arthur@oib.om\u003e \u003e | Sent: Tuesday, November 10, 2026 2:21 PM",
+        "Body":  "As mentioned Adil – all is clear. Team kindly proceed as planned."
+    },
+    {
+        "Index":  22,
+        "Header":  " Adil Al Sinawi \u003cAdil.AlSinawi@oib.om \u003cmailto:Adil.AlSinawi@oib.om\u003e \u003e | Sent: 10 November 2026 14:07",
+        "Body":  "Could you  update what sort  of cable you  are  providing\nI wont  allow duplicate  cable to be in\nAdil Al Sinawi\nHead of IT Network, Communication \u0026 Data Center\nOman Investment Bank\nPhone: +968 2111 6139\nAdil.AlSinawi@oib.om \u003cmailto:Adil.AlSinawi@oib.om\u003e"
+    },
+    {
+        "Index":  23,
+        "Header":  " Jordan Arthur \u003cJordan.Arthur@oib.om \u003cmailto:Jordan.Arthur@oib.om\u003e \u003e | Sent: Tuesday, November 10, 2026 1:45 PM",
+        "Body":  "Hi,\nHave confirmed tomorrow at 3pm for BCP. You can come to HO first should you wish. My colleague @Ahmed Al Ghamari \u003cmailto:Ahmed.AlGhamari@oib.om\u003e  will accompany you."
+    },
+    {
+        "Index":  24,
+        "Header":  " Rajadurai Subramanian \u003cr.subramanian@kr.om \u003cmailto:r.subramanian@kr.om\u003e \u003e | Sent: 10 November 2026 13:15",
+        "Body":  "Dear Jordan, Adil, and Ahmed,\nI hope you are all doing well.\nCould you please provide an update on the BCP visit to connect the power cord and assign the respective IP addresses.\nI am available on Wednesday and Thursday after 3:00 PM. Please let me know your availability so we can schedule the visit."
+    },
+    {
+        "Index":  25,
+        "Header":  " p.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e  \u003cp.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e \u003e | Sent: 01 November 2026 15:59",
+        "Body":  "Dear @Jordan Arthur \u003cmailto:Jordan.Arthur@oib.om\u003e ,\nNoted on the revised site visit schedule for Tuesday, 3rd November 2026, after 11:00 AM.\nWe confirm that Raja and Steve will be visiting the Jabal Akhdar Data Center (DR Site) as planned."
+    },
+    {
+        "Index":  26,
+        "Header":  " Jordan Arthur \u003cJordan.Arthur@oib.om \u003cmailto:Jordan.Arthur@oib.om\u003e \u003e | Sent: Sunday, November 1, 2026 3:40 PM",
+        "Body":  "Hi All,\nPlease note that the visit needs to be shifted to Tuesday after 11 a.m. will it be Steve and Raja?"
+    },
+    {
+        "Index":  27,
+        "Header":  " Jordan Arthur | Sent: 01 November 2026 14:12",
+        "Body":  "Hi Phaneendra,\nPlease bear with me and await confirmation."
+    },
+    {
+        "Index":  28,
+        "Header":  " p.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e  \u003cp.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e \u003e | Sent: 01 November 2026 14:02",
+        "Body":  "Dear Jordan,\nGood Afternoon!!\nOur team is scheduled to visit the Jabal Akhdar Data Center tomorrow, 2nd November 2026. Kindly confirm the necessary arrangements and site access approvals from OIB\u0027s end to ensure the visit proceeds as planned."
+    },
+    {
+        "Index":  29,
+        "Header":  " Jordan Arthur \u003cJordan.Arthur@oib.om \u003cmailto:Jordan.Arthur@oib.om\u003e \u003e | Sent: Thursday, October 29, 2026 4:02 PM",
+        "Body":  "Hi,\nNoted. Will add accordingly. Please note the following to ensure the trip is not wasted.\nFor the upcoming visit to the JADC facility, please note that the first rack currently does not have sufficient space to accommodate the new NDR appliance. As a result, the device will need to be installed in a second rack located approximately two racks away from the primary installation location.\nTo ensure a smooth installation, kindly arrange to bring the necessary patch cords with the following minimum lengths:\n*\tFiber patch cords: minimum 10 meters\n*\tCopper patch cords: minimum 10 meters\nHaving these cables available will help avoid any delays during the installation and commissioning process."
+    },
+    {
+        "Index":  30,
+        "Header":  " p.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e  \u003cp.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e \u003e | Sent: 29 October 2026 14:44",
+        "Body":  "Dear Jordan,\nPlease find attached the Civil IDs of the team members who will be visiting the Jabal Akhdar Data Center on Monday, 2nd November 2026, as part of the  project implementation.\nKindly assist in arranging the necessary access approvals and gate passes for the team.\nThank you for your support."
+    },
+    {
+        "Index":  31,
+        "Header":  " p.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e  \u003cp.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e \u003e | Sent: Wednesday, October 28, 2026 12:10 PM",
+        "Body":  "Dear Mr. Jordan,\nKindly disregard the ID shared in my previous email, as it has expired.\nPlease find attached the valid ID of Mr. Surendra for your reference and gate pass arrangements."
+    },
+    {
+        "Index":  32,
+        "Header":  " p.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e  \u003cp.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e \u003e | Sent: Wednesday, October 28, 2026 12:03 PM",
+        "Body":  "Dear Jordon,\nPlease find Mr.Surendra’s ID"
+    },
+    {
+        "Index":  33,
+        "Header":  " Jordan Arthur \u003cJordan.Arthur@oib.om \u003cmailto:Jordan.Arthur@oib.om\u003e \u003e | Sent: Wednesday, October 28, 2026 11:58 AM",
+        "Body":  "Ok I have Abdallah and Raja – please share quickly any others"
+    },
+    {
+        "Index":  34,
+        "Header":  " Rajadurai Subramanian \u003cr.subramanian@kr.om \u003cmailto:r.subramanian@kr.om\u003e \u003e | Sent: 26 October 2026 12:48",
+        "Body":  "Dear Jordan,\nPlease find the attached ID card for the gate pass. thanks for the Site information."
+    },
+    {
+        "Index":  35,
+        "Header":  " Jordan Arthur | Sent: 25 October 2026 17:22",
+        "Body":  "Hi Rajadurai,\nIf you are coming here (HQ), then that is fine; kindly provide me with the names of the individuals. If you are attending DC, we will need to inform our Hosting provider; therefore, we will need to arrange for Tuesday/Wednesday. Kindly provide ID cards for all who want to attend DC."
+    },
+    {
+        "Index":  36,
+        "Header":  " Rajadurai Subramanian \u003cr.subramanian@kr.om \u003cmailto:r.subramanian@kr.om\u003e \u003e | Sent: 25 October 2026 17:19",
+        "Body":  "Dear Jordan ,\nFiber cable will be provided. Tomorrow, we will conduct the on-site visit to confirm the prerequisites."
+    },
+    {
+        "Index":  37,
+        "Header":  " Asad Ali \u003casad@linkshadow.com \u003cmailto:asad@linkshadow.com\u003e \u003e | Sent: 25 October 2026 13:01",
+        "Body":  "Dear Phaneendra\nGreetings!\nSFP modules are included with appliances equipped with fiber ports. However, fiber optic cables of the required length need to be arranged locally.\nRegards\nAsad Ali\nGet Outlook for iOS \u003chttps://aka.ms/o0ukef\u003e\n________________________________"
+    },
+    {
+        "Index":  38,
+        "Header":  " p.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e  \u003cp.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e \u003e | Sent: Sunday, 25 October 2026 09:32:11",
+        "Body":  "Dear Asad,\nGood Morning!!\nWhile reviewing the LinkShadow BOQ for the OIB project, we observed that SFP modules and fiber optic cables are not explicitly mentioned.\nCould you please confirm whether the required SFP/SFP+ modules and fiber patch cables are included as part of the supplied LinkShadow appliances?\nOIB – Linkshadow BOQ\nItem Code\nDescription\nQTY\nLS-SL-CN3GT1-3Y\nLinkShadow Subscription License Console Appliance LS3000, 3GB Network Throughput,\nIncluding Support \u0026 Maintenance, 3 Year Prepaid\n2\nLS-SR1G-3Y\nLinkShadow Subscription License Sensor - supports upto 1GB traffic throughput, 3 Year\nPrepaid\n1\nLS-SR500-3Y\nLinkShadow Subscription License Sensor - supports upto 500 Mbps traffic throughput, 3 Year\nPrepaid\n1\nLS-IP-2501-6000-3Y\nLinkShadow NDR Subscription IP package 2501-6000, 3 Year Prepaid\n4000\nLS-NDR-PLG-3Y\nLinkShadow NDR Subscription Per Plugin, 3 Year Prepaid\n5\nLS-PS-3G\nLinkShadow Professional Services\n1\nLS-TRN-NDR\nLinkShadow Certified Professional NDR Training - 2 Days - upto 2 delegates\n1\nLS-B-Shadow-3Y\nLinkShadow Shadow Service Basic - Remote Monitoring Service 3 Year Prepaid\n1"
+    },
+    {
+        "Index":  39,
+        "Header":  " Ahmed Al Ghamari \u003cAhmed.AlGhamari@oib.om \u003cmailto:Ahmed.AlGhamari@oib.om\u003e \u003e | Sent: Thursday, October 22, 2026 4:06 PM",
+        "Body":  "Hi Dear,\nJust to get clarify regarding the SFP modules and fiber cables, could you please confirm whether they are included in the appliance box?\nThis is to ensure that all the basic components required for installation are available and that we do not face any missing components during the mounting process."
+    },
+    {
+        "Index":  40,
+        "Header":  " p.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e  \u003cp.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e \u003e | Sent: Thursday, October 22, 2026 3:33 PM",
+        "Body":  "Dear @Jordan Arthur \u003cmailto:Jordan.Arthur@oib.om\u003e ,\nWe have shared the updated project plan and tracker with the tentative implementation timelines and submitted for your review \u0026 feedback  yesterday.  Attached is the email thread for your reference.\nIf required, we can arrange a sync up call early next week, along with the LinkShadow team, to align on the timelines, discuss any dependencies, and proceed with the implementation activities.\nLooking forward to your feedback and confirmation."
+    },
+    {
+        "Index":  41,
+        "Header":  " Jordan Arthur \u003cJordan.Arthur@oib.om \u003cmailto:Jordan.Arthur@oib.om\u003e \u003e | Sent: Thursday, October 22, 2026 3:01 PM",
+        "Body":  "Importance: High\nHi Team,\nWhile I thank you for sharing the proposed plan its missing dates. I can\u0027t accept a plan without dates assigned to it. We are already delayed (OIB delays are already known), but I need you to complete the plan properly and set achievable dates, as nothing is worse than missing dates because they were unachievable.\nKindly get back to me today with an updated plan."
+    },
+    {
+        "Index":  42,
+        "Header":  " p.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e  \u003cp.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e \u003e | Sent: 20 October 2026 18:10",
+        "Body":  "Dear Asad,\nGood Evening!!\nThank you for sharing the project implementation plan and tracker.\nUpon review, we observed that while the overall project timeline and activity durations are mentioned, the planned start and end dates against individual tasks and milestones are yet to be updated.\nWe request you to kindly provide tentative start and end dates for each activity, including site-wise deployment, considering the current project status and customer dependencies.\nThis will help us establish a baseline schedule, coordinate with the OIB team, and track implementation progress effectively.\nKindly share the revised plan for our review."
+    },
+    {
+        "Index":  43,
+        "Header":  " Asad Ali \u003casad@linkshadow.com \u003cmailto:asad@linkshadow.com\u003e \u003e | Sent: Tuesday, October 20, 2026 5:11 PM",
+        "Body":  "Dear Rajadurai\nGreetings!\nPlease find attached the project implementation plan and project tracker for the upcoming LinkShadow deployment.\nThe plan outlines the phased delivery approach, key dependencies, and roles, and responsibilities. The tracker provides a live view of milestones, tasks, and status.\nPlease review at your convenience, and let us know if you have any questions. We can arrange a quick walkthrough if needed."
+    },
+    {
+        "Index":  44,
+        "Header":  " Asad Ali \u003casad@linkshadow.com \u003cmailto:asad@linkshadow.com\u003e \u003e | Sent: Monday, October 19, 2026 7:52 PM",
+        "Body":  "Dear @Rajadurai Subramanian \u003cmailto:r.subramanian@kr.om\u003e\nGreetings!\nWe are currently finalizing the project implementation plan and will share it with you by tomorrow EOD."
+    },
+    {
+        "Index":  45,
+        "Header":  " Rajadurai Subramanian \u003cr.subramanian@kr.om \u003cmailto:r.subramanian@kr.om\u003e \u003e | Sent: Monday, October 19, 2026 2:26 PM",
+        "Body":  "⚠ EXTERNAL EMAIL WARNING\nThis email originated from outside LinkShadow. Verify the sender before clicking links, opening attachments, or sharing sensitive information.\nEXTERNAL_EMAIL_WARNING\nDear Asad ,\nI hope you are doing well.\nCould you please share the update on implementation plan along with tracker."
+    },
+    {
+        "Index":  46,
+        "Header":  " Jordan Arthur \u003cJordan.Arthur@oib.om \u003cmailto:Jordan.Arthur@oib.om\u003e \u003e | Sent: Wednesday, 14 October 2026 16:32:15",
+        "Body":  "Hi All,\nPlease its not just the tracker but we need a documented implementation plan also."
+    },
+    {
+        "Index":  47,
+        "Header":  " Asad Ali \u003casad@linkshadow.com \u003cmailto:asad@linkshadow.com\u003e \u003e | Sent: 14 October 2026 15:18",
+        "Body":  "Dear T.Phaneendra\nGreetings!\nAcknowledged. We will update the Project Implementation Tracker and share it with you shortly."
+    },
+    {
+        "Index":  48,
+        "Header":  " p.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e  \u003cp.talamanchi@kr.om \u003cmailto:p.talamanchi@kr.om\u003e \u003e | Sent: Wednesday, October 14, 2026 9:38 AM",
+        "Body":  "Hi Asad/Nikita,\nGood Morning!!\nWith reference to Mr. Jordan’s email below, site readiness has been confirmed for all locations, and the latest network diagram and core switch details have also been shared by the OIB team.\nConsidering the above, could you please prepare and share the detailed project implementation plan by today, covering the activity-wise timelines, resource allocation, site-wise deployment schedule, and any outstanding prerequisites or dependencies?\nThis will help us coordinate with the OIB team and finalize the implementation schedule without further delay.\nAppreciate your support in prioritizing this."
+    },
+    {
+        "Index":  49,
+        "Header":  " Ahmed Al Ghamari \u003cAhmed.AlGhamari@oib.om \u003cmailto:Ahmed.AlGhamari@oib.om\u003e \u003e | Sent: Tuesday, October 13, 2026 9:24 AM",
+        "Body":  "Hi Asad ,\nGood Morning ,,,\nPlease find below Core Switches details .\nDC - DR : Huawei S6730-H24x6C\nHQ : FortiSwitch 2048F"
+    },
+    {
+        "Index":  50,
+        "Header":  " Jordan Arthur \u003cJordan.Arthur@oib.om \u003cmailto:Jordan.Arthur@oib.om\u003e \u003e | Sent: Monday, October 12, 2026 1:08 PM",
+        "Body":  "Hi Asad,\nPlease find the most recent network diagram. Regarding site readiness, we are fine for each location. @Ahmed Al Ghamari \u003cmailto:Ahmed.AlGhamari@oib.om\u003e  – will revert back shortly ref switch models. I trust the design and planning documentation is going well."
+    },
+    {
+        "Index":  51,
+        "Header":  " Asad Ali \u003casad@linkshadow.com \u003cmailto:asad@linkshadow.com\u003e \u003e | Sent: 07 October 2026 17:35",
+        "Body":  "Dear Mr. Jordan\nThank you for joining the technical session regarding the LinkShadow NDR implementation.\nAs discussed during the session, kindly share the following information to help us proceed with the implementation:\n*\tSwitch details: Core switch models \u0026 OS version at all sites and interfaces used with per interface utilization. And also, please share available 10g and 1g port at each core switch for SPAN connection with linkshadow.\n*\tNetwork diagram: Latest network architecture/diagram, including the relevant switches, network connectivity, and available bandwidth between the sites.\n*\tSite readiness: Please confirm the site readiness for the LinkShadow hardware appliance installation, including rack space, power, network connectivity, and required cabling.\nFor your reference, we have attached the “Hardware Appliance – Installation Prerequisites” document outlining the site requirements, along with the Project Implementation Tracker for tracking the implementation activities and progress.\nLinkShadow NDR Project Tracker - OIB.xlsx \u003chttps://linkshadowuae.sharepoint.com/:x:/s/Projects/IQBXEhSxsvtsTL2KjtF0GPuhAQjnMEtu-zl4EEsQU5yv3Fc?e=pG4mdT\u003e\nKindly review the attached documents and share the requested details at your earliest convenience."
+    }
+]

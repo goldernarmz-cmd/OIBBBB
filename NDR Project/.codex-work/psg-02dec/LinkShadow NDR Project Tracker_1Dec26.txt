@@ -1,0 +1,194 @@
+
+--- PAGE 1 ---
+  LinkShadow NDR Project Tracker
+
+  TEMPLATE v4.2  | one copy per project  | Prepared by LinkShadow Professional Services  | Classification: Confidential  | © LinkShadow. All rights reserved.
+
+   Start here:  1. Rename owner teams on the Setup sheet.  2. Fill the project details below.  3. Add appliances.  4. Enter planned dates.                                        STATUS SUMMARY (calculated)
+                                                                 Project ID / Reference      1997 Oman Investment Bank (OIB)_PS                                       Overall Complete                 55%
+                                                                Customer     Oman Investment Bank                                              Tasks in Scope                          51
+                                                           Deployment Type      Master + Sensor(s)                                             Done                                  28
+                                                             Appliances in Scope                                           4                                  In Progress                             13
+                                                                          Project Start                                     07-Oct-2026                           Blocked                                 0
+                                                                Target Completion                                   10-Dec-2026                          Overdue                                12
+                                                    Progress Call (day and time)
+
+
+                                 Task / Milestone                            Owner Team       Owner        Plan Start    Plan End      Actual        Status       Late                 Notes / Blocker
+
+     PHASE 1: KICKOFF & TECHNICAL WORKSHOP
+     Hold project kickoff; confirm objectives, stakeholders and success criteria.                Linkshadow -     Nikita Punia            5-Aug       5-Aug       5-Aug
+•                                                                                                 Project manager                                                   Done
+
+    Agree project team, responsibilities and escalation path.                               Linkshadow -     Nikita Punia            5-Aug       5-Aug       5-Aug
+•                                                                                                 Project manager                                                   Done
+
+     Schedule the technical workshop with the customer's network and security teams.          Linkshadow -     Nikita Punia              7-Oct         7-Oct         7-Oct
+•                                                                                                 Project manager                                                   Done
+
+    Run the technical workshop and work through its agenda (see Checklists, section A).       Linkshadow    Zeeshan Shaheen        7-Oct         7-Oct         7-Oct•                                                                                                                                      Done
+                                                                                           Consultant
+    Record the agreed outcome on the Setup sheet: appliances, integrations and owner teams.  Linkshadow    Zeeshan Shaheen        7-Oct         7-Oct         7-Oct•                                                                                                                                      Done
+                                                                                           Consultant
+     Circulate the workshop outcome to both sides as the agreed technical scope.              Linkshadow    Zeeshan Shaheen        7-Oct         7-Oct         7-Oct•                                                                                                                                      Done
+                                                                                           Consultant
+     Enter and baseline planned dates in this tracker.                                      Linkshadow -     Nikita Punia              7-Oct         7-Oct         7-Oct
+•                                                                                                 Project manager                                                   Done
+
+    Share this tracker with the customer and explain who updates what.                      Linkshadow -     Nikita Punia             14-Oct       14-Oct       14-Oct
+•                                                                                                 Project manager                                                   Done
+
+
+ M1   MILESTONE: Technical workshop complete: topology, SPAN sources and integrations agreed
+
+
+     PHASE 2: PREREQUISITES & ACCESS
+     Issue the Installation Prerequisites document to the customer.                          Linkshadow    Zeeshan Shaheen       27-Oct       28-Oct       28-Oct•                                                                                                                                      Done
+                                                                                           Consultant
+•    Return the completed Installation Prerequisites document.                        CU-PM         Jordan Arthur           27-Oct       28-Oct       28-Oct   Done
+•    Raise and approve firewall change requests (see Checklists, section C).                 CU-Network     Jordan Arthur           27-Oct       28-Oct       19-Nov   Done
+•    Implement firewall rules and verify connectivity end to end.                             CU-Network     Jordan Arthur           27-Oct       28-Oct       19-Nov   Done
+•    Arrange data centre and/or remote access for LinkShadow engineers.                     CU-Security     Jordan Arthur           27-Oct       28-Oct       19-Nov   Done
+•    Provide network zone ranges, static IP list and branch asset CSV.                       CU-Network     Jordan Arthur           27-Oct       28-Oct       19-Nov   Done
+•    Provide the security device inventory: logging IP, hostname, type and vendor.              CU-Security     Jordan Arthur           27-Oct       28-Oct       19-Nov   Done
+
+ M2   MILESTONE: Prerequisites complete and site ready for installation
+
+
+     PHASE 3: APPLIANCE DEPLOYMENT  (status is driven by the Appliances sheet, so these rows are calculated)
+     Deploy, configure and validate  Master                                             Linkshadow    Zeeshan Shaheen       2-Nov       2-Nov•                                                                                                                                                                                                          In Progress        29                                                                                           Consultant
+     Deploy, configure and validate  Sensor                                             Linkshadow    Zeeshan Shaheen       3-Nov       3-Nov•                                                                                                                                                                                                          In Progress        28                                                                                           Consultant
+
+
+
+
+
+LinkShadow NDR Project Tracker                                                                                                                                                      Classification: Confidential                                                                                                                                    Page 1 of 3
+
+--- PAGE 2 ---
+                                 Task / Milestone                            Owner Team       Owner        Plan Start    Plan End      Actual        Status       Late                 Notes / Blocker
+
+     Deploy, configure and validate  Sensor                                             Linkshadow    Zeeshan Shaheen       4-Nov       4-Nov•                                                                                                                                                                                                          In Progress        27                                                                                           Consultant
+     Deploy, configure and validate  Sensor                                             Linkshadow    Zeeshan Shaheen       5-Nov       5-Nov•                                                                                                                                                                                                          In Progress        26                                                                                           Consultant
+•
+•
+
+ M3   MILESTONE: All appliances deployed, licensed and reachable
+
+
+     PHASE 4: TRAFFIC INGESTION & DISCOVERY
+     Configure the SPAN / mirror session on the core switch, and on any other switch or zone to  CU-Network     Jordan Arthur           9-Nov       12-Nov•                                                                                                                                                                                                          In Progress        19    be monitored. Each appliance accepts up to 4 SPAN inputs.
+     Validate SPAN feed against licensed throughput.                                     Linkshadow    Zeeshan Shaheen       9-Nov       12-Nov•                                                                                                                                                                                                          In Progress        19                                                                                           Consultant
+     Confirm DHCP and DNS traffic are present in the mirrored feed.                         Linkshadow    Zeeshan Shaheen       9-Nov       12-Nov•                                                                                                                                                                                                          In Progress        19                                                                                           Consultant
+     Import network zones and static subnets.                                            Linkshadow    Zeeshan Shaheen       9-Nov       12-Nov      22-Nov•                                                                                                                                      Done
+                                                                                           Consultant
+      Verify asset count and subnet visibility with the customer.                              Linkshadow    Zeeshan Shaheen       9-Nov       12-Nov      12-Nov•                                                                                                                                      Done
+                                                                                           Consultant
+      Start the behavioural analytics baseline / training period.                               Linkshadow    Zeeshan Shaheen       9-Nov       12-Nov      12-Nov•                                                                                                                                      Done
+                                                                                           Consultant
+ M4   MILESTONE: Traffic ingested and asset discovery accepted
+
+
+     PHASE 5: IDENTITY & ACCESS (ACTIVE DIRECTORY)
+•    Create the AD service account (EventLogReaders, non-expiring password).                 CU-Identity      Jordan Arthur          16-Nov      16-Nov      12-Nov   Done
+     Configure and test AD / LDAPS integration.                                          Linkshadow    Zeeshan Shaheen      16-Nov      16-Nov      12-Nov•                                                                                                                                      Done
+                                                                                           Consultant
+     Fetch and verify users and groups.                                                 Linkshadow    Zeeshan Shaheen      16-Nov      16-Nov      12-Nov•                                                                                                                                      Done
+                                                                                           Consultant
+     Enable console authentication via Active Directory.                                    Linkshadow    Zeeshan Shaheen      16-Nov      16-Nov       3-Nov•                                                                                                                                      Done
+                                                                                           Consultant
+
+
+     PHASE 6: ALERTING & NOTIFICATION
+     Configure SMTP and confirm a test alert email is delivered.                             Linkshadow    Zeeshan Shaheen      17-Nov      17-Nov       3-Nov•                                                                                                                                      Done
+                                                                                           Consultant
+     Configure syslog forwarding from LinkShadow to the SIEM.                             Linkshadow    Zeeshan Shaheen      17-Nov      17-Nov                                      Customer does not want to forward alerts to SIEM•                                                                                                                                                  N/A
+                                                                                           Consultant
+•    Confirm syslog receipt and parsing on the SIEM side.                              CU-SIEM       Jordan Arthur          17-Nov      17-Nov               N/A
+
+
+     PHASE 7: DASHBOARD VERIFICATION
+      Verify the Management dashboard.                                                Linkshadow    Zeeshan Shaheen      18-Nov      18-Nov      22-Nov•                                                                                                                                      Done
+                                                                                           Consultant
+•    Verify the Asset dashboard with the customer.                                           CU-Security     Jordan Arthur          18-Nov      18-Nov      12-Nov   Done
+•    Verify the Identity Intelligence dashboard with the customer.                               CU-Security     Jordan Arthur          18-Nov      18-Nov      12-Nov   Done
+      Verify network zone and subnet mapping in Shadow360.                               Linkshadow    Zeeshan Shaheen      18-Nov      18-Nov      18-Nov•                                                                                                                                      Done
+                                                                                           Consultant
+
+
+     PHASE 8: SECURITY DEVICE INTEGRATIONS
+•   Hand over integration credentials securely for each in-scope device.                       CU-Security     Jordan Arthur          19-Nov      19-Nov                     In Progress        12
+      Integration Firewall  - Fortigate:  configure, test and verify.                             Linkshadow    Zeeshan Shaheen      19-Nov      19-Nov•                                                                                                                                                                                                          In Progress        12                                                                                           Consultant
+      Integration Azure / Entra ID:  configure, test and verify.                                Linkshadow    Zeeshan Shaheen      19-Nov      19-Nov      12-Nov•                                                                                                                                      Done
+                                                                                           Consultant
+      Integration Email Security - Fortimail:  configure, test and verify.                         Linkshadow    Zeeshan Shaheen      19-Nov      19-Nov•                                                                                                                                                                                                          In Progress        12                                                                                           Consultant
+      Integration EDR - Sangfor:  configure, test and verify.                                 Linkshadow    Zeeshan Shaheen      19-Nov      19-Nov•                                                                                                                                                                                                          In Progress        12                                                                                           Consultant
+
+
+
+
+
+LinkShadow NDR Project Tracker                                                                                                                                                      Classification: Confidential                                                                                                                                    Page 2 of 3
+
+--- PAGE 3 ---
+                                 Task / Milestone                            Owner Team       Owner        Plan Start    Plan End      Actual        Status       Late                 Notes / Blocker
+
+      Integration Manage Engine service desk:  configure, test and verify.                     Linkshadow    Zeeshan Shaheen      19-Nov      19-Nov•                                                                                                                                                                                                          In Progress        12                                                                                           Consultant
+•
+•
+•
+     Test response actions where in scope.                                              Linkshadow    Zeeshan Shaheen      19-Nov       9-Dec•                                                                                                                                                           Not Started
+                                                                                           Consultant
+ M5   MILESTONE: Agreed integrations live and validated
+
+
+     PHASE 9: TUNING & OPTIMISATION
+     Create analyst and administrator accounts.                                          Linkshadow    Zeeshan Shaheen       7-Dec       8-Dec•                                                                                                                                                           Not Started
+                                                                                           Consultant
+    Run the preliminary alert tuning session (2 hours).                                    Linkshadow    Zeeshan Shaheen       6-Dec       8-Dec•                                                                                                                                                                                                         In Progress
+                                                                                           Consultant
+     Apply anomaly whitelisting agreed with the customer.                                  Linkshadow    Zeeshan Shaheen       7-Dec       8-Dec•                                                                                                                                                           Not Started
+                                                                                           Consultant
+    Review detections after the baseline period completes.                                Linkshadow    Zeeshan Shaheen       7-Dec       8-Dec•                                                                                                                                                           Not Started
+                                                                                           Consultant
+
+
+     PHASE 10: HANDOVER & CLOSURE
+     Deliver the as-built / handover document.                                           Linkshadow    Zeeshan Shaheen       9-Dec       10-Dec•                                                                                                                                                           Not Started
+                                                                                           Consultant
+     Deliver the user and administrator guides.                                           Linkshadow    Zeeshan Shaheen       9-Dec       10-Dec•                                                                                                                                                           Not Started
+                                                                                           Consultant
+     Deliver the knowledge transfer session.                                             Linkshadow    Zeeshan Shaheen       9-Dec       10-Dec•                                                                                                                                                           Not Started
+                                                                                           Consultant
+    Review open items, residual risks and deferred scope.                                 Linkshadow -     Nikita Punia            9-Dec       10-Dec
+•                                                                                                 Project manager                                                          Not Started
+
+    Hand over the platform: customer sets the administrator and console passwords, and        CU-Security     Jordan Arthur           9-Dec       10-Dec•                                                                                                                                                           Not Started
+     LinkShadow's build credentials are removed.
+•    Obtain customer acceptance sign-off for the delivered scope.                      CU-PM         Jordan Arthur           9-Dec       10-Dec                Not Started
+
+ M6   MILESTONE: Platform handed over on customer credentials, project closed
+
+
+
+
+HOW TO ADD OR CHANGE A TASK
+• To add a task: right-click an existing task row number, Copy, then right-click the row below and choose Insert Copied Cells. This carries the dropdowns, the date formats and the Late formula.
+• To remove a task that does not apply: set Status to N/A rather than deleting it, so the project history stays intact. Deleting the row is also safe.
+• Anything you add inside the table is picked up by the Status Summary automatically, as long as Owner Team is filled in.
+• Do not insert or delete columns. Do not sort the table; sorting destroys the phase sections. Use the filter arrows instead.
+• The sheet is protected to stop the calculated cells being overwritten. There is no password: Review > Unprotect Sheet if you need to restructure.
+• To rename an owner team (for example CU-PM to 'Apple Project Manager'), edit it once on the Setup sheet. Do not use find-and-replace.
+• Owner fills in from the team table on Setup when you pick an Owner Team. Type over it if one task has a different person.
+• Dates: type them (15/3/26 works). Excel has no pop-up calendar for a worksheet cell without macros, so the cells validate what you type instead.
+• Do not widen or autofit the columns. Widths are fixed, the text wraps, and row height grows on its own so nothing is hidden.
+• Suggested changes to the standard task list should go back to the template owner rather than being kept local to one project.
+
+
+LinkShadow  | Suite 444, 320 E Clayton Street, Athens, Georgia 30601, USA  | info@linkshadow.com  | linkshadow.com
+
+
+
+
+
+LinkShadow NDR Project Tracker                                                                                                                                                      Classification: Confidential                                                                                                                                    Page 3 of 3

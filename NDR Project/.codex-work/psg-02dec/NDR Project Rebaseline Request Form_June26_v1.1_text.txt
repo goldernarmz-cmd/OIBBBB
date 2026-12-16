@@ -1,0 +1,150 @@
+﻿
+
+
+
+
+
+
+
+
+
+
+
+Project Re-Baseline Request Form –
+Network Detection and Response (NDR)
+
+
+
+
+
+
+
+
+
+Jordan Arthur
+IT Security
+
+
+The project re-baseline request form is a document that provides the Change Management Forum (CMF) with the necessary information by which to take decisions on approving or rejecting the re-baselining of a project’s scope, cost and/or schedule baselines.  
+
+The objective of this form is to ensure that every active project’s material variance against approved scope, cost and schedule baselines are well-articulated and well-understood to facilitate decision-making during the lifetime of a project and to create the necessary audit trails that enable post-implementation reviews, where and when necessary.
+
+This request form is to be submitted by the project manager after fulfilling the following pre-requisites:
+
+The Project Steering Group (PSG) has approved the re-baseline request formally.
+The minutes of the PSG meeting clearly indicate their approval to re-baseline, or if by email, the correspondence contains the project sponsor’s written approval
+This form, having been filled, has been approved by the project sponsor prior to submission.
+
+
+Fact File
+Project Name
+Network Detection and Response (NDR)
+Project Manager
+Jordan Arthur
+Project Sponsor
+Mohammad Amir
+Project Kick-off Date
+Original initiation approved in Dec-2025; implementation did not commence due to project hold/RFP direction issued on 26-Jan-2026. Revised kick-off to occur after CMF rebaseline approval, finance budget confirmation, and vendor award.
+Date of PSG Approval on Baseline Change
+04-Jun-2026 - PSG approval request date; attach PSG minutes or sponsor approval email when available
+Baseline Requesting Change
+Scope
+Cost
+Schedule
+
+N
+Y
+Y
+Current Scope Baseline
+The approved objective remains to strengthen the Bank's cyber detection and response capability through Network Detection and Response, real-time network monitoring, threat hunting, SIEM integration, user training, and continuous threat intelligence. The finalized scope also includes External Attack Surface Management, Brand Protection Monitoring, and Continuous Threat Intelligence to address CBO BM 1194 Rule No. 350 and provide continuous visibility of the Bank's exposed digital footprint, brand/reputation risks, and external threat intelligence. No de-scoping is proposed.
+Current Cost Baseline
+Approved Capex (OMR): 22,749.00
+
+Approved One-time Opex / Opex (OMR): 58,615.00
+
+Approved Year 1 RTB Opex (OMR): N/A 
+Current Schedule Baseline
+Approved Closure Date: 16-Jun-2026, based on the original 20-week implementation timeline approved in the initiation request. This closure baseline is no longer achievable due to the project being placed on hold on 26-Jan-2026 pending formal RFP, evaluation outcome, vendor selection confirmation, and renewed Capex/Opex approval.
+Date of Last Approved Scope Re-baseline
+N/A
+Date of Last Approved Cost Re-baseline
+N/A
+Date of Last Approved Schedule Re-baseline
+N/A 
+
+
+Scope Baseline
+The requestor is to fill in this section when requesting a scope re-baseline request. If a schedule re-baseline is not being requested in this instance, please mark ‘Not Applicable’ in the first row.
+Scope Baseline
+Summary of the Change(s)
+Not Applicable - no scope baseline change is requested through this CMF submission.
+What is the project or operational impact of not amending the project’s scope baseline?
+Not Applicable. The project scope remains aligned to the approved objective and finalized delivery scope; this request is limited to cost baseline adjustment, Capex/Opex reclassification, and schedule baseline amendment.
+What is the additional effort required after approving the scope re-baseline request?
+Not Applicable. No additional delivery effort is requested as a result of a scope re-baseline.
+How does the scope re-baseline impact the schedule baseline?
+No scope re-baseline is requested. The schedule baseline requires amendment because the project was placed on hold after initiation approval and had to follow the formal RFP, evaluation, vendor selection confirmation, and budget reapproval process before implementation could commence.
+How does the scope re-baseline impact the cost baseline?
+No scope-driven cost impact. The cost movement is driven by the finalized commercial structure and Capex/Opex treatment, not by a requested change to the approved scope.
+Additional Notes on Scope Re-baseline
+Cost Baseline
+The requestor is to fill in this section when requesting a cost re-baseline request. If a cost re-baseline is not being requested in this instance, please mark ‘Not Applicable’ in the first row.
+Cost Baseline
+Summary of the Cost Overrun(s)
+The revised final project budget is OMR 84,053.55 against the original initiation budget of OMR 81,364.00, resulting in a net increase of OMR 2,689.55, rounded to OMR 2,690.00. The revised allocation is Capex OMR 1,702.05 and Opex OMR 82,351.50. The original baseline was Capex OMR 22,749.00 and Opex OMR 58,615.00; therefore Capex decreases by OMR 21,046.95 while Opex increases by OMR 23,736.50.
+What are the reasons for the cost overrun(s)
+The cost movement is primarily due to the final commercial structure of the selected solution, where most expenditure is treated as subscription, licensing, support, external attack surface management, brand protection monitoring, and continuous threat intelligence expenditure rather than capital expenditure. The added external attack surface management and brand protection capability supports the CBO BM 1194 Rule No. 350 requirement and provides continuous visibility of external digital exposure, brand/reputation risk, and threat intelligence.
+What is the project or operational impact of not amending the project’s cost baseline?
+If the cost baseline is not amended, the project cannot proceed to award and commencement on the finalized commercial terms. This would delay deployment of NDR, threat hunting support, external attack surface monitoring, brand protection, and continuous threat intelligence capabilities. The Bank would retain increased cyber detection, compliance, and reputation risk, including reduced visibility of east-west network traffic and exposed digital assets.
+Has the project team attempted to negotiate on the cost items that are leading to a breach in the cost baseline? If so, what was the outcome? If not, why not?
+Yes. Procurement led a substantial negotiation exercise. The negotiated position represents approximately 60% savings compared with the vendors' original quotations, materially reducing the commercial impact to the Bank. After negotiation, the remaining net increase is approximately OMR 2.69k and is considered justified, controlled, and proportionate to the regulatory, cyber-risk reduction, and brand-protection benefits delivered.
+How does the cost re-baseline impact the schedule baseline?
+The cost re-baseline is linked to the schedule re-baseline because the project could not proceed after the original Dec-2025 initiation approval. On 26-Jan-2026, HoIT and management directed that the initiative proceed through a formal RFP process due to the projected financials, vendor selection approach, and overall contract value. This placed the project on hold pending RFP completion, evaluation outcome, revised vendor/commercial confirmation, and renewed Capex/Opex approval before implementation could restart.
+How does the cost re-baseline impact the scope baseline?
+No adverse scope impact. The cost re-baseline enables delivery of the full approved NDR and Brand Protection scope, including the regulatory-driven external monitoring and threat intelligence capability, with no de-scoping proposed.
+Additional Notes on Cost Re-baseline
+Schedule Baseline
+The requestor is to fill in this section when requesting a schedule re-baseline request. If a schedule re-baseline is not being requested in this instance, please mark ‘Not Applicable’ in the first row.
+Schedule Baseline
+Summary of the Delay(s)
+The original project initiation baseline approved in Dec-2025 carried a 20-week implementation timeline and a project closure date of 16-Jun-2026. The project was subsequently placed on hold on 26-Jan-2026 following HoIT and management direction that the initiative must proceed through a formal RFP process due to the projected financials, vendor selection approach, and overall contract value. Although the vendors have now been selected through the revised process, the project requires CMF rebaseline approval for the revised schedule and the reapproved Capex/Opex position before implementation can commence.
+What are the reasons for the delay(s)
+The delay was caused by governance and procurement requirements after initiation approval: formal RFP initiation, vendor evaluation, revised commercial negotiation, final vendor selection confirmation, and renewed Capex/Opex approval. These steps were required before the Bank could proceed to award and implementation, making the original 16-Jun-2026 closure baseline unachievable.
+By being granted the schedule re-baseline, how will the project manager work toward avoiding a future re-baseline?
+The project manager will manage the revised schedule through a controlled restart after CMF approval, including immediate PSG visibility, final procurement/contract closure, confirmed vendor onboarding, a refreshed integrated project plan, weekly working-group tracking, and PSG reporting on schedule, cost, scope, risks, and issues. The implementation duration remains structured as approximately 20 weeks after approval and award: Phase 1 for SOCRadar/EASM, brand protection, threat intelligence, integration, and training over approximately eight weeks; Phase 2 for LinkShadow NDR, network visibility, SIEM integration, UEBA, incident reporting, threat hunting, automation, and training over approximately twelve weeks.
+How does the schedule re-baseline impact the cost baseline?
+The schedule re-baseline does not introduce a separate delay-driven cost escalation beyond the revised budget already requested. The revised cost baseline of OMR 84,053.55 reflects the final negotiated commercial position and Capex/Opex reclassification required to proceed.
+How does the schedule re-baseline impact the scope baseline?
+No scope impact. The approved NDR and Brand Protection scope remains unchanged; the schedule re-baseline enables the full approved scope to be delivered after completion of the RFP, evaluation, approval, and award process.
+Additional Notes on Schedule Re-baseline
+Re-Baseline Request Summary
+The requestor shall fill in the table below with the exact re-baseline proposed to CMF for the baselines being amended:
+Schedule Baseline
+Proposed Scope to CMF
+No scope re-baseline requested. Proposed scope remains Network Detection and Response, real-time network monitoring, threat hunting, incident response automation, LogRhythm SIEM integration, user training, continuous threat intelligence, External Attack Surface Management, and Brand Protection Monitoring.
+Proposed Schedule to CMF
+Proposed Go-live Date: To be baselined in the refreshed project plan after CMF approval, finance code/budget confirmation, contract award, and vendor mobilisation.
+Proposed Closure Date: 12th November 2026. This replaces the original 16-Jun-2026 closure date, which is no longer achievable due to the 26-Jan-2026 project hold, RFP process, evaluation, vendor selection confirmation, and renewed Capex/Opex approval requirements.
+Proposed Cost to CMF
+Proposed Capex: OMR 1,702.05
+Proposed One-time Opex / Opex: OMR 82,351.50
+Proposed Year 1 RTB Opex: N/A - final budget presented as Opex
+Proposed Total Budget: OMR 84,053.55
+Net Additional Spend Requested: OMR 2,689.55, rounded to OMR 2,690.00
+
+
+
+
+Acknowledgement
+By submitting this re-baseline request form, the project manager affirms the accuracy of the information, data and justifications mentioned within this document.
+
+The project manager hereby confirms that all the information provided in this re-baseline request form is accurate and complete to the best of their knowledge. They acknowledge that:
+
+Impact Assessments: The implications of the proposed re-baseline on project scope, schedule, cost, have been thoroughly evaluated. The outcome of such impact assessments has been presented to the Project Steering Group (PSG) and has been understood and approved before submitting the re-baseline request form.
+
+Alignment: The proposed changes align with the project’s objectives, and by re-baselining the requested baselines the project is able to deliver the outcomes intended of the project.
+
+Implementation: If approved, the re-baseline will be implemented as outlined in this request, and appropriate measures will be taken to monitor and control the revised baseline. Any further changes to the approved baselines will be communicated to the CMF by submitting a new re-baseline request form.
+
+
+--- End of Document ---

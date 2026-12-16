@@ -1,0 +1,68 @@
+﻿OIB Internal — user v0.3 presentation change review
+Reviewed 1 December 2026, Asia/Muscat. Read PROJECT-HANDOFF.md v1.15 in full first. No edits made to presentation or source files.
+
+Sources
+Prior assistant deck: NDR and Brand Protection/MoM/PSG/NDR_Brand_Protection_PSG_Update_02Dec2026_DRAFT_v0.2.pptx
+User-edited deck: NDR and Brand Protection/MoM/PSG/NDR_Brand_Protection_PSG_Update_02Dec2026_DRAFT_v0.3.pptx
+Current tracker evidence: .codex-work/psg-02dec/tracker_update_evidence.txt; original v1.1 supplier PDF retained.
+
+SELECTION / ORDER — PRESERVE THE USER'S 16 SLIDES
+v0.2 had 25 slides; user v0.3 has 16, all visible (no hidden flags). Ten previous slides removed and one new Product Demonstrations slide added.
+Current -> prior mapping:
+1 -> 1 Cover
+2 -> 2 Agenda
+3 -> 3 Project Summary
+4 -> 4 Visual Update
+5 -> 5 Three further tasks are now marked Done (Visual Update category label removed)
+6 -> NEW Product Demonstrations (title and footer only; no fabricated demonstration completion)
+7 -> 6 Project Schedule table
+8 -> 7 Project Schedule chain, heading changed to PLAN TO CLOSURE
+9 -> 8 Project Schedule dependencies
+10 -> 10 Critical / Action Items (Movement Readiness category label removed)
+11 -> 15 NDR Operational Transition (Movement Plan category removed, subtitle simplified)
+12 -> 18 Change Request Log
+13 -> 19 Key Risks
+14 -> 22 Project Budget Summary
+15 -> 24 Recommendations and Approvals
+16 -> 25 Thank you
+Removed prior slides: 9 Shipment Schedule; 11–12 IT Migration; 13–14 Movement Plan narrative; 16 Transition Exit Criteria; 17 Key Action Items; 20 second Key Risks; 21 Key Issues; 23 Recommendation.
+Do not reinsert these slides or restore the removed category titles as part of cleanup. The user selection supersedes the earlier all-25 reference preference for this deliverable.
+
+MATERIAL USER STATUS CHANGES — PRESERVE AND ATTRIBUTE
+Current slide7 schedule:
+- M3 appliance deployment changed from '1 Done / 3 In Progress' to 'Done'; remark about missing sensor actual removed.
+- M4 traffic/discovery changed from 'Partly complete' to 'Done'; remark about three traffic-validation tasks removed.
+- Identity/alerting/dashboards scope changed from 'AD, SMTP and visibility' to 'AD, SMTP and SIEM', and status from 'Done / SIEM TBC' to 'Done'.
+These are new user-provided status statements. Preserve them and record them as user-reported updates; do not silently restore the old tracker statuses. The supplier v1.1 tracker still has three appliance rows and three traffic rows In Progress and two SIEM tasks N/A. The retained 61% / 31-of-51 / 12 In Progress metric remains tracker-based, so distinguish milestone-level user updates from task-level supplier counts. Exact actual completion dates and signed acceptance are not supplied by this presentation edit. SIEM architecture treatment and the older N/A conflict remain a provenance/reconciliation follow-up, not a reason to reverse the latest user status.
+- M1 and M2 remain Done, but their source-evidence remarks were removed. Dates 7 October and 27–28 October remain planned/phase dates; do not infer actual prerequisite completion on 28 October (tracker actual latest 19 November).
+- Core overall metrics remain 61%, 31/51 Done, 12 In Progress, 8 Not Started, zero Blocked, 11 overdue. No user change to these counts.
+- M5 In Progress, response tests Not Started, tuning Partly complete and M6 Not Started remain unchanged.
+- Approved closure12November, vendor target10December, proposed14January2027 and +63days remain unchanged.
+
+MATERIAL DATES / OWNERS / APPROVALS
+- Slide9 supported integration capability checkpoint changed2December ->3December; owner route shortened from LinkShadow/Ahmed/PM to LinkShadow/Ahmed.
+- Slide13 integration risk mitigation checkpoint changed2December ->6December. Network traffic risk still6December, but named Adil/vendor route removed from that row.
+- Slide10 integration capability still2December; slide11 chain/table stillPlan/capability confirmation2December. These now show different dates for similarly described work. Reconcile as specific gates if intended (e.g. PSG decision2Dec, matrix3Dec, resolution6Dec) or otherwise seek a single consistent date without treating a proposal as a commitment.
+- Slide15 reduces four requested decisions to one: 'Approval for14January2027closure and Rebaseline ... schedule ONLY.' This is a request on a future meeting slide, not approval already obtained. Preserve the narrower requested decision. Do not re-add deleted decision items.
+- Original initial start day remains TBC in source history; this edit supplies no new start evidence.
+
+CONTENT CLEANUP REQUIRED WITHIN USER SELECTION
+- Agenda remains the entire old25-slide list, including Shipment Schedule, IT Migration, Movement Plan, Key Action Items, Key Issues and Recommendation, which are absent from the selected16-slide deck. Align it to the current16-slide content and add Product Demonstrations; do not restore deleted slides to satisfy the old agenda.
+- Slide15 has duplicate Recommendations and Approvals (category/title and table heading) and an isolated period after the single approval request. Remove the stray period; duplicate heading may be styled as template structure if needed.
+- Slide6 is a new Product Demonstrations holding slide. It has the duplicated oldpage5footer and stale notes copied from the three-task tracker slide. Replace notes with a neutral live-demo holding-slide note or omit stale notes. Do not invent demo outcomes.
+- Slide5 removed the evidence-limit column (unnamed sensor/blank actuals) and open-task caption. Respect removal; missing actuals remain in notes/source record. Do not assign sensor to a site or planned5November as actual completion.
+- Slide7 notes still state three appliance rows In Progress and SIEM N/A without distinguishing current user milestone update. Update note provenance so it does not contradict visible user edits.
+- Slide13 notes still say proposed2/6December checkpoints; current risk table now says6December for both. Reconcile notes with visible final dates.
+- Slide15 notes say the presentation/request remain drafts. User asks to remove Draft labels; retain pending-approval governance meaning, without confusing removal of a presentation label with formal approval.
+- Removed visible caveats should not be reinserted wholesale. Keep essential proposal/approval distinctions in concise notes or existing suitable content.
+
+FOOTERS / PAGES
+User began removing DRAFT v0.2 from some footers. Others still include it. Footer page numbers retain source indices1,2,3,4,5,5,6,7,8,10,15,18,19,22,24,25. Renumber actual selected sequence1–16, remove visibleDraft/versionlabels consistently, use a single OIB Internal | PSG2December2026 | page style. Do not interpret filenameDRAFT_v0.3 as a visible-label instruction or rename/overwrite user original.
+Source reference footers and positions are local native text; preserve appropriate reference style and typography while standardising.
+
+CARRYOVER / FACTUAL LIMITS
+No Waterfront furniture, staff waves, movers, branch-first decision, CBO Net/MSX/Malaa, building occupancy or shipment-cost facts found in selected slide bodies. The old Agenda is the main stale template-content residue.
+Current slide14 still has the prior approved allocation/TBC financial table; root is separately auditing the latest BudgetOct workbook. Do not infer paid/committed/savings from allocation or change approved budget merely from working cost totals.
+No new formal PSG/CMF approval, signed UAT, full project closure, formal training completion, plugin-release commitment or exact milestone actual dates are established by the user edits.
+
+Status: review complete; root to preserve16-slide selection, clean visibleDraft/footer/page/agenda inconsistencies, incorporate evidenced budget position and reconcile notes/date labels. Final output QA can be run once root's finished deck is available.

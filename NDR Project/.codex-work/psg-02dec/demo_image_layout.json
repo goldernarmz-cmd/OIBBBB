@@ -1,0 +1,20 @@
+[
+  {
+    "filename": "Brand Protection Proof.png",
+    "label": "Brand Protection — SOCRadar",
+    "x_pt": 112.5,
+    "y_pt": 433.0382306889353,
+    "w_pt": 817.5,
+    "h_pt": 433.92353862212946,
+    "sha256": "8a8afb7ebb354ae55bc25431fd21e7fb4d2043d66e422abca34c4e41fc651353"
+  },
+  {
+    "filename": "NDR Proof.png",
+    "label": "NDR — LinkShadow",
+    "x_pt": 990.0,
+    "y_pt": 441.6844710786868,
+    "w_pt": 817.5,
+    "h_pt": 416.6310578426264,
+    "sha256": "f982c1c261906ff0211ea9a336ab656c22834fe4c7fea04adc233352cd870859"
+  }
+]

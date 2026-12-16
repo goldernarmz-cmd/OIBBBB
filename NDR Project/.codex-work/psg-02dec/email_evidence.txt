@@ -1,0 +1,49 @@
+﻿OIB Internal
+Email review for 2 December 2026 PSG pack
+Reviewed 1 December 2026, Asia/Muscat. Local Outlook COM read only; no external research/upload or email transmission.
+
+SOURCE INVENTORY / ACTUAL MESSAGE DATES
+E1: Email Correspondence/RE_ OIB – LinkShadow NDR Implementation.msg: Jordan Arthur, 30 November 2026 08:09:45; substantial quoted implementation chronology 7 October–24 November. This file now contains later evidence than the handoff's identically named S15. The former S15 (Adil 22 October) is preserved as E2 below; update source references carefully.
+E2: Email Correspondence/RE_ OIB – LinkShadow NDR Implementation_1.msg: Adil Al Sinawi, 22 October 2026 20:49:16; prior Network conditions/Sponsor direction, same source body previously recorded as S15.
+E3: Email Correspondence/RE_ OIB – LinkShadow NDR Implementation_2.msg: Jordan Arthur, 26 October 2026 10:39:51; sent site-information follow-up. This proves the site-details follow-up was sent, superseding the prior handoff's chat-draft-only position for that item, but not the separate supportive reply/CR draft.
+E4: Email Correspondence/RE OIB  LinkShadow NDR Implementation.msg: p.talamanchi@kr.om, 21 October 2026 17:46:25; old plan circulation source S2.
+E5: Email Correspondence/RE NDR  Brand Protection - PWG.msg: Adil Al Sinawi, 27 September 2026 11:17:28; old prerequisite chain S8; companion PDF remains.
+
+MATERIAL CHRONOLOGY (dates from quoted message headers within E1 unless noted)
+22 October 2026: Network support/conditions and Sponsor daily owner/date tracker and 20-day delivery priority remain as prior handoff (E2). Conditions are review inputs, not baseline approval.
+25 October 2026 13:01: Asad Ali confirms SFP modules included with appliances equipped with fibre ports; fibre cables must be locally arranged.
+25 October 2026 17:19: Rajadurai Subramanian states fibre cable will be provided and plans on-site prerequisite check. This resolves supplier clarification of provision, not evidence of actual delivery.
+26 October 2026 10:39: Jordan sends site information/attendee follow-up (E3). IP allocations in it are old and superseded by the 26 October consolidated register; do not use these email addresses in new configuration documents.
+26–29 October: visitor IDs received/requested and access coordinated. Preserve identities/ID attachments privately; exclude from PSG pack.
+29 October 2026 16:02: Jordan advises DR/JADC first rack lacks space; appliance must occupy a second rack, requiring at least 10 m fibre/copper patch cords. Logistics dependency, not necessarily still open.
+1 November 2026 15:40 / 15:59: Jordan shifts DR visit to Tuesday 3 November after 11:00; KR confirms Raja and Steve attendance. Confirmed planned visit, not evidence it occurred.
+10 November 2026 13:45: Jordan confirms BCP visit for 11 November 15:00 with Ahmed accompanying. 14:21 says all clear and team should proceed after cable query.
+11 November 2026 17:16: Rajadurai reports BCP SR500 powered on; iDRAC, management and SPAN ports connected to respective switch ports. Requests Web GUI access/license update. Reported physical connectivity, not traffic validation/acceptance.
+16 November 2026 14:22: Asad reports completed Azure log collection plugin and dashboard validation; Identity Intelligence dashboards reviewed/verified; Asset Discovery dashboards reviewed/verified. Pending: master–sensor connectivity, New HO SPAN, BCP connectivity, static-subnet list, Sangfor EDR/FortiMail syslog configuration, FortiGate and ManageEngine ServiceDesk plugin configuration (guides shared). These are vendor-reported completed activities, not signed UAT/acceptance.
+16 November 2026 14:57: Jordan reports BCP connectivity/Web GUI access and license uploaded; New HO receives SPAN but not showing on master; DR loses connection, possible fault under rack investigation. Hardware fault is suspected, not confirmed.
+17 November 2026 15:31: Asad reports successful integration of all sensors with master. Explicit exception: no SPAN traffic observed from BCP sensor. This establishes major deployment/integration progress and supersedes blanket 'no installation completion' in October handoff. It does not prove sustained DR stability, BCP traffic, full functionality, UAT, go-live or acceptance.
+19 November 2026 14:16: Jordan explicitly names Ahmed Al Ghamari as project technical lead; asks always to include him. Do not infer this proves the identity or dates of the October two-week absence.
+19 November 2026 17:44: KR targets completion of all pending activities and closure by 30 November. This is a supplier target; no approval or actual closure established. It has passed as of this review.
+20 November 2026 09:50: Asad commits support for pending activities and confirms Sunday 22 November 10:00 Oman session. Ahmed acknowledges 22 November 09:05. Later emails refer to sessions/discussions; avoid treating all invites as completion.
+23 November 2026 16:57: Asad requests network HTTPS connectivity for ManageEngine ServiceDesk integration.
+24 November 2026 09:49: Ahmed reports requested connectivity allowed. This is a prerequisite reported complete, not proof of plugin configuration or acceptance.
+24 November 2026 17:30: Asad confirms Sangfor EDR and FortiMail plugins currently unavailable; feature request raised with dependencies and no delivery date. Syslog can collect logs/monitor but cannot support response such as email blocking/host quarantine.
+30 November 2026 08:09: Jordan states SIEM remains central source of truth for syslog. Requests meaningful integrations using NDR response capabilities, asks which support response now versus future development, and prioritises updated plan/tracker with progress, tasks, owners, dependencies, completion dates. This does not approve syslog-only substitution or a reduction in agreed scope.
+
+KEY PSG NARRATIVE / LIMITS
+Positive evidence: Brand Protection remains confirmed live from 22 October PSG (not a new email finding); NDR deployment has advanced to all-sensor/master integration reported 17 November; foundational Azure and visibility dashboards validated; BCP powered/cabled and licensed; ManageEngine connectivity enabled. The focus has moved from mobilisation to remaining integration, traffic validation, tuning, acceptance and handover.
+Maintain Schedule Red against the missed 12 November approved closure unless PSG formally revises it. A recovery outlook can be positive while distinguishing vendor forecast from approval.
+Do not call Sangfor EDR/FortiMail response integrations complete or forecast a guaranteed feature release. Their 24 November unavailability is material to functional scope/acceptance and may conflict with tracker completion percentages/generic completed integration rows. Reconcile explicitly with vendor; do not silently drop them or accept duplicate syslog.
+Latest unresolved BCP traffic evidence is 17 November no SPAN. A newer tracker completion may update this; establish whether its status is supported by actual completion date/test evidence.
+DR intermittent connectivity reported 16 November is partly followed by all-sensor integration on 17 November; sustained stability remains unproven in email.
+No final UAT, signed technical acceptance, training completion, handover, formal closure, Compliance IBRR validation/closure, revised budget approval or rebaseline approval appears in the new mail evidence.
+Named routes: Jordan Arthur PM; Ahmed Al Ghamari technical lead; Adil Al Sinawi Network; Asad Ali LinkShadow; Rajadurai Subramanian / T. Phaneendra Kumar Reddy KR coordination. Existing IT Security 1LoD / Information Security 2LoD separation remains.
+
+SHORT INTERNAL SOURCE QUOTES
+17 Nov Asad: 'we successfully integrated all the sensors with master appliance' and 'no SPAN traffic was observed from the BCP sensor.'
+24 Nov Asad: 'Sangfor EDR and FortiMail plugins are currently unavailable' and response actions 'will not be supported through syslog integration.'
+30 Nov Jordan: 'all syslog should feed into the SIEM, which remains our central source of truth.'
+
+RAW LOCAL REVIEW FILES
+.codex-work/psg-02dec/emails_raw.json: locally extracted five MSG bodies, sender/header metadata. Contains original embedded internal technical data; keep internal.
+.codex-work/psg-02dec/latest_thread_segments.json: locally normalised segments of E1, with Index/Header/Body for review. Some original signatures/codes may remain; do not include raw output in PSG pack.

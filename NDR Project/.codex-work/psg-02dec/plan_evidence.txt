@@ -1,0 +1,77 @@
+﻿OIB Internal — Plan evidence review for 2 December 2026 PSG
+Reviewed locally 1 December 2026, Asia/Muscat. Source dates retained separately.
+
+Sources
+T1: NDR and Brand Protection/Project Plan/LinkShadow NDR Project Tracker_1Dec26.pdf (3 pages; requested current tracker).
+P1: NDR and Brand Protection/Project Plan/LinkShadow OIB - Project Plan_V1OIB.pdf (17 pages; cover/publish date still 20 October 2026, v1.0; revised content, no signed approval on p17).
+R1: NDR and Brand Protection/Project Plan/LinkShadow_OIB_Rollback_Plan.pdf (7 pages; 27 October 2026, v1.0; blank signatures/dates on p7).
+H1: PROJECT-HANDOFF.md v1.13, maintained 26 October; last formally recorded closure 12 November and Schedule Red.
+
+Current supplier status, not independent project acceptance
+T1 p1 reports 55% overall complete, 51 tasks in scope, 28 Done, 13 In Progress, 0 Blocked, 12 Overdue. The counts reconcile to 10 Not Started: 28+13+10=51. Two separate SIEM tasks are N/A and excluded. 28/51=54.9%, rounding to 55%; use 'supplier tracker: 55% of in-scope tasks complete'. This is an unweighted task metric and does not establish 55% of business benefit, accepted scope, spend or the entire two-workstream project. The October tracker used a different task denominator (52); direct percentage-point growth is indicative only. Positive supported message: delivery has progressed substantially from prerequisites into a functioning platform with identity, alerting, asset visibility and dashboards, while final traffic/integration validation and handover are still open.
+
+The tracker has 13 In Progress rows: 4 appliance deployment rows; 3 traffic-ingestion rows; 5 integration/credential rows (credentials, FortiGate, FortiMail, Sangfor EDR, ManageEngine); 1 preliminary tuning row. Ten Not Started: response tests; analyst/admin accounts, whitelisting, post-baseline detection review; six handover/closure rows. The 12 Overdue rows correspond to all In Progress rows except tuning; '0 blocked' must not be used as assurance of no issues, particularly given unresolved integration capability in the emails.
+
+Reported completions and dates (T1)
+- Phase 1, eight rows: kickoff/team confirmation 5 August; workshop and scope/date/tracker activities 7 October; tracker sharing 14 October. M1 workshop is supplier-reported done, formal bilateral written outcome is a separate acceptance artifact (P1 p7).
+- Phase 2, seven rows: issue/return prerequisites 28 October; change approval, firewall connectivity, access, network-zone/asset data and security inventory all actual 19 November. T1 says Done; no individual change numbers or executed test evidence are included in this PDF export.
+- Phase 3: all four appliance rows In Progress at 1 December, blank actual dates. Supplier row dates 2,3,4,5 November. Cannot label all sites validated/accepted based on tracker. The exported Appliances sheet that drives status is absent.
+- Phase 4: zones/subnets imported 22 November, asset/subnet verification 12 November, baseline started 12 November are Done. SPAN setup, throughput validation and DHCP/DNS-in-feed checks are still In Progress. Cannot claim full traffic coverage accepted or M4 completed merely from asset discovery Done.
+- Phase 5: AD service account, AD/LDAPS integration, users/groups 12 November; AD console authentication 3 November. All Done.
+- Phase 6: SMTP/test alert 3 November Done. SIEM forwarding and receipt/parsing N/A with note 'Customer does not want to forward alerts to SIEM'. This must be reconciled with source scope and Jordan's latest SIEM direction; not evidence of approved deletion.
+- Phase 7: Asset and Identity Intelligence dashboards 12 November; zone/subnet mapping 18 November; Management dashboard 22 November. All Done.
+- Phase 8: Azure/Entra ID actual 12 November Done; credentials/FortiGate/FortiMail/Sangfor EDR/ManageEngine still In Progress; in-scope response tests Not Started, planned end 9 December.
+- Phase 9: tuning In Progress (6–8 December plan); other three items Not Started (7–8 December). In-progress status before planned start may be preparation; don't infer session delivered.
+- Phase 10: all six items Not Started, planned 9–10 December. No signed customer acceptance/credentials handover evidenced.
+
+Dates to show in PSG material
+P1 p5: vendor implementation start 7 October; target completion 10 December. This is not the bank's original project start or approved baseline. Header target agrees with T1 p1 and P1 M6.
+P1 p10–11 phase schedule, which gives the meaningful full activity windows:
+1 workshop: 7 October;
+2 prerequisites/access: 27–28 October (reported all Done by 19 November);
+3 four-appliance deployment: 2–5 November (still In Progress in T1);
+4 ingestion/discovery: 9–12 November (partially complete, three validation tasks open);
+5 AD: 16 November (reported done earlier, actual 3/12 November);
+6 alerting: 17 November (SMTP done 3 November; SIEM marked N/A pending reconciliation);
+7 dashboards: 18 November (last actual 22 November);
+8 security integrations: 19 November in P1, but response-testing end extended to 9 December in T1;
+behavioural baseline: 19 November–3 December, 14 days in P1 p11;
+9 tuning: P1 7–8 December, T1 tuning session starts 6 December, all tuning rows end 8 December;
+10 handover/closure: 9–10 December.
+
+P1 p10 milestone table (retain as source dates; it contains inconsistencies):
+M1 7 October; M2 27 October; M3 2 November; M4 9 November; M5 19 November; M6 10 December.
+M2/M3/M4 are dated at the START of their phases, despite milestone descriptions requiring completion. Do not silently call these phase-completion dates. For a clean PSG schedule, show activity windows/full planned end dates and explain superseded/passed targets; obtain vendor correction of M2/M3/M4 and actual acceptance dates. M5 planned 19 November cannot stand as achieved while response tests run until 9 December.
+
+Progress versus previous plan
+P1 corrects the old summary/milestone/phase closure conflict to 10 December consistently (previous file contained 1/8 December). P1 also corrects the old 17 November–30 December learning-period inconsistency to 19 November–3 December (14 days). Remaining integration, milestone and resource conflicts below still require resolution. P1 is not newly dated/renumbered despite revised content; cite the filename and content, not a fictitious new issue date.
+
+Material residual conflicts/dependencies
+1. Learning-period evidence: T1 says baseline start actual 12 November; P1 says 19 November–3 December and p8 says 'several weeks' of live traffic before detections stabilise. P1 Phase4 activity is 'Restart Linkshadow Training'. Coverage is still incomplete. Obtain actual training/restart date, full-site stable traffic coverage and vendor confirmation of baseline sufficiency before final tuning/UAT; do not assume 3 December means it has completed.
+2. Integration list: P1 p6 has FortiGate firewall, Sangfor firewall, FortiMail, Sangfor EDR, plus one TBD row. T1 has FortiGate, Azure/Entra ID, FortiMail, Sangfor EDR, ManageEngine but no explicit Sangfor firewall. Neither list by itself settles agreed contract/scope. P1 describes FortiMail alert forwarding/syslog and API enrichment, Sangfor EDR API enrichment; it does not itself promise the PM-requested response capability. Email evidence must determine unresolved scope/capability, obtain per-device detection/enrichment/response/test matrix and disposition. No unapproved exclusions or uncommitted plugin dates should be represented as delivered or guaranteed by January.
+3. SIEM: P1 p5/9 explicitly includes syslog forwarding to customer SIEM, with email+SIEM test receipt as Phase6 exit criterion. T1 N/A rows conflict. Jordan's latest direction should govern proposed solution; record an agreed controlled scope treatment before acceptance.
+4. Deployment/coverage: T1 all appliances In Progress and SPAN/throughput/DHCP/DNS open. All-site reachability and master visibility must be verified with dated actuals; vendor email that sensors are integrated is progress rather than blanket acceptance.
+5. Responsibilities: revised P1 p17 correctly lists Ahmed Al Ghamari as Technical/Security/Identity Lead and Adil Al Sinawi as Network Lead. Tracker still auto-fills Jordan across Network, Security, Identity; correct operational responsibility in full tracker rather than assigning all technical work to PM.
+6. Resource effort: P1 p11 four site rows each total 2 days =8, but subtotal says6; installation entries 4x1=4 but subtotal3; traffic1+0.5+0.5+0.5=2.5 but subtotal2; master/sensor0.5x3=1.5 but subtotal1. Confirm effort/resources for remaining delivery.
+7. The PDF exports omit Setup, Appliances, Checklists and issue/change sheets. Obtain complete tracker and workshop scope/test evidence before declaring milestone acceptance or historical action closure.
+8. P1 and R1 approval blocks remain blank. Receipt is documented preparation, not plan/change/rollback approval. Recurring progress-call field remains blank and governance includes '<weekly on day and time>' placeholder.
+
+Rollback plan evidence and limits
+R1 is useful progress beyond the 26 October handoff. It defines triggers, prechange backups/baselines, stopping affected work, restoring SPAN/firewall/integration/cloud changes, isolating appliances only as appropriate, preserving evidence and validating production restoration (pp4–6). It explicitly says failed integration/missing telemetry need not trigger full rollback if production is unaffected; troubleshoot/revert only relevant changes. Approval authority and actual maintenance windows/change references still need site-specific completion. R1 p7 incorrectly repeats Jordan as Technical/Network/Security/Identity leads, unlike revised P1; reconcile contacts. No signed approval, executed rollback test or actual implementation change record is proven.
+
+Acceptance/closure gates supported by P1
+M1: workshop scope confirmed in writing by both PMs.
+M2: prerequisites returned, firewall rules verified end to end, site ready.
+M3: every appliance configured/licensed/upgraded/reachable; console/iDRAC/master-sensor checks evidenced.
+M4: SPAN inputs and licensed throughput validated; DHCP/DNS visibility and asset/subnet acceptance; stable learning-period evidence.
+M5: each agreed integration operational with recorded tests, including in-scope response actions; supported limits/deferred scope formally agreed, not silently removed.
+Phase9: accounts, preliminary two-hour tuning, agreed whitelisting, post-baseline detection review.
+M6: as-built and guides delivered; KT with attendance; residual risks/open items/deferred scope agreed; customer-owned passwords and implementation credentials removed; support/reaccess arrangements; signed acceptance.
+IT Security owns implementation/UAT/technical acceptance per H1; Information Security independent governance/assurance. Formal project closure and rebaseline approval are governance decisions, not vendor M6 status alone.
+
+Proposed mid-January closure treatment
+Use 14 January 2027 (Thursday) as an exact mid-January proposal if root needs a date; this is a PM/user-requested governance closure date, not in the vendor plan. Latest approved 12 November to 14 January =63 calendar days (9 weeks). Vendor 10 December to14 January=35 days (5 weeks). Keep vendor delivery/handover target 10 December visibly distinct from proposed bank verification/stabilisation/governance closure 14 January. The extra time can be proposed for evidence review, full-site traffic learning/tuning if needed, functional/UAT/response validation, remediation/retest, operating handover and closure approvals. These additional dated windows must be labelled PM proposed for endorsement, not represented as vendor commitments. Explicitly condition closure on an accepted integration disposition; uncommitted product-feature requests cannot be presumed deliverable within the buffer. Exact original project start and historic original closure are being audited by the baseline agent.
+
+Recommended positive PSG opening
+'Implementation has moved forward materially: prerequisites are recorded complete, identity and email alerting are operational, and the core dashboards and Azure/Entra ID integration are reported complete. The updated tracker shows 28 of 51 in-scope tasks done. The remaining work is now concentrated on proving all-site traffic coverage, agreeing and testing integration capabilities, tuning and controlled handover. The vendor targets 10 December for delivery/handover; the proposed 14 January project closure allows bank validation and closure governance, subject to those gates.'
+This should retain Schedule Red against the missed approved baseline until PSG formally changes it; a positive outlook does not alter RAG or approvals.

@@ -1,0 +1,381 @@
+﻿
+
+
+
+
+
+
+
+
+
+
+
+Project Initiation Request Form –
+Network Detection and Response (NDR)
+
+
+
+
+
+
+
+
+Jordan Arthur
+IT Security
+
+
+The project initiation request form is a document that is submitted on an MEC-approved project that the requestor is seeking to initiate. It provides project-level information on the project’s stakeholders, scope and service solutions.
+
+The information in this form is vetted through a Quality Control Review conducted by the Change Management Office prior to being submitted to the Change Management Forum (CMF) for initiation approval and formal budget allocation.
+
+By submitting this form, the requestor affirms that the information provided is accurate and may be used to assess the success of the project against the proposed scope, scope and schedule. The requestor further affirms their readiness to begin implementation of the project without any internal or external dependencies, pre-requisites or constraints. The assigned project manager must endeavor to schedule the project kick-off meeting with the Project Steering Group within 4 weeks of obtaining initiation approval from the Change Management Forum (CMF).
+
+Fact File
+Project Name
+Network Detection and Response (NDR)
+Request Date
+25th Nov 2025
+Projected Timelines (in Weeks)
+20 Weeks
+Approved Project Capex (OMR)
+33,256
+Approved Project Opex (OMR)
+29,895 
+Approved Project Yr1 RTB Opex (OMR)
+
+Finalized Project Capex (OMR)
+22,749
+Finalized Project Opex (OMR)
+58,615
+Finalized Project Yr1 RTB Opex (OMR)
+The original MEC-approved budget request for the project was OMR 63,151. Following the inclusion of FortiRecon (to address CBO BM 1194 Rule No. 350 compliance requirements) the revised project cost is now OMR 81,364.500.
+Project Sponsor
+Mohammad Amir
+Project Manager
+Jordan Arthur
+Project Closure Date
+16th June 2026
+
+
+
+
+
+
+Scope Traceability
+Consider the general service solution from all involved departments that is to be affected by the project being implemented.
+
+
+Service Solution
+State
+Org. Unit
+Proposed Change
+Network Detection and Response (NDR)
+Proposed
+IT Security
+Introduction of NDR capability with real-time monitoring and analytics
+User and Entity Behaviour Analytics (UEBA)
+Proposed
+IT Security 
+Introduction of UEBA to enhance detection of anomalous user behaviour
+Incident Reporting and Compliance Management
+Proposed
+IT Security
+Enhancement of integrated incident reporting aligned with compliance standards
+Advanced Threat Intelligence
+Proposed
+IT Security
+Integration of external and internal threat intelligence into security processes
+Automated Threat Response
+Proposed
+IT Security
+Implementation of automated workflows to respond to detected threats
+Real-Time Network Threat Monitoring
+Proposed
+IT Security
+Deployment of continuous monitoring of east-west traffic and network anomalies
+External Attack Surface Management (EASM)
+New Service Solution
+IT Security
+New addition following adding FortiRecon Brand protection as per BM1194 rule no. 350
+Brand Protection Monitoring
+New Service Solution
+IT Security
+New addition following adding FortiRecon Brand protection as per BM1194 rule no. 350
+Continuous Threat Intelligence
+New Service Solution
+IT Security
+New addition following adding FortiRecon Brand protection as per BM1194 rule no. 350
+
+Will this project lead to the introduction of a new product or service an existing product? Will this project service existing products? Please list them below.
+
+Product Name
+Product Type
+FortiNDR
+New Product
+Scope Traceability
+Provide a comparison of the scope as proposed in the Project Proposal Form (Proposed Scope) against the finalized project scope upon which the project is being requested for initiation
+
+
+Proposed Scope
+Scope Decision
+Deployment and Configuration of NDR Solution
+Remains in Scope
+Real-Time Network Traffic Monitoring and Threat Detection 
+Remains in Scope
+Threat Hunting and Incident Response Automation
+Remains in Scope
+Integration with Existing Security Infrastructure – LogRhythm SIEM
+Remains in Scope
+User Training and Knowledge Transfer
+Remains in Scope
+Continuous Threat Intelligence and Updates
+Remains in Scope
+
+
+
+Provide justification for the items de-scoped since the project proposal was approved by MEC. If none are de-scoped, you may leave this section blank
+
+Example
+
+De-scoped Item
+Justification
+Nil
+Nil
+
+Provide justification for the items that have been added to the scope since the project proposal was approved by MEC. If none have been added, you may leave this section blank
+
+Added Scope Item
+Justification
+FortiRecon (External Attack Surface Management & Threat Intelligence)
+Added to address a regulatory gap identified under CBO BM 1194, Rule No. 350, which requires financial institutions to maintain continuous oversight of external attack surfaces and proactively identify vulnerabilities and threats. FortiRecon provides continuous monitoring of OIB’s exposed digital footprint, brand and reputation protection, and threat intelligence feeds, ensuring compliance while enhancing the bank’s security posture.
+Project Stakeholder Identification
+Outline the Project Steering Group that will govern this project. The sponsor will ensure all PSG nominations are discussed and finalized prior to submitting the details below.
+Project Sponsor: Owns and champions the project. Chairs the Project Steering Group and ensures compliance with the Project Governance Guidelines.
+PSG Member: Is a voting member of the Project Steering Group
+Permanent Invitee: Is a non-voting member of the Project Steering Group who may provide expert opinion to assist PSG members in taking appropriate project decisions
+Example
+Name
+Designation
+Role
+Mohammad Amir
+Head of Information Technology
+Project Sponsor
+Zainab Al Jamali
+Head of Control Room Operations
+PSG Member
+Majda Al Harthi
+Head of Corporate Communications and Marketing
+PSG Member
+Hamed Al Dhahri
+Chief Information Security Director
+Permanent Invitee
+Ahmed Harthy
+Head of Change Management
+Permanent Invitee
+
+Outline the Project Working Group that will be involved in the day-to-day management and implementation of the project (OIB Staff)
+Project Manager: Works with all project stakeholders and manages the deliverables of the project. They report on project status, risks, issues and scope/cost creep and are the sole point of reporting to the PSG.
+Functional Lead: Is responsible for ensuring the deliverables meet the functional requirements of the project
+Technical Lead: Is responsible for implementing the technical solution of the project. They are responsible for ensuring optimal architectural and integration decisions and designs are implemented to ensure the project meets its intended outcomes.
+Example
+Name
+Designation
+Role
+Jordan Arthur
+Head of IT Security
+Project Manager
+Mohamed Amor Al Harthi
+Head of Infrastructure & Services Management
+Infra Head
+Adil Al Sinawi
+Head of IT Network, Communication & Data Center
+ Network Head
+Ahmed Al Ghamari
+IT Security Specialist
+Technical Lead
+Outline any external consultants or contractors that will be onboarded on a temporary basis to play a role in implementing the project. If none, you may leave this section blank
+Example
+Name
+Project Role
+Justification
+N/A
+
+
+
+Project Implementation Methodology
+Is the project expected to be implemented in a single or multi-phase approach? Please specify the deliverables of each phase and the expected duration of each phase.
+Phase
+Deliverables
+Expected Duration
+Phase 1 – Recon Deployment
+• Deployment and configuration of FortiRecon for External Attack Surface Management (EASM), brand/reputation monitoring, and threat intelligence feeds
+• Integration of Recon and Deceptor and LogRhythm SIEM for enriched detection and response
+• Threat intelligence gathering from Recon
+• User training and knowledge transfer
+8 weeks
+Phase 2 – NDR Deployment
+• Deployment and configuration of NDR solution (FortiNDR) 
+• Real-time network traffic visibility and analytics 
+• Integration with LogRhythm SIEM 
+• User and Entity Behaviour Analytics (UEBA) 
+• Incident Reporting and Compliance Management 
+• Threat hunting and automated response workflows 
+• User training and knowledge transfer
+12 weeks
+
+Third Party Vendor Selection Outcome
+How has the selection of the nominated third-party provider(s) taken place? 
+
+Following the well-established standardised Fortinet platform for the Bank’s advanced threat detection capabilities, including Network Detection & Response (NDR), the current exercise relates specifically to the identification of an implementation partner within the Fortinet ecosystem, rather than re-tendering the technology itself.
+Given the specialised nature of NDR and the requirement for tight, low-risk integration with the Bank’s existing Fortinet stack (firewalls, FortiAnalyzer, FortiClient) and LogRhythm SIEM, the Bank adopted a restricted, OEM-nominated selection process, as permitted under the Procurement Policy for highly specialised infrastructure where:
+the OEM (Fortinet) is already determined; 
+there is a limited number of certified local partners can meet the necessary technical and integration requirements.
+The process was as follows:
+OEM-Nominated Shortlist
+The Bank approached Fortinet to identify authorised implementation partners in Oman with:
+Current Fortinet certifications
+Proven experience integrating FortiNDR with Fortinet firewalls, endpoint agents and third-party SIEM platforms
+Local presence and post-implementation support capability.
+Engagement of Shortlisted Partners
+Fortinet’s input resulted in a small shortlist of local partners. These partners were engaged for quotations, technical validation and delivery approach discussions. This included:
+a partner recently involved in a broader IT Security Programme for the Bank; and
+Manchi Group, identified by Fortinet as their preferred local support partner for NDR projects.
+Evaluation Criteria
+The shortlisted partners were evaluated against both commercial and non-commercial criteria, including:
+depth of product-specific expertise on FortiNDR;
+reference projects for NDR implementations comparable in scale and complexity;
+integration capability with Fortinet firewalls, FortiAnalyzer, FortiClient and SIEM (LogRhythm);
+resource capacity and certification levels for the duration of the project; and
+ability to adhere to the Bank’s regulatory, security and delivery-timeline constraints.
+Lessons Learned & Risk Considerations
+Lessons learned from the recent multi-workstream IT Security Programme, which experienced several extensions due to scope complexity and interdependencies, were taken into account. Without attributing fault to any single party, we concluded that for a critical control such as NDR it is prudent to:
+prioritise a highly specialised, product-focused implementation team
+avoid over-concentrating multiple critical security projects with a single supplier, in line with vendor-risk best practices.
+
+On the basis of this documented, OEM-nominated evaluation, Manchi Group was confirmed as the preferred implementation partner for the NDR project.
+
+
+Who is/are the third-party provider(s) being proposed to the Project Steering Group (PSG) to implement the project? Why have they been selected?
+The proposed implementation partner for the NDR project is Manchi Group.
+They have been selected for the following reasons:
+Fortinet-Authorised, OEM-Recommended Partner
+Manchi Group is an authorised Fortinet partner and was recommended by Fortinet as their preferred local implementation and support partner for NDR.
+Proven NDR Delivery Track Record
+They have a documented recent reference project implementing Fortinet NDR with full integration into Fortinet firewalls, endpoint agents and a SIEM platform. This closely aligns with the Bank’s target architecture.
+Strong Architectural Fit with OIB Environment
+ Manchi Group’s proposed approach is designed specifically around OIB’s existing Fortinet infrastructure and LogRhythm SIEM, reducing the need for custom integration and lowering implementation risk.
+Dedicated, Resources & Local Support
+Manchi Group has committed engineers for the implementation and for post-go-live support, ensuring continuity of knowledge and responsiveness to operational incidents.
+Balanced Vendor Risk Profile
+While another partner with whom the Bank recently completed a broader security programme was invited to quote, it was determined that appointing Manchi Group for NDR provides a more balanced vendor risk profile and reduces delivery risk, particularly in light of the previous programme’s extended timelines and complexity.
+
+Accordingly, Manchi Group is recommended to the CMF as the implementation partner for the NDR project..
+Implementation Approach
+Please fill in the table below with the approach being taken on each milestone of the project – add your answer in the ‘Approach/Methodology’ column and replace the question.
+Milestone
+Stakeholders
+Estimated Timeline (Weeks)
+Approach/Methodology
+Service Solution Design - How will the project team ensure all applicable service solutions are designed and calibrated to manage the deliverables of the project? How will the readiness be tracked and reported on?
+Please consider all applicable service solutions that may include second line functions.
+IT Security
+
+Weeks 1–2
+Extend existing service solutions (Threat Intel, SIEM/SOC, Incident Response, Network Monitoring) to incorporate NDR. 
+Vendor Onboarding & Contractuals
+IT Security
+Compliance
+COO’s Office
+Legal
+
+Weeks 1–6 (parallel with design, assessments, approvals)
+Initiate contractual finalisation, vendor risk assessment, compliance checks, and OIB onboarding (procurement, finance, IT Security due diligence). Conduct in parallel with design activities to avoid delays. SLA/SoW alignment will be validated before configuration and build phases begin.
+Outsourcing/Cloud-Hosting Assessments - If applicable, how will such assessments affect the project? Will we likely proceed with implementation in parallel to such assessments? You will need inputs from the owners and participants of each assessment to understand the high-level approach
+IT Security
+Legal
+Compliance
+Risk
+Week 3
+Not Applicable
+Regulatory Approvals - Do any regulatory approvals need to be obtained to deliver the project (new licenses, new product, new charges, cloud-hosting, etc.)? Consider at which stage such approvals will be sought – will it be done prior to implementation or once the final deliverable has been tested? Will these approvals restrict the go-live in any way?
+IT Security 
+Compliance
+Week 4
+Confirm alignment with CBO BM 1194. PSG/CMF approvals to be sought prior to build activities. Observations from Risk/Compliance will be addressed before moving into configuration and integration.
+User Training - What kind of training(s) is expected to be carried out, if any? How do we plan to conduct training?
+IT Security
+Weeks 5–6
+Vendor-led training sessions delivered sequentially: (a) NDR alert triage and SIEM correlation. (b) Internal SOPs and runbooks to be produced/updated. 
+Testing Strategy - Consider the types of testing required as a part of the project. Would IT be conducting system integration testing? How extensive, if at all, will functional testing be? Are there any security reviews required? If there are requirements for DR hosting, will failover testing be factored in?
+IT Security
+Service Management
+Weeks 7–10
+Testing sequence: (a) SIEM integration testing, (b) functional/NDR detection validation, (c) incident response automation checks. Security review if required. 
+Launch/Go-live - Articulate the high-level planned approach for go-live. Will we consider a soft launch with a select group of clients? Will functionality be gradually rolled out? Are there any restrictions that we will likely be imposed on day-1 to mitigate delays in obtaining relevant approvals and sign-offs?
+IT Security
+Weeks 11–18
+Controlled go-live in sequence: NDR initially in passive monitoring mode for tuning, then full enforcement. PSG approval required prior to transition into BAU.
+Business Relationships & Closeout
+IT Security
+Weeks 18–20
+Internal through project closure documentation and lessons-learned review.
+
+
+
+Project Initiation Readiness Checklist
+Provide a response to each item within the initiation readiness checklist below. The answers provided will form the basis of recommending the initiation request for approval by the Change Management Forum (CMF)
+Checklist Item
+Response 
+(Y/N/NA)
+Remarks (if any)
+All revised IT-related costs have been vetted and concurred upon by the Head of IT
+Y
+
+The proposed project budget accounts for the tax obligations that are to be borne by the bank
+Y
+
+The Third-Party Implementation providers have been assessed, contracts reviewed and are ready to be signed as live third-parties after CMF initiation approval and PSG approval on vendor selection during kick-off
+Y
+Vendor is in the final stages of being onboarded pending contract approval. Contract has been drafted by  the banks legal team and is expected to close within days of CMF approval.
+The finalized project Capex & Opex budgets will suffice in meeting the needs of adequately delivering all items within the defined scope of the project 
+Y
+
+All key project personnel (both staff and consultants/contractors) are/will be readily available to initiate the project
+Y
+
+All key project personnel, including PSG members, are aware of their involvement and role within the project
+N
+Once CMF Approval for initiation
+The project is ready to be initiated within 4 weeks of obtaining CMF approval and finance code allocation. There exist no dependencies to initiate the project
+Y
+
+The nominated project manager has been made aware of their nomination to manage this project and has sufficient bandwidth to successfully deliver the project scope against the planned timelines
+Y
+
+The nominated project manager has demonstrable ability and adequate experience to successfully manage and deliver against the expectations and level of complexity that the project demands.
+Y
+
+All relevant and applicable service solutions for each affected division have been proposed and deemed acceptable by the concerned Division Heads to recommend initiating this project at this time
+Y
+
+The requestor has carefully examined all relevant regulatory rules and guidelines that govern the deliverables of this project and affirms compliance with said rules and guidelines
+Y
+
+The requestor affirms that all information submitted is accurate and can be used by the CMF to make an informed decision on initiating the project and allocating the proposed budgets
+Y
+
+
+
+
+Project Initiation Request Submission
+
+By submitting this initiation request, the requestor commits to the following:
+
+The project will be kicked-off by the Project Steering Group (PSG) within 4 weeks of obtaining CMF approval
+The project will be broken down into a project schedule with sufficient detail prior to beginning actual implementation and will be maintained through the project’s lifecycle
+The project manager will ensure that the project’s budget is actively updated to ensure ‘budget vs spend’ updates are made available upon request
+The project manager will ensure RAG status on project scope, cost and schedule are presented for PSG at every convention of the PSG and the same will be reflected to the Change Management Office for CMF reporting
+The project manager will adhere to the published Project Governance Guidelines
+
+
+--- End of Document ---

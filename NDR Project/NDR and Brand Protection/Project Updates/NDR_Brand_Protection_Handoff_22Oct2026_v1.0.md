@@ -1,0 +1,121 @@
+# NDR and Brand Protection project handoff
+
+**OIB Internal**  
+**Version:** 1.0 | **Maintained:** 22 October 2026, Asia/Muscat  
+**Project Manager:** Jordan Arthur | **Project Sponsor:** Mohammad Amir  
+**Latest PSG meeting record:** 22 September 2026 [S1]  
+**Latest dated correspondence reviewed:** 21 October 2026 [S2]
+
+NDR has moved from the outstanding prerequisites reported at the September PSG to review of a vendor implementation plan. Jordan confirmed site readiness on 12 October; the vendor's dated schedule was circulated on 21 October for OIB review and confirmation. The proposed December completion extends beyond the approved 12 November closure baseline and contains conflicting dates. Both workstream contracts were reported signed at the September PSG. Brand Protection activation was planned for 23 September; actual go-live and the administration overview still need confirmation. [S1–S4]
+
+The two workstreams cover external brand/threat monitoring and internal network detection/response, including integration, training and transition to operations. Historical deception proposals do not add a third active workstream. [S5, S10]
+
+## Start the next session here
+
+1. Review the vendor plan and tracker together with Jordan and the Network team. Resolve the date conflicts below and confirm the remaining prerequisites, operational owners and acceptance criteria before agreeing deployment dates.
+2. Reconcile the proposed December finish with the approved 12 November closure baseline. Establish the revised forecast and required governance route; do not present the vendor proposal as an approved rebaseline.
+3. Confirm Brand Protection's actual activation/go-live date, administration overview and outstanding governance evidence.
+4. Update the action register and dated change history with any new evidence. Check the source index before producing PSG, PWG or CMF material.
+
+These are follow-up priorities, not newly approved commitments.
+
+## Current recorded position
+
+| Area | Position and evidence date | Treatment for the next update |
+| --- | --- | --- |
+| Contracts | Both Brand Protection and NDR contracts confirmed signed at the 22 September PSG. Brand Protection approval to proceed with signature was received on 20 September. [S1] | Do not repeat the August position that NDR signature is outstanding. Exact execution dates and the signed instruments should be linked when needed. |
+| Brand Protection | Activation/go-live planned for 23 September, followed by an administration overview with date TBC. [S1] | Actual activation, operational acceptance and overview completion are **Not confirmed**. Contract-signing approval does not establish a separate MRCC/go-live decision. |
+| NDR readiness | Jordan shared the latest network diagram and confirmed readiness at each location on 12 October. Ahmed Al Ghamari provided core-switch models on 13 October. [S2] | Readiness is reported by OIB. Reconcile remaining detail with the tracker; do not retain a blanket claim that no prerequisites have progressed. |
+| NDR planning | Asad Ali supplied the documented plan and tracker on 20 October and reported adding task/milestone dates on 21 October. KR circulated the tentative timelines for Jordan/Ahmed's review and confirmation. [S2] | **Proposed**, awaiting review/confirmation. A coordination call was offered, without an evidenced booking or outcome. |
+| NDR progress | Supplier tracker reports 15% overall completion, eight of 52 tasks Done, all in Phase 1; actual dates shown are 5 August, 7 October and 14 October. Later deployment activities have no recorded actual completion. [S4] | This is supplier-reported tracker progress, not an independently accepted overall project percentage. OIB installation, integration, UAT, go-live and handover remain **Not confirmed**. |
+| Schedule and RAG | Last confirmed Schedule RAG was Amber at 31 August. At 22 September the PM reported approximately two months' delay and recommended retaining Amber; no formal new PSG RAG decision was specified. [S1, S5] | Scope/Cost Green remain the last confirmed August ratings. October correspondence contains no new approved RAG. Reassess the forecast and RAG through governance. |
+| Approved closure | CMF approved the schedule/cost rebaseline on 16 June 2026; closure baseline is **12 November 2026**. September PSG reported it at risk. [S1, S6–S7] | Retain as the approved baseline until a later approval changes it. The vendor's December dates are a proposed delivery forecast. |
+| Approved cost | **OMR 84,053.550**, comprising Capex **OMR 1,702.050** and Opex **OMR 82,351.500**, under the June approval. [S6–S7] | No later approved cost change established in this review. Commitments, paid amounts and remaining budget are TBC; do not derive them from working LPO totals. |
+| Current delivery routes | NDR: LinkShadow / Khimji Ramdas. Brand Protection: SOCRadar / DreamLab, as recorded in the July source reconciliation. [S5] | Historical Manchi, FortiRecon and FortiDeceptor material does not establish a current additional workstream. |
+
+## Proposed NDR dates and unresolved conflicts
+
+The local plan is version 1.0 with a cover date of 20 October 2026. The 21 October email associates the supplied plan/tracker with the proposed dated schedule. The plan's approval block is blank. The dates below are **vendor proposals**, not approved commitments or actual completions. [S2–S4]
+
+| Activity | Proposed window or date | Reference |
+| --- | --- | --- |
+| Prerequisites and access | 25–26 October 2026 | S3 phase schedule; S4 Phase 2 |
+| Multi-site deployment | 27 October–1 November 2026 | S3 phase schedule; S4 master 27 October, sensors 28/29 October and 1 November |
+| Data ingestion | 2–5 November 2026 | S3 phase schedule |
+| Directory, alerting, dashboards and integrations | 9, 10, 12 and 16 November 2026 respectively | S3 phase schedule |
+| Tuning and optimisation | 1–2 December 2026 | S3 phase schedule |
+| Handover and closure | 7–8 December 2026 | S3 Phase 10; S4 target completion 8 December |
+
+Resolve these points during plan review:
+
+- **Completion:** plan summary page 5 says 1 December; milestone M6 and Phase 10 on pages 10–11 say 8 December; tracker header says 8 December.
+- **Behavioural analytics baseline:** plan page 11 gives a 14-day learning period but dates of **17 November–30 December 2026**, extending beyond the proposed handover. Obtain the corrected dates; do not silently replace December with November.
+- **Milestone alignment:** plan M2/M3/M4 completion dates of 25/27 October and 2 November precede the corresponding phase end dates of 26 October, 1 November and 5 November. Require completion dates and exit evidence to align with the phase schedule.
+- **Readiness status:** the tracker marks Phase 2 prerequisites/access tasks Not Started, while Jordan confirmed site readiness on 12 October. Reconcile readiness, access and design acceptance item by item.
+- **Responsibilities and sites:** supplier documents repeat Jordan across customer project, Network, Security, Identity and SIEM roles. Confirm the operational leads and site mapping rather than treating these fields as accepted assignments. Plan review must also settle the change windows, rollback arrangements and acceptance gates.
+- **Integration scope:** plan page 6 names FortiGate, Sangfor firewall, FortiMail and Sangfor EDR, with an additional item TBC. The tracker retains generic firewall, EDR, SIEM and vulnerability-scanner placeholders. Reconcile these against the agreed scope, including the established LogRhythm requirement; placeholders do not approve a scope change.
+- **Resource effort:** page 11 shows four sites at two engineer-days each but six days in total; installation rows show four days against a three-day subtotal. Confirm the intended effort and resourcing before accepting the schedule.
+
+For mobilisation, confirm firewall connectivity, Network engineer availability, SPAN capacity and DHCP/DNS visibility; the master must be operational before its sensors. The plan identifies DC as master and HQ, DR and BCP as sensor sites. For handover, agree the acceptance evidence, documentation, knowledge transfer, customer-owned credentials, removal of implementation credentials and signed acceptance. Training dates, attendees and progress-call cadence remain TBC; the two-day training agenda is not proof of a booked or completed course. [S3–S4, S12]
+
+## Action register
+
+IDs below are handoff references. TBC means no supported completion date or individual assignment is available. Ownership shown as a review recipient or role does not create a new commitment.
+
+| ID | Action | Supported owner or route | Date and latest status |
+| --- | --- | --- | --- |
+| H01 | Escalate the NDR prerequisite delay with the Network team. | Mohammad Amir, commitment recorded at September PSG [S1] | Target not stated. Later readiness progress is evidenced; completion of the Sponsor's escalation itself is **Not confirmed**. |
+| H02 | Reconcile the prerequisite checklist, design/interface details and remaining access requirements. | OIB Network team; Adil Al Sinawi is the Network lead in 27 September correspondence. Vendor supplies design information. [S1–S2, S8–S9] | TBC. Site readiness confirmed 12 October; complete checklist/design acceptance not established. |
+| H03 | Provide the documented deployment/implementation plan and dated tracker. | NDR vendor; Asad Ali supplied the documents, with KR coordination. [S1–S2] | **Submission evidenced 20–21 October**. Content review, corrections and approval remain open. |
+| H04 | Review the vendor plan, raise concerns and record approval/rejection or required changes; resolve the conflicts above. | OIB Network team review per PSG; Jordan/Ahmed are the October review recipients. [S1–S2] | TBC. **Pending review/confirmation**; no accepted schedule evidenced. |
+| H05 | Activate Brand Protection and complete the subsequent administration overview. | Jordan Arthur, action recorded at PSG [S1] | Go-live target 23 September has passed; actual outcome **Not confirmed**. Overview date TBC. |
+| H06 | Reconcile the revised forecast, closure impact and any rebaseline/PSG/CMF requirement. | Follow-up proposed for Jordan as PM; approval body/route to be confirmed. [S1–S4, S6–S7] | TBC. Proposed December delivery conflicts with approved November closure. No later approval recorded here. |
+| H07 | Establish the outstanding risk/approval evidence and operational acceptance position for Brand Protection. | Jordan's historical assessment/onboarding actions; independent governance remains with the relevant 2LoD/approval bodies. [S1, S5] | TBC. September signature approval is evidenced; final assessment/MRCC/go-live outcomes must be recorded separately. |
+
+July's PWG kick-off and vendor-onboarding actions remain historical follow-ups in S5. Later technical sessions and signed contracts show progress, but do not by themselves close every July action or its evidence requirements.
+
+## Decisions and dated changes
+
+| Date | Change from the previous position | Authority and reporting effect |
+| --- | --- | --- |
+| 16 June 2026 | CMF approved revised schedule/cost; closure moved from 16 June to 12 November and total became OMR 84,053.550. | Formal approval [S6–S7]. This does not itself approve later workstream go-live dates. |
+| 31 August 2026 | Scope/Cost Green, Schedule Amber; Brand Protection assessment/MRCC route in progress, NDR contract ready for signature. | User-confirmed historical position [S5, S10]. Preserve the August deck/log at this cut-off. |
+| 20–22 September 2026 | Brand Protection signature approval received on 20 September; both contracts reported executed at 22 September PSG. NDR prerequisites still outstanding then; Sponsor committed to escalation. | Reported status and commitment in MoM [S1]. Supersedes unsigned-contract status for later reporting. It was not a new PSG contract approval. |
+| 22 September 2026 | PM reported about two months' slippage, recommended Amber and identified November closure risk. Brand Protection go-live planned for 23 September. | PM assessment/recommendation and planned activity [S1]; no revised closure approval or actual Brand Protection go-live established. |
+| 27 September 2026 | Network lead required deployment/design information to allocate addresses, ports and networks; PM sought prerequisite validation to unblock planning. | Dated correspondence [S8]. Preserve both dependency positions; do not attribute all remaining work to one team by inference. |
+| 7–14 October 2026 | Technical session referenced by vendor on 7 October; Jordan confirmed readiness/shared diagram on 12 October; Ahmed supplied switch models on 13 October; Jordan required a documented plan as well as tracker on 14 October. | Saved implementation email chain [S2]. Updates the September dependency narrative; does not prove installation or full design approval. |
+| 20–21 October 2026 | Vendor plan/tracker supplied and dates added; KR requested OIB review/confirmation of tentative timelines. | Supplier submission and review request [S2–S4]. Proposed December finish requires schedule reconciliation. |
+| 22 October 2026 | Jordan requested persistent handoff, updates after key interactions and on “update handoff”, and a read-first rule for future sessions. | Current user instruction. Root AGENTS.md now requires reading this live file at every project turn and maintaining dated snapshots. No delivery status or approval was created by this instruction. |
+
+## Source index and document locations
+
+All paths are relative to `D:\VS\NDR Project`. Priority current records and governing approval evidence were read; the wider workspace was inventoried and earlier source reconciliation reused for historical material. Archive and draft versions remain in place.
+
+| Ref | Local source | Use |
+| --- | --- | --- |
+| S1 | `NDR and Brand Protection/MoM/PSG/MOM - NDR & Brand Protection Project_22Sep26.docx` | Latest located PSG meeting record; discussion and five action rows. |
+| S2 | `NDR and Brand Protection/Email Correspondence/RE OIB  LinkShadow NDR Implementation.msg` | Saved email chain dated 7–21 October; latest message 21 October, 17:46, Muscat. |
+| S3 | `NDR and Brand Protection/Project Plan/LinkShadow OIB - Project Plan .pdf` | Vendor v1.0 plan, cover 20 October; summary p5, milestones p10, phases p11, customer roles p16, approval p17. |
+| S4 | `NDR and Brand Protection/Project Plan/LinkShadow NDR Project Tracker - OIB.pdf` | Supplier task/status export, summary p1; local record is PDF, not the live XLSX linked in email. |
+| S5 | `NDR and Brand Protection/MoM/PSG/NDR_Brand_Protection_PSG_Update_31Aug2026_Evidence_Log.md` | Historical source audit, July actions, dated August position, procurement/risk cautions and source conflicts. Companion PPTX/PDF remain August drafts. |
+| S6 | `NDR and Brand Protection/CMF Documents/CMF_ReBaseline_Feedback_Sheet_NDR.pdf` | Approval on 16 June, p1. Its Sponsor field has a known error; use Mohammad Amir per confirmed role/request. |
+| S7 | `NDR and Brand Protection/CMF Documents/QC Files/NDR Project Rebaseline Request Form_June26_v1.1.pdf` | Paired approval scope; cost p4, summary p6, closure baseline. |
+| S8 | `NDR and Brand Protection/Email Correspondence/RE_ NDR & Brand Protection - PWG.pdf` | 27 September Network/PM exchange and prior prerequisite correspondence. Companion MSG retained. |
+| S9 | `NDR and Brand Protection/tECH dOCS/Network Team Questions_27_09_26.docx` | Questions with vendor responses and design sketch. Detailed HLD/LLD and implementation detail were described as dependent on further discussion; vendor assertions require OIB review. |
+| S10 | `NDR-Brand-Protection-Codex-Takeover-Prompt.md` | Operating principles and user-confirmed August history. Its “first assignment” is historical, not an active request. |
+| S11 | `AGENTS.md` | Read-first/update protocol and accepted PSG minutes preferences. |
+| S12 | `NDR and Brand Protection/Training/LinkShadow Admin Training Agenda 2026.pdf` | Two-day training agenda; not attendance or completion evidence. |
+
+Other sources remain under the existing Contract, LPO, Risk Docs, MRCC Approval Docs, NDR, RFP DOCS, Kick-Off, MoM/PWG, Project Updates, zzOLD, Templates and Project Governance Docs folders. A filename containing FINAL, an approval folder name, a file modification date or a planned date is not proof of execution, approval, a meeting or actual completion.
+
+The accepted minutes preference names `MOM - NDR & Brand Protection Project_22Sep26_DRAFT_v0.1.docx`. That exact filename was not found on 22 October; the same-date file S1 is present and was read. Do not infer a rename history, formal circulation or PSG sign-off from the shorter filename. Preserve S1 and the original `MOM - NDR & Brand Protection Project_7July26.docx`; retain the accepted OIB Word styling and level of discussion for future minutes.
+
+## Working rules and handoff updates
+
+- Read this entire live file first on each project turn, including a new/resumed conversation or recovery after compaction, then inspect sources relevant to the task. This applies within this workspace; it does not configure unrelated chats.
+- Update after a material project session or whenever Jordan says **“update handoff”**. Reconcile developments since the prior checkpoint, update current status/actions/history and source dates, increment the version and save a dated snapshot under the existing `NDR and Brand Protection/Project Updates` folder. Preserve earlier snapshots.
+- Classify changes as Confirmed, In progress, Pending approval, Proposed, Not confirmed or Superseded. Name the source and date. Distinguish reported supplier progress from accepted completion, and baseline from forecast/actual.
+- Preserve original records. Use clear British English and full names. Write Cybersecurity as one word. IT Security owns 1LoD implementation, functional testing/UAT and technical acceptance; Information Security owns 2LoD governance, challenge and independent assurance. Penetration testing remains 2LoD.
+- Keep project material OIB Internal. Use local sources; do not externally research or upload it without explicit instruction. Never infer approvals, spend, dates or action completion from file labels or elapsed time.
+
+**Latest checkpoint:** Initial handoff created on 22 October 2026 from the September MoM, later local correspondence, vendor plan/tracker and approved baseline. Next checkpoint should record plan-review outcomes and Brand Protection's actual position.
